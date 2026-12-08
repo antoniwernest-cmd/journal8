@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-08",
+  "story": "exploring-caves",
+  "checks": [
+    {
+      "level": "E",
+      "offlineAudioDecoded": true
+    },
+    {
+      "level": "E",
+      "rootMenuLaunch": true,
+      "revision": 2,
+      "readingPages": 4,
+      "finalQuestions": 2,
+      "pictureDecoded": true,
+      "threeChoices": true,
+      "screenFits": true
+    },
+    {
+      "level": "F",
+      "rootMenuLaunch": true,
+      "revision": 2,
+      "readingPages": 4,
+      "finalQuestions": 3,
+      "pictureDecoded": true,
+      "threeChoices": true,
+      "screenFits": true
+    },
+    {
+      "level": "G",
+      "rootMenuLaunch": true,
+      "revision": 2,
+      "readingPages": 4,
+      "finalQuestions": 4,
+      "pictureDecoded": true,
+      "threeChoices": true,
+      "screenFits": true
+    },
+    {
+      "level": "H",
+      "rootMenuLaunch": true,
+      "revision": 2,
+      "readingPages": 4,
+      "finalQuestions": 4,
+      "pictureDecoded": true,
+      "threeChoices": true,
+      "screenFits": true
+    },
+    {
+      "level": "I",
+      "rootMenuLaunch": true,
+      "revision": 2,
+      "readingPages": 4,
+      "finalQuestions": 4,
+      "pictureDecoded": true,
+      "threeChoices": true,
+      "screenFits": true
+    },
+    {
+      "level": "L",
+      "rootMenuLaunch": true,
+      "revision": 2,
+      "readingPages": 8,
+      "finalQuestions": 2,
+      "pictureDecoded": true,
+      "threeChoices": true,
+      "screenFits": true
+    },
+    {
+      "level": "M",
+      "rootMenuLaunch": true,
+      "revision": 2,
+      "readingPages": 8,
+      "finalQuestions": 2,
+      "pictureDecoded": true,
+      "threeChoices": true,
+      "screenFits": true
+    },
+    {
+      "level": "N",
+      "rootMenuLaunch": true,
+      "revision": 2,
+      "readingPages": 8,
+      "finalQuestions": 2,
+      "pictureDecoded": true,
+      "threeChoices": true,
+      "screenFits": true
+    },
+    {
+      "level": "P",
+      "rootMenuLaunch": true,
+      "revision": 2,
+      "readingPages": 10,
+      "finalQuestions": 2,
+      "pictureDecoded": true,
+      "threeChoices": true,
+      "screenFits": true
+    },
+    {
+      "level": "R",
+      "rootMenuLaunch": true,
+      "revision": 2,
+      "readingPages": 12,
+      "finalQuestions": 1,
+      "pictureDecoded": true,
+      "threeChoices": true,
+      "screenFits": true
+    },
+    {
+      "menuViewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "screenFits": true
+    },
+    {
+      "menuViewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "screenFits": true
+    },
+    {
+      "teacherPdfLibrary": true,
+      "levels": 10,
+      "assessmentAndVocabularyFilesVerified": true
+    },
+    {
+      "localFileLaunch": true
+    }
+  ],
+  "linksChecked": 133,
+  "filesHashVerified": 967,
+  "errors": [],
+  "badRequests": [],
+  "publication": "local-only"
+}

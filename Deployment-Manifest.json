@@ -1,0 +1,4860 @@
+{
+  "created": "2026-12-08T13:22:49.565Z",
+  "story": "exploring-caves",
+  "levels": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "L",
+    "M",
+    "N",
+    "P",
+    "R"
+  ],
+  "entry": "index.html",
+  "publication": "local-only",
+  "files": [
+    {
+      "path": "Artwork-Credits.json",
+      "bytes": 688,
+      "sha256": "ebcc177e32fd30a818fd6ebfee74e28628df5331fe29dac5dc2a551f57d0900d"
+    },
+    {
+      "path": "Artwork-Prompts.json",
+      "bytes": 6682,
+      "sha256": "0b3b06e3d24d7a5c7e5e6f5a2103bebe571bd952895c4a19b0c44b6834a6e093"
+    },
+    {
+      "path": "assessment-pdfs/exploring-caves/exploring-caves-complete-assessment.pdf",
+      "bytes": 34844755,
+      "sha256": "1519f8d981795f8220ceb2372e6c3dbdbd8a5bed19f1e604fad9d368b11b583d"
+    },
+    {
+      "path": "assessment-pdfs/exploring-caves/index.html",
+      "bytes": 2181,
+      "sha256": "473347e349b88c12164c3d79e63f877ff0880100909cc2bec2cc0c1134922f0a"
+    },
+    {
+      "path": "assessment-pdfs/index.html",
+      "bytes": 1220,
+      "sha256": "c52310271407f3da0a5587b1297ce126ef5ef1f3274f96de401882d493554a90"
+    },
+    {
+      "path": "assessment-pdfs/library.css",
+      "bytes": 4746,
+      "sha256": "8c832611c26b67081296b023e2002c5e1672814872bda80a4ca9975e05fadf2d"
+    },
+    {
+      "path": "assessment-pdfs/library.js",
+      "bytes": 598,
+      "sha256": "792cd91873b4075c8279d9efc297aff541f4dea412d55578d9aaddbccf33cf7a"
+    },
+    {
+      "path": "assessment-pdfs/vocabulary/04-exploring-caves-Level-E-Vocabulary.pdf",
+      "bytes": 1795163,
+      "sha256": "aeca47b28224c7422bd576cf08a36e8183579c0e8f8b0ae94d9aef7d291c3aaa"
+    },
+    {
+      "path": "assets/answer-pad.png",
+      "bytes": 1126915,
+      "sha256": "9bc1c2ebb36b9f6d7dc95cbf5d41b94038929d3fd1267adda24cd50621ca580f"
+    },
+    {
+      "path": "assets/audio/questions/10078b51.wav",
+      "bytes": 156782,
+      "sha256": "456b5fd0ccb6bb889993c62d5730cb7b272f05aff98be476dd05b5e26a58b8ba"
+    },
+    {
+      "path": "assets/audio/questions/11bc2795.wav",
+      "bytes": 123932,
+      "sha256": "1a60bc8bfd336da57825243ec7be5decfb52f147df4e349de38ca93f11d3c100"
+    },
+    {
+      "path": "assets/audio/questions/12ebe07b.wav",
+      "bytes": 117100,
+      "sha256": "27df448fdb482c1883495547c9e2d5b30ef006785b612978d8a18a1cddd268ca"
+    },
+    {
+      "path": "assets/audio/questions/12f6b70e.wav",
+      "bytes": 123928,
+      "sha256": "b6b73cef86b900ee592face9bf84cd5cc504af0c803ab01d38a8d4f9a821a6b6"
+    },
+    {
+      "path": "assets/audio/questions/1331fbae.wav",
+      "bytes": 122830,
+      "sha256": "78a9f1dfd11bf7761c24eb32c3a7d3b849564d2458e69df23ea40d4759150c99"
+    },
+    {
+      "path": "assets/audio/questions/133623c4.wav",
+      "bytes": 369744,
+      "sha256": "5d17c512d6ca93bda3591356cb17cea5c57f85c27e2b916cf5fb14a775a06a44"
+    },
+    {
+      "path": "assets/audio/questions/1397ccea.wav",
+      "bytes": 117096,
+      "sha256": "5a4902a3ab180228764479bfd77728f8859e39c13d8f9aa1475b3864e68e6920"
+    },
+    {
+      "path": "assets/audio/questions/145efe74.wav",
+      "bytes": 374150,
+      "sha256": "a33797b69d82715ee4bdd9fcc194d5de16eb90777c5e13f38c897a7d18a21d54"
+    },
+    {
+      "path": "assets/audio/questions/147917b1.wav",
+      "bytes": 327196,
+      "sha256": "86fd087d3d7194cd42d59d3fad463afba27e73e23c13288e991468ffe5662582"
+    },
+    {
+      "path": "assets/audio/questions/14b823e9.wav",
+      "bytes": 124810,
+      "sha256": "f656e1d506a99b8a1a9e95ed8be3c10ed09792d0b21c5ebc40908cbe42f1ec9f"
+    },
+    {
+      "path": "assets/audio/questions/1501fb82.wav",
+      "bytes": 549870,
+      "sha256": "29b45d727409e10769ea1381a799a9025f8b18fbb76126648601a676a9b2999a"
+    },
+    {
+      "path": "assets/audio/questions/15130c3c.wav",
+      "bytes": 118638,
+      "sha256": "71689de91156c74176680e781a807517c29d42078042ffac24bf402752635258"
+    },
+    {
+      "path": "assets/audio/questions/1519a29f.wav",
+      "bytes": 111804,
+      "sha256": "3166c28ec1a0c24178e572da43c4ea4a9979d6539c1a76f4333c6f57297f8b19"
+    },
+    {
+      "path": "assets/audio/questions/15a90601.wav",
+      "bytes": 147522,
+      "sha256": "911a7b07194083e6661a132e1a504cc3a665141f47277f0827bde4611f88eb6e"
+    },
+    {
+      "path": "assets/audio/questions/15bf7957.wav",
+      "bytes": 129884,
+      "sha256": "5cfb992535f4360b93c645f42b96dc06322ec8ee79cc55dd6685ae4f10324039"
+    },
+    {
+      "path": "assets/audio/questions/16d03f6b.wav",
+      "bytes": 112466,
+      "sha256": "3d4c5f3192bbc797df37ff0f31877112779019f6f8da7a70523b6d7fb0fa9f3d"
+    },
+    {
+      "path": "assets/audio/questions/16d72702.wav",
+      "bytes": 258416,
+      "sha256": "86662642a41ef13f0c6c4a93ed6296cf5f09d3ef2024a6f6710feb0c3a4d9f73"
+    },
+    {
+      "path": "assets/audio/questions/170f98a7.wav",
+      "bytes": 127456,
+      "sha256": "1e4fdd30478422b62d9c76fc385a30bfb85e10a2151bcba93930db273399d344"
+    },
+    {
+      "path": "assets/audio/questions/17ea745.wav",
+      "bytes": 108940,
+      "sha256": "fada7afe5d6ac3168e796775c0f12d3e401f78ef94fea6e6338f2d0b67384e26"
+    },
+    {
+      "path": "assets/audio/questions/18172244.wav",
+      "bytes": 100562,
+      "sha256": "f559aaac961c046c3cdd10238cc1dc1bc6eceee20d70871fe8e9f268966c2a50"
+    },
+    {
+      "path": "assets/audio/questions/182f88db.wav",
+      "bytes": 125254,
+      "sha256": "dfbc121ac1177f8e10a2e27f4db776dd5de93a162659ca2c37874b3edeb04651"
+    },
+    {
+      "path": "assets/audio/questions/1844f415.wav",
+      "bytes": 138700,
+      "sha256": "fad9aae217573273c59450f0edc8c3a142863a6075bb32ef9e0d0b169f607b28"
+    },
+    {
+      "path": "assets/audio/questions/1867db06.wav",
+      "bytes": 220054,
+      "sha256": "67a4c0ec45fb26898b13bad0dd36af11d9c9cb743ec53a09a11a58ef61795a03"
+    },
+    {
+      "path": "assets/audio/questions/18eb1385.wav",
+      "bytes": 268118,
+      "sha256": "252ef6d65d8313a7841c3d533dbe8e14041e9f727ee079cee726c242a0f0b0ab"
+    },
+    {
+      "path": "assets/audio/questions/196461ac.wav",
+      "bytes": 225784,
+      "sha256": "966072be4a466dfe031b565f1e01e4466831edaea5e6e179333175646b3cae37"
+    },
+    {
+      "path": "assets/audio/questions/1969fc62.wav",
+      "bytes": 323228,
+      "sha256": "16a6fa72836d326e80e14e390e9a26c0a97502d517f9f9213b2cc9b6b44ef793"
+    },
+    {
+      "path": "assets/audio/questions/19736119.wav",
+      "bytes": 163832,
+      "sha256": "8beb89e22406bb6c98bdb06f43df15c863868a029d74e68000e9f8c22b71c52f"
+    },
+    {
+      "path": "assets/audio/questions/1982faa3.wav",
+      "bytes": 407450,
+      "sha256": "8ed9ff1a08fdc9b3491fda7c20b3c0c1c6b0a866fd17992ea9725db11bec55a0"
+    },
+    {
+      "path": "assets/audio/questions/19bde46a.wav",
+      "bytes": 121066,
+      "sha256": "4ed1ecb4e07e7cd22d46822ae9e681b8c9de6104375a5e24436c5855f7ce5701"
+    },
+    {
+      "path": "assets/audio/questions/1a022542.wav",
+      "bytes": 102546,
+      "sha256": "145cdca7ab4a52316f3bffdfe6b56ba9620d97f1b9784eb56c20d68b27e16d5b"
+    },
+    {
+      "path": "assets/audio/questions/1b40d787.wav",
+      "bytes": 143548,
+      "sha256": "23319e6875f84d870f4ef605b50d94d571529fb53abe62cbd264f18ca775dbae"
+    },
+    {
+      "path": "assets/audio/questions/1c42df48.wav",
+      "bytes": 124808,
+      "sha256": "8e270b5f0db1e2430f05564b5ed8ad69ad0a0cb10caa62b20dec7382a4dbf528"
+    },
+    {
+      "path": "assets/audio/questions/1c888731.wav",
+      "bytes": 310436,
+      "sha256": "802043a373aec38a8aa02b23281cbe446b9a8aa39a953ba882172566da4625e0"
+    },
+    {
+      "path": "assets/audio/questions/1c94c6b6.wav",
+      "bytes": 112028,
+      "sha256": "b27e87af59d007f5488f282ec09eb084ca44337caad12dc04ac7a2e1faac8eed"
+    },
+    {
+      "path": "assets/audio/questions/1cb18120.wav",
+      "bytes": 156782,
+      "sha256": "afabca399962cd3333b94c0c2cbd19a714dd7dca19e931608cffd737636c4598"
+    },
+    {
+      "path": "assets/audio/questions/1d3c58c4.wav",
+      "bytes": 153910,
+      "sha256": "4a4faf16d426589a9d56c052df404d8cbc6e33dcff70b09fd0ee740310d3f6ba"
+    },
+    {
+      "path": "assets/audio/questions/1d462188.wav",
+      "bytes": 122166,
+      "sha256": "6ce22a10ce530b4bd3e898fd37f49d5153c123b71b46f7be8b4e449bf7a001cc"
+    },
+    {
+      "path": "assets/audio/questions/1d4b634e.wav",
+      "bytes": 149942,
+      "sha256": "a601b7110325faf82f74e77dd73cd4dc36a522899771e234045b6c8875372f43"
+    },
+    {
+      "path": "assets/audio/questions/1d6ef9d8.wav",
+      "bytes": 206162,
+      "sha256": "fe652141b3213012da67de37aac8b87d7316e90824264c5725ab729035715fed"
+    },
+    {
+      "path": "assets/audio/questions/1dca91b9.wav",
+      "bytes": 93064,
+      "sha256": "4b8d092f4eb5c5b73d43b788088b8ee5f9fedc4dd4a35453241b669c2cb4c4cd"
+    },
+    {
+      "path": "assets/audio/questions/1de208d5.wav",
+      "bytes": 348810,
+      "sha256": "677954fe5baf0f80ba0ec3f0ac21130b051b3cc44a312403ee5297f37d189f8e"
+    },
+    {
+      "path": "assets/audio/questions/1e37f94e.wav",
+      "bytes": 140910,
+      "sha256": "d1d2cac42101bd16ba7412c429d6af989b8953c7ab23a7168a869ecc82214b64"
+    },
+    {
+      "path": "assets/audio/questions/1f0adf62.wav",
+      "bytes": 119958,
+      "sha256": "cbb5b3176497c1dd60402ce800d3d03df8e3b4fa5bc967a0d44442adcfd3c681"
+    },
+    {
+      "path": "assets/audio/questions/1f3ab3ed.wav",
+      "bytes": 225344,
+      "sha256": "16c73d11ca946d9c091b6b3622d8f0990231cfcfa75a8faac2aed58991adce96"
+    },
+    {
+      "path": "assets/audio/questions/1f3f136b.wav",
+      "bytes": 193386,
+      "sha256": "aa8375436af510c6ae71f3af152b4f5ea3ca4922e7d44d2a0e4761d3b12b0c06"
+    },
+    {
+      "path": "assets/audio/questions/1f815aab.wav",
+      "bytes": 103868,
+      "sha256": "bf71ea6a675975406b99aaa7bfee934f94f356e42a406707d5a827e65d560590"
+    },
+    {
+      "path": "assets/audio/questions/204199af.wav",
+      "bytes": 168468,
+      "sha256": "5aee4054d6f9f5bc42334cede066ca5080641fd8dd5b464dadafd30ab9c09923"
+    },
+    {
+      "path": "assets/audio/questions/21659e92.wav",
+      "bytes": 101884,
+      "sha256": "515bdc4e205fa0a3cb1190e4a9835a27a64c03f37a2be9e9adf081a68b03d3ac"
+    },
+    {
+      "path": "assets/audio/questions/218641b6.wav",
+      "bytes": 157220,
+      "sha256": "db36e53e018c35878e1ed468c613706a990fabf54ab47ab413a0b5b32810c99e"
+    },
+    {
+      "path": "assets/audio/questions/22ad947a.wav",
+      "bytes": 92182,
+      "sha256": "923930b573c135d56d7b9637a8bf5664711209b52cee4a4f237c7f20d61bf942"
+    },
+    {
+      "path": "assets/audio/questions/22fdb518.wav",
+      "bytes": 150166,
+      "sha256": "3911956a1cc396f7233b08acb121599ed0e60d0fb7863f760c433f8ccad7edf4"
+    },
+    {
+      "path": "assets/audio/questions/2337159b.wav",
+      "bytes": 145760,
+      "sha256": "8eae72398d8131112141017836dea578f329cdfdb42ca5c52ab4fc5b72f91d31"
+    },
+    {
+      "path": "assets/audio/questions/236731eb.wav",
+      "bytes": 329402,
+      "sha256": "327d2cbdac1754ace9a62998fdd281ec830451afd727ec958aef75bdb807177b"
+    },
+    {
+      "path": "assets/audio/questions/23bc2672.wav",
+      "bytes": 149726,
+      "sha256": "306f9d148e59bc5260b0719200b46cc6840218fbb3ae00bc929ecc5e3a49d5df"
+    },
+    {
+      "path": "assets/audio/questions/23c46fd9.wav",
+      "bytes": 138036,
+      "sha256": "15c1b863369c0b16b2e86c67cf4e1426930d22e1dcec9ec11e5dc517ed880ab1"
+    },
+    {
+      "path": "assets/audio/questions/2431aefa.wav",
+      "bytes": 361596,
+      "sha256": "698ed60b49264ff568cf5454703ecfcf07c449ac3f33f3922b0ed51bb7de9a19"
+    },
+    {
+      "path": "assets/audio/questions/25042008.wav",
+      "bytes": 112466,
+      "sha256": "07cadabcbefe943c01ba889bd72d7ec45a55d465210b9409d7efbf2f182ea137"
+    },
+    {
+      "path": "assets/audio/questions/254a53d1.wav",
+      "bytes": 112462,
+      "sha256": "aa9e86c82c94091044c9e9e1c380cb1901eaec549616f5a69fc4a59a778c1b14"
+    },
+    {
+      "path": "assets/audio/questions/257784df.wav",
+      "bytes": 122606,
+      "sha256": "49bd4ebd1fc698505a7389d7ce50dd3f7079e793198295d02f3288def9edcd17"
+    },
+    {
+      "path": "assets/audio/questions/25d4228b.wav",
+      "bytes": 127016,
+      "sha256": "dcafc2b4bf4f7d41a802427ee5c32b0e5faf4f97860f74bfe9e86ed4330082f8"
+    },
+    {
+      "path": "assets/audio/questions/25d6c944.wav",
+      "bytes": 124590,
+      "sha256": "e3c45101efbf77d3dfa3845f2de1e86c8491f34fe0c76a77656f033049f4825e"
+    },
+    {
+      "path": "assets/audio/questions/25dc6583.wav",
+      "bytes": 150826,
+      "sha256": "31822f85e51fb1036f4901e95136d1942bcbb43776232efa05866b78d5001be9"
+    },
+    {
+      "path": "assets/audio/questions/2660de07.wav",
+      "bytes": 186100,
+      "sha256": "3f9f588e39955efaae6e4a6d17501c26b0f72943fd02b6bdc1fa0e304cfed8af"
+    },
+    {
+      "path": "assets/audio/questions/267f9d74.wav",
+      "bytes": 307578,
+      "sha256": "b00b70fada1b97675fda2539e218c149a1500ee0f3e22d136ff671475486ceba"
+    },
+    {
+      "path": "assets/audio/questions/2735902c.wav",
+      "bytes": 139144,
+      "sha256": "a5e1bcb123fb42d92b32f4fc9037b31c77fdb94b2f13554b1564f0960e1204ba"
+    },
+    {
+      "path": "assets/audio/questions/27b4b39a.wav",
+      "bytes": 129660,
+      "sha256": "7fc824b718f4f4dcb81cf6354188a2d45bf68c3e84a4f173dbb1fee0c75c2a45"
+    },
+    {
+      "path": "assets/audio/questions/27ca7701.wav",
+      "bytes": 162072,
+      "sha256": "088b047a8218e073376aa140ff216633651cb8c7174fde6237d05c8b21894317"
+    },
+    {
+      "path": "assets/audio/questions/27d3d4c2.wav",
+      "bytes": 108498,
+      "sha256": "7e367d43b8487ec7c64cc143779a21d3d3337ae3bca3a69a2ee006c8de61c7c5"
+    },
+    {
+      "path": "assets/audio/questions/27f2df15.wav",
+      "bytes": 254670,
+      "sha256": "18c5707f4fcbbacf684b8a0e9da67addd6834e7e071706e18ea33cb70b0a16eb"
+    },
+    {
+      "path": "assets/audio/questions/282fe595.wav",
+      "bytes": 396864,
+      "sha256": "7b1b6ed591db7eafa0542a2a9372032f51121532ff4151228c4d3cc88609adc2"
+    },
+    {
+      "path": "assets/audio/questions/2870faf7.wav",
+      "bytes": 210356,
+      "sha256": "c7753b2c51e60fce825454f79363c8f83c89e156712fb4e99e3b9f9f3cc2e0bb"
+    },
+    {
+      "path": "assets/audio/questions/287a687c.wav",
+      "bytes": 269662,
+      "sha256": "250a900f165a097f517fb6e52d14e9b6b4bcc083f6a3e3fc225f3d483ef91523"
+    },
+    {
+      "path": "assets/audio/questions/28c0e6ca.wav",
+      "bytes": 145978,
+      "sha256": "d24e04d6970bba6a77d67164751e36ca3f2211e0ee6ccced57e0f2975674188c"
+    },
+    {
+      "path": "assets/audio/questions/2990344f.wav",
+      "bytes": 104530,
+      "sha256": "6c19d97154f6b5ba46f4170dcf8ceb431eb59b71085b1c8c848af1c00ec431a9"
+    },
+    {
+      "path": "assets/audio/questions/29a2f2f5.wav",
+      "bytes": 165816,
+      "sha256": "afe41eb2227900c73beaca5cac71791962574d5a0aa114e1edc61f94ad718780"
+    },
+    {
+      "path": "assets/audio/questions/29d3faf7.wav",
+      "bytes": 103206,
+      "sha256": "a3a10bbf42cfadd42a929bd7c1cd3f76f5f33388822d2081bf54def8287b6321"
+    },
+    {
+      "path": "assets/audio/questions/2a4cdf91.wav",
+      "bytes": 93728,
+      "sha256": "a826554ccb7527e06fdcb5cd24f31ab81718361e2b153b8672bd2436ea576ab7"
+    },
+    {
+      "path": "assets/audio/questions/2b632b8e.wav",
+      "bytes": 103870,
+      "sha256": "baaa79cc6ceb55765c8d2865b4e99e2a91187c588b10f262a2784b6115594285"
+    },
+    {
+      "path": "assets/audio/questions/2b63e059.wav",
+      "bytes": 241436,
+      "sha256": "4c439a2abf8b9469a809dd1fb86efad527cb94370858fa926d4adcef8a8b9c2b"
+    },
+    {
+      "path": "assets/audio/questions/2cb59a0.wav",
+      "bytes": 128114,
+      "sha256": "c903ff37c4117409174f05793e819c18ad2818f269f07713fa6e8948fd7a6506"
+    },
+    {
+      "path": "assets/audio/questions/2ce4599d.wav",
+      "bytes": 175520,
+      "sha256": "e6aff5bde876c4c6c05e71f0eea343fab1eb17ffeea0107570e2192e971ccd1e"
+    },
+    {
+      "path": "assets/audio/questions/2e3d2a30.wav",
+      "bytes": 115994,
+      "sha256": "46ecc170ba07039180bfd9aa012146e8b528e2e1365fc079d0cd9e680755c84d"
+    },
+    {
+      "path": "assets/audio/questions/2e4afa33.wav",
+      "bytes": 136496,
+      "sha256": "5a4ec0c663688df2846a297b0b1f61fcbb0be64236d1c46cdb4cfb67e72b661b"
+    },
+    {
+      "path": "assets/audio/questions/2e84f817.wav",
+      "bytes": 237028,
+      "sha256": "ed0511669d8b5f71da18b94449e1c28aef0dd3f0e5423204c43da14e00c7cd81"
+    },
+    {
+      "path": "assets/audio/questions/2ea122d8.wav",
+      "bytes": 134508,
+      "sha256": "3ec152115dd47918a9245c280544093e77087619231e034d0a17276eb34d07c2"
+    },
+    {
+      "path": "assets/audio/questions/2ecb0b61.wav",
+      "bytes": 138700,
+      "sha256": "cf666a36601bee0984299f30d661fe0bfaa031b40f644ab5b7c010ab0605e499"
+    },
+    {
+      "path": "assets/audio/questions/2f32070c.wav",
+      "bytes": 313316,
+      "sha256": "16bd363f7e0e0a612796bfb4d7abb117a1cbd682ff2e31f2ba17bb694bec1b55"
+    },
+    {
+      "path": "assets/audio/questions/2f56ef09.wav",
+      "bytes": 300080,
+      "sha256": "de07b24d8c8c51ba08f9fc1b1cc8420ae4f566198b6883a8d371cf8a44dddbda"
+    },
+    {
+      "path": "assets/audio/questions/2fff936b.wav",
+      "bytes": 153250,
+      "sha256": "68207a6fd142455660cac9441e7dd2596c776effe8ff4462fa5664a903f94066"
+    },
+    {
+      "path": "assets/audio/questions/3066f7b8.wav",
+      "bytes": 206390,
+      "sha256": "138f9b0c611fb97bf6da2db9c26df07bffd5901fd8b18c52fe85bfcb8e2f48f5"
+    },
+    {
+      "path": "assets/audio/questions/312edad.wav",
+      "bytes": 107176,
+      "sha256": "7b2286b5b8b723296ff6506248e2b1c10d4968d035b22b5d0c51c2690d15dd24"
+    },
+    {
+      "path": "assets/audio/questions/31623f07.wav",
+      "bytes": 130542,
+      "sha256": "1d0ce3fcc1fb69be9c94ded9e20663120f39aae41de23527e528af492e3f6ae9"
+    },
+    {
+      "path": "assets/audio/questions/31f92e6e.wav",
+      "bytes": 112690,
+      "sha256": "c55c910ce7599337091ef237a884a27e13b13cfe0e605e8d71cfa73f0b464557"
+    },
+    {
+      "path": "assets/audio/questions/324b0a76.wav",
+      "bytes": 114226,
+      "sha256": "48dee5fc5bb31ecc1cc0e0eada3c50f746ad9d33c776ef39562b414b19265cc5"
+    },
+    {
+      "path": "assets/audio/questions/32594d83.wav",
+      "bytes": 344178,
+      "sha256": "602546d8cc073bc47c236d06501fa331ebfed66a3d4608df0e8afd99eeaf8fc9"
+    },
+    {
+      "path": "assets/audio/questions/325e25ae.wav",
+      "bytes": 184340,
+      "sha256": "ef45fb9a40e11e0c0dfc14aa16dfd53b28909d39475436e23fa610366a6fe562"
+    },
+    {
+      "path": "assets/audio/questions/330b1240.wav",
+      "bytes": 143992,
+      "sha256": "3ed1dc17074afc719d0cb65a1c7c21c3f36d016e30fd07edf51117edace03eb7"
+    },
+    {
+      "path": "assets/audio/questions/33137bb9.wav",
+      "bytes": 347262,
+      "sha256": "1c0c60ed10780e172af192ca2b2b5dab46b9d46ec4e8953f403c4d344462867e"
+    },
+    {
+      "path": "assets/audio/questions/332bb894.wav",
+      "bytes": 277814,
+      "sha256": "5d435d4254f67a5ed71157ee01e7059632b42c4553845aa0ab2ab3099fb5519c"
+    },
+    {
+      "path": "assets/audio/questions/33475f08.wav",
+      "bytes": 303394,
+      "sha256": "b122482c8189f7a7c1d460f6eded3859171f37663acdb616a1369bbe635b9c7d"
+    },
+    {
+      "path": "assets/audio/questions/33888757.wav",
+      "bytes": 587560,
+      "sha256": "4ba7da146d2587d7a25c9a66e11478b75cd1f886a330b34af91d6131985818c3"
+    },
+    {
+      "path": "assets/audio/questions/33c0dc8f.wav",
+      "bytes": 132086,
+      "sha256": "c3a82bf5486801e563ab5db67cfe325e8cced1aaf417d92253211179b50eabda"
+    },
+    {
+      "path": "assets/audio/questions/345241c3.wav",
+      "bytes": 94166,
+      "sha256": "4e55d6a79506c3814fc6c54a776879c46342cb058820b8242a9401d09cc5774d"
+    },
+    {
+      "path": "assets/audio/questions/34588151.wav",
+      "bytes": 288838,
+      "sha256": "efaba8cb86e1230d4ee0b705d13388f656c774ae6b982419fa4f996f5fbf46ac"
+    },
+    {
+      "path": "assets/audio/questions/34873385.wav",
+      "bytes": 340210,
+      "sha256": "1ee2f55ae7f3b5dd2090aaadba592bacddc9500f11f782c96c7fd3b00fcaabbb"
+    },
+    {
+      "path": "assets/audio/questions/3488df35.wav",
+      "bytes": 165158,
+      "sha256": "c5e45bbc36453702a08160dc82a638d61a4da79dcb3512a52752e49b931579dc"
+    },
+    {
+      "path": "assets/audio/questions/3581b4bf.wav",
+      "bytes": 116652,
+      "sha256": "b9f4077c894a17cb73939488104d9218fc97d9da57c9089d35ca1c140d7e235f"
+    },
+    {
+      "path": "assets/audio/questions/3593745d.wav",
+      "bytes": 269216,
+      "sha256": "faba131422fc178cac99784f3d7db53b37905ec75169bd8f98483e3b75de7a44"
+    },
+    {
+      "path": "assets/audio/questions/35c41f8a.wav",
+      "bytes": 182570,
+      "sha256": "1da07cbb2133cf66cc7eb621de84d5917d4681d215e8c33f67e0c32d5b873699"
+    },
+    {
+      "path": "assets/audio/questions/36e16fdd.wav",
+      "bytes": 100782,
+      "sha256": "d2780e9a350acf9f1897b4509040ab56716b49d2fb3205144a263d87a7446a68"
+    },
+    {
+      "path": "assets/audio/questions/372f1b83.wav",
+      "bytes": 172870,
+      "sha256": "6e4b0a075159412911051534e41370413048e7e1f65e9aa4bd800f52c16e0a48"
+    },
+    {
+      "path": "assets/audio/questions/3788e53e.wav",
+      "bytes": 123270,
+      "sha256": "fb6c39c33a8639de12affa6a0208fa2a931bd3e6ba880d58346b5269137613d4"
+    },
+    {
+      "path": "assets/audio/questions/37a25096.wav",
+      "bytes": 115108,
+      "sha256": "edab0f6b878f8187b9ee016e6b104a395615c17fa16cde3aa3fd71c7627247b0"
+    },
+    {
+      "path": "assets/audio/questions/37ee06c6.wav",
+      "bytes": 491664,
+      "sha256": "ef0fac29ed7b96c8a707eec816dd10b5ea8168a4131ccd052f45d7577f417081"
+    },
+    {
+      "path": "assets/audio/questions/38283a2c.wav",
+      "bytes": 306700,
+      "sha256": "e5d582ff2457e8b210d0dad6857a77db45eff65c73dfc63cf96ced3936039c3e"
+    },
+    {
+      "path": "assets/audio/questions/38b9edc6.wav",
+      "bytes": 389370,
+      "sha256": "c15595dd2257772a09acaa39881b55ec796a13ed3b6f661a996d2dde5f69f905"
+    },
+    {
+      "path": "assets/audio/questions/39e4148f.wav",
+      "bytes": 113786,
+      "sha256": "d72fcd5b67f09d60eba74b4c7951706a88e359addf709bfd1576137dae15b68b"
+    },
+    {
+      "path": "assets/audio/questions/3a6be750.wav",
+      "bytes": 114672,
+      "sha256": "a0beec9e727679201ddaf33d33f9c22cbffc9f54e0d5e6141495967a07ef70fd"
+    },
+    {
+      "path": "assets/audio/questions/3aefabb1.wav",
+      "bytes": 126352,
+      "sha256": "1de499c620004dd96f2f2dbadf6288be24d853922f94d8b8554228a4a72fdf44"
+    },
+    {
+      "path": "assets/audio/questions/3c82d5ad.wav",
+      "bytes": 125916,
+      "sha256": "bd1e1d3ed30b8e2b8a51cc186eae50902633d220625d5b9b278b7485eb82b86b"
+    },
+    {
+      "path": "assets/audio/questions/3cbd611a.wav",
+      "bytes": 170446,
+      "sha256": "2d73695158d07b28fb8f19a90edc4c92ca22e2743ef12fb23d234a3d76497c77"
+    },
+    {
+      "path": "assets/audio/questions/3ceb922.wav",
+      "bytes": 161852,
+      "sha256": "c1cba61a3534d664fdfe55b0233cd53a9b0169b93039334087f49f6319843464"
+    },
+    {
+      "path": "assets/audio/questions/3d2486cf.wav",
+      "bytes": 134288,
+      "sha256": "646d3e24740a6317564a88a3745ed8ca8a97eee6d1196d9d9a751ec9c08372e1"
+    },
+    {
+      "path": "assets/audio/questions/3dbed960.wav",
+      "bytes": 242986,
+      "sha256": "3917f49c0c43b254a0b08571fa289c577ebb23c413ad2d11a3e32a3cc80594f7"
+    },
+    {
+      "path": "assets/audio/questions/3f18f190.wav",
+      "bytes": 149284,
+      "sha256": "14722ca0ab0d3978c2aa278d1fed4693f0c543219b46f2fa277b174c868e6a85"
+    },
+    {
+      "path": "assets/audio/questions/3f637221.wav",
+      "bytes": 252896,
+      "sha256": "d3b865363bf340778ae813c9f011e927f4febe3f5f7f02fe411bcdc8e8769346"
+    },
+    {
+      "path": "assets/audio/questions/42182082.wav",
+      "bytes": 329402,
+      "sha256": "fa8189c01d1d8c16c18681e0a5a3e9bc2144477d228dfd2857818ea9aa681271"
+    },
+    {
+      "path": "assets/audio/questions/4230b42d.wav",
+      "bytes": 252018,
+      "sha256": "5a4803dbb854cc362ed86277f97043a959091e87c898459d5e75f9ba87c1635d"
+    },
+    {
+      "path": "assets/audio/questions/42776665.wav",
+      "bytes": 159422,
+      "sha256": "47c36f0d78abf7aa2ad7ca6825419d57471424c7212074be440ed5aeb2108254"
+    },
+    {
+      "path": "assets/audio/questions/428d46eb.wav",
+      "bytes": 415828,
+      "sha256": "8179346fea5f4d8650b7c4ac2680814f1711618a2fe05c682d228827f7908baf"
+    },
+    {
+      "path": "assets/audio/questions/430ff351.wav",
+      "bytes": 260840,
+      "sha256": "5a41b0dc20e9b64001ca232ce877f5f06bba521d31734c82554ac42c592d8442"
+    },
+    {
+      "path": "assets/audio/questions/432938d2.wav",
+      "bytes": 167364,
+      "sha256": "23e147471aaf633297ab5a128862060d945ceb7c1d951dfdd4e9b4961c04d04f"
+    },
+    {
+      "path": "assets/audio/questions/43aec1d0.wav",
+      "bytes": 288402,
+      "sha256": "9378067067fb4e7e7b1c95f5ccb095cb9d85ae80b1290f6998d931f835a0cdee"
+    },
+    {
+      "path": "assets/audio/questions/43b549a4.wav",
+      "bytes": 141790,
+      "sha256": "8138403e076d230ba5c7f2ad5a0fe89beb42f7607f30dddc3534e222d81cefe2"
+    },
+    {
+      "path": "assets/audio/questions/43c442b9.wav",
+      "bytes": 425524,
+      "sha256": "761d06e89104d419620ea172e86ef12434ec8250c1a0339af88d886694dbaafd"
+    },
+    {
+      "path": "assets/audio/questions/4403291d.wav",
+      "bytes": 239234,
+      "sha256": "c929ba953356ca73ae37d116209640d12556cdd9e259d62578d2a14329d4b64d"
+    },
+    {
+      "path": "assets/audio/questions/44135241.wav",
+      "bytes": 124814,
+      "sha256": "9a6b0a4240a7bae7a9c4cc85926f4d9cafd32eb4d3d34cc33db17c78f3a02e45"
+    },
+    {
+      "path": "assets/audio/questions/44695317.wav",
+      "bytes": 122830,
+      "sha256": "546c576526da84d9aea7ff356cde2fb5e219341e1372020b2d675582f255b840"
+    },
+    {
+      "path": "assets/audio/questions/44973efe.wav",
+      "bytes": 284652,
+      "sha256": "fee1d15905e557476c56418169aed5ee4cbc3a42a5defb07983912a0d62fcf31"
+    },
+    {
+      "path": "assets/audio/questions/45187612.wav",
+      "bytes": 141788,
+      "sha256": "560290d3bad2bdf55a2d2ff95bc1bdc1213d4f747bf825b4696dfdaa83ba6185"
+    },
+    {
+      "path": "assets/audio/questions/451c5786.wav",
+      "bytes": 137604,
+      "sha256": "dae767d48d2bc68150ebc8defa162b5c776b5f700571541da0e2a89a4e65fc6a"
+    },
+    {
+      "path": "assets/audio/questions/454ddfdd.wav",
+      "bytes": 113346,
+      "sha256": "b8f421ceb1b5e0abfdb52103a312f45065ea953c3d8e46d483207fc9257d6f83"
+    },
+    {
+      "path": "assets/audio/questions/468905b7.wav",
+      "bytes": 130762,
+      "sha256": "8f27390799a238d74217d4791cd64a856eb7b5930adf622f7f17066c8a016786"
+    },
+    {
+      "path": "assets/audio/questions/468efca4.wav",
+      "bytes": 191396,
+      "sha256": "e449d681e06ba3ce73d11abe333dd754be3e3075c37bc70198201b23570b7c54"
+    },
+    {
+      "path": "assets/audio/questions/46b54273.wav",
+      "bytes": 134072,
+      "sha256": "e0915b953391186318550c8c85692a90a669ca682c1cb3306f375391d65cc243"
+    },
+    {
+      "path": "assets/audio/questions/473c01d3.wav",
+      "bytes": 329186,
+      "sha256": "23315eae39e116a57d8d19706327fccc339fe28fcf5ba092fd3364863264e17f"
+    },
+    {
+      "path": "assets/audio/questions/47d1bfc9.wav",
+      "bytes": 121064,
+      "sha256": "346fdcabef8606db59c2751fd7d154f745dd63acc48d4b14b8ca0508256469f1"
+    },
+    {
+      "path": "assets/audio/questions/48c0d488.wav",
+      "bytes": 107834,
+      "sha256": "267dd8529954429c3e7a44bac2a7ab2e62d4cef98cc7e2d0b1d0da603ae3c77f"
+    },
+    {
+      "path": "assets/audio/questions/498c5f23.wav",
+      "bytes": 109160,
+      "sha256": "6ee051157c13d212693cd69a8d445bc4c3442065535ab55312f432fb033eb685"
+    },
+    {
+      "path": "assets/audio/questions/49cf5fb5.wav",
+      "bytes": 134290,
+      "sha256": "46fd4ea0febd7adc86764a1016f50a496585ed861a2b09ea2d48595f0e0c9ada"
+    },
+    {
+      "path": "assets/audio/questions/4a98f222.wav",
+      "bytes": 136714,
+      "sha256": "25d08de412dc8d48d50d1606463cf1d05948551344788732527ea9b849acc6e8"
+    },
+    {
+      "path": "assets/audio/questions/4ae24b98.wav",
+      "bytes": 118200,
+      "sha256": "fe25eed96d80a0eb2c0661b39ee32dd977e85cdea64ca9563c7726f3ec1d1d6f"
+    },
+    {
+      "path": "assets/audio/questions/4aec8191.wav",
+      "bytes": 343282,
+      "sha256": "849388a0e555db68e4f644d6ef76423efff8182a66580854f3471e8239a6b57d"
+    },
+    {
+      "path": "assets/audio/questions/4b1d12c9.wav",
+      "bytes": 382534,
+      "sha256": "552eac85c2f708ad3f183d011c395a7aa88f6582a64b9443746821734119038c"
+    },
+    {
+      "path": "assets/audio/questions/4b7549cf.wav",
+      "bytes": 254004,
+      "sha256": "043ee1aac924584ecd257369aa3bd883cab2ac49dd946185f921135d252516f6"
+    },
+    {
+      "path": "assets/audio/questions/4bd19aad.wav",
+      "bytes": 181254,
+      "sha256": "da675f561db5c915160954e0873728d1cf3324a36a1b2802263fc1b8714fb48b"
+    },
+    {
+      "path": "assets/audio/questions/4bd7097b.wav",
+      "bytes": 421112,
+      "sha256": "0a0f6aefbfac014da73734bcd625d6a13e24378ec8ca99d6b5ef2bfc5d1141c9"
+    },
+    {
+      "path": "assets/audio/questions/4c2d8911.wav",
+      "bytes": 342190,
+      "sha256": "386bd9ca843022d468bb71739ffb52c42390587dc7e229e68353fbccbde161f3"
+    },
+    {
+      "path": "assets/audio/questions/4ccd8f5c.wav",
+      "bytes": 116214,
+      "sha256": "f30647062db97b5cd95b26e8bebe14ac4128adc122f6b436ca90459ff5b6f445"
+    },
+    {
+      "path": "assets/audio/questions/4ccef231.wav",
+      "bytes": 335802,
+      "sha256": "644eb121552b0250a0b94e0a05a6c58a17b714b570c677760c0743c39fb0b48e"
+    },
+    {
+      "path": "assets/audio/questions/4d8292e0.wav",
+      "bytes": 200652,
+      "sha256": "2ed7f71ca9fee6fd3ff2927978f88aa56862d3b31836f91c3b9a34e598340b87"
+    },
+    {
+      "path": "assets/audio/questions/4d8d418a.wav",
+      "bytes": 119520,
+      "sha256": "1525a8c6599a090a7de64a2546a336dfc4c8ae2ac4928f94b1366e75f0f3a888"
+    },
+    {
+      "path": "assets/audio/questions/4e2fbe0c.wav",
+      "bytes": 128340,
+      "sha256": "5d7229575999de821c62a8d3f6093f59f6baaced1100cfaf7281a00465271a64"
+    },
+    {
+      "path": "assets/audio/questions/4e461d1b.wav",
+      "bytes": 112248,
+      "sha256": "0f726e89d21ee8c1e00c3674440f10a93d11088d25bced26e87e1c12e69d4181"
+    },
+    {
+      "path": "assets/audio/questions/4e4b59b1.wav",
+      "bytes": 321028,
+      "sha256": "6fa11d9a37a7fef90fd7ab21408e9c2686cddd54c42c58c2d6504233c9ada03a"
+    },
+    {
+      "path": "assets/audio/questions/4ea4472d.wav",
+      "bytes": 235708,
+      "sha256": "8de980d74a708266cade67ca890f581509accd6c8723765328a98d231846c78d"
+    },
+    {
+      "path": "assets/audio/questions/4ed8e3c7.wav",
+      "bytes": 118644,
+      "sha256": "c374ea105468c140f0b413de846362434ac1490074a425df53b88f3fe34738c4"
+    },
+    {
+      "path": "assets/audio/questions/4fee9122.wav",
+      "bytes": 118420,
+      "sha256": "e15fd059f7a250269643c9fd4249181e0c9eb32baa9a4b8d214f5e475b04a35e"
+    },
+    {
+      "path": "assets/audio/questions/51a7f880.wav",
+      "bytes": 137598,
+      "sha256": "ce84c5eec3a514325946ebf8163c2c17e7ae193e5d927ee44ffd0460d0a69479"
+    },
+    {
+      "path": "assets/audio/questions/51d0212e.wav",
+      "bytes": 138920,
+      "sha256": "84bd2a1c4dc0930a32c431b8459802bc31be9d0a68630de374306ff4b5cbe004"
+    },
+    {
+      "path": "assets/audio/questions/51ff9be5.wav",
+      "bytes": 156124,
+      "sha256": "10e287b90bc3bc6af0ba81be546445c1d532aa5d4a48ea42c7c973459de4834b"
+    },
+    {
+      "path": "assets/audio/questions/5202893f.wav",
+      "bytes": 283334,
+      "sha256": "5e397e810f9b2f6b61afffab8b4fa27b80580d67192bebedd409df410d50989f"
+    },
+    {
+      "path": "assets/audio/questions/529b81ff.wav",
+      "bytes": 287736,
+      "sha256": "59528bb1e836eeeb9062d34587a9c53820baf4707bde8d8d77cef701636ebbcc"
+    },
+    {
+      "path": "assets/audio/questions/53548832.wav",
+      "bytes": 117090,
+      "sha256": "5af0365f2327391046d2ba83ad151dfed861a4978c16c9145c72347e9ee6c9d2"
+    },
+    {
+      "path": "assets/audio/questions/5383534d.wav",
+      "bytes": 145980,
+      "sha256": "e24670213cfc7f90cd152b77a8295f691da9165dbdb7865d8445fdb6e5e73578"
+    },
+    {
+      "path": "assets/audio/questions/54030ac8.wav",
+      "bytes": 108720,
+      "sha256": "a40ef9191a69b84461941e88928c1890006686a59e726012f4f6e5867085ccff"
+    },
+    {
+      "path": "assets/audio/questions/547c16e0.wav",
+      "bytes": 366442,
+      "sha256": "4ffcbca52be88791248daf8bdf192e2cf62f674bcec4dace1de068e0a5dbf600"
+    },
+    {
+      "path": "assets/audio/questions/54a3188.wav",
+      "bytes": 109598,
+      "sha256": "3eac4f1ebf52da9a7f125aaa7e293a8f766d0f7783d8d0331297b78d409a3360"
+    },
+    {
+      "path": "assets/audio/questions/55a83c05.wav",
+      "bytes": 120180,
+      "sha256": "1d08e856cbffe56de2fe70f6822b64c7cdfcfc8717e50af1a22fc44e573cd64d"
+    },
+    {
+      "path": "assets/audio/questions/56b52fb3.wav",
+      "bytes": 123266,
+      "sha256": "9d0e8200a6cd0a7216196a3295391cd02fd60f5968eb123fde5fc07fd82b16af"
+    },
+    {
+      "path": "assets/audio/questions/56e5e434.wav",
+      "bytes": 113568,
+      "sha256": "5ce30ad98bf49916921dabc9970384e44eb8edd247700d549c430077f862a86f"
+    },
+    {
+      "path": "assets/audio/questions/574cd933.wav",
+      "bytes": 161844,
+      "sha256": "7aaa72636b3728ef2485b2edeffe5a74aedd48865a177ba615c8f9ca02535145"
+    },
+    {
+      "path": "assets/audio/questions/57bf6b98.wav",
+      "bytes": 138034,
+      "sha256": "e4972f32f4adb48934a6bd5d7ed8de166e54c5af15e79571f580f992685ef1c2"
+    },
+    {
+      "path": "assets/audio/questions/58022332.wav",
+      "bytes": 134952,
+      "sha256": "b9e665e0a9fb4a513c4c3845fae32d6c643bc77d66b62c3596708765f885088e"
+    },
+    {
+      "path": "assets/audio/questions/5815a063.wav",
+      "bytes": 224240,
+      "sha256": "d54ac6c0175a023a2aabd3cf7bae936057dfb3cfa70192005873c3d35e2c2e9d"
+    },
+    {
+      "path": "assets/audio/questions/5823273c.wav",
+      "bytes": 131866,
+      "sha256": "0c8f403b37610add1e4753fe15ff5b9ea11e2293a8b97fc521043490ee7543c6"
+    },
+    {
+      "path": "assets/audio/questions/58264bde.wav",
+      "bytes": 251140,
+      "sha256": "a91a0761d385b4fe2e6f3e04c0eb4dedf8d9af8850ed78f00e4ddc6ce4d0f00e"
+    },
+    {
+      "path": "assets/audio/questions/588a00c2.wav",
+      "bytes": 225566,
+      "sha256": "cdd91297084935a52ff494c15405d7b774aca72e2b5b2cac5b4248f3e0494bd6"
+    },
+    {
+      "path": "assets/audio/questions/58d2edce.wav",
+      "bytes": 153036,
+      "sha256": "e3343da2da601a110c26fb36bcfcec091109b21ebf3e748fd54e6df7550daf73"
+    },
+    {
+      "path": "assets/audio/questions/59463925.wav",
+      "bytes": 137602,
+      "sha256": "857a6a47ef41491d936c3d4c6d61c89d8bd13146bb73022e033a5e8de5eadf37"
+    },
+    {
+      "path": "assets/audio/questions/5957359b.wav",
+      "bytes": 104310,
+      "sha256": "b393726312ffcad72474ff604c613c33ce9fb38b447bbba6ade4ec72235f2fe7"
+    },
+    {
+      "path": "assets/audio/questions/59d679e7.wav",
+      "bytes": 233500,
+      "sha256": "87f7faa0d545d8e61efcb81b0253ead6f20cde1da27e9be103cf1eed327b98ac"
+    },
+    {
+      "path": "assets/audio/questions/5a29cc56.wav",
+      "bytes": 281562,
+      "sha256": "7ff49b32a3f79aad7de0f4087729b46e253d7fca8faec8dda432dd0b1f657e32"
+    },
+    {
+      "path": "assets/audio/questions/5ac246de.wav",
+      "bytes": 130102,
+      "sha256": "7fe78b0b60bd94af1273859051b574c4dec051e879f5d17af1a9ea0818789d42"
+    },
+    {
+      "path": "assets/audio/questions/5ae91254.wav",
+      "bytes": 138924,
+      "sha256": "4c71c7938eaea92768b8541bdc3acc77bc4b81f19d88de9b3dbf39d30d9ba9b0"
+    },
+    {
+      "path": "assets/audio/questions/5c051f82.wav",
+      "bytes": 129882,
+      "sha256": "cd40d3194138f1fc711cffa36516d1f7f914289b0640c6c6ac3142efacbba85a"
+    },
+    {
+      "path": "assets/audio/questions/5c81e7f9.wav",
+      "bytes": 167366,
+      "sha256": "5b951a0ed222636989a8b63a20de0f567d8b4d217e0a311853593d71ebd08f7c"
+    },
+    {
+      "path": "assets/audio/questions/5ccf52ad.wav",
+      "bytes": 457492,
+      "sha256": "04124165ad82b2afa9fd960f1894834a10d8adcb60ba3913cf2ca9f964b5b9a8"
+    },
+    {
+      "path": "assets/audio/questions/5ce70736.wav",
+      "bytes": 148624,
+      "sha256": "d17a10582046c9e5f977f4066e2ba895b23ffd3bb149f728ed0b830ee45fa163"
+    },
+    {
+      "path": "assets/audio/questions/5ce75543.wav",
+      "bytes": 240332,
+      "sha256": "c148181ebf03465d95e163cae30a32504e460cd973f30882d8e3eee0ee48b839"
+    },
+    {
+      "path": "assets/audio/questions/5ce86aa7.wav",
+      "bytes": 392018,
+      "sha256": "61162d5b2d756a9c47c6d9f4c80851ca7f70f20dff9c956046606e90a7d28677"
+    },
+    {
+      "path": "assets/audio/questions/5e9e20ae.wav",
+      "bytes": 104308,
+      "sha256": "8c926ea7b05e2d9048f42d4f1aa32431811e42db3c7e42de370d693fca41d23d"
+    },
+    {
+      "path": "assets/audio/questions/5eb0bb46.wav",
+      "bytes": 176842,
+      "sha256": "eb67d00970d49b175357ad618ff53249883dc183d46cfa08223204a963a330dd"
+    },
+    {
+      "path": "assets/audio/questions/5ec4e6a8.wav",
+      "bytes": 135388,
+      "sha256": "a0c6b36e8b5ab86d2b58a03ec634e3e5a72f254de96ae51e7335946251438cff"
+    },
+    {
+      "path": "assets/audio/questions/5f040655.wav",
+      "bytes": 130102,
+      "sha256": "5f01f8a223c82546365ec60d86fa7e03888094a3b252a87d8afe97ee9c1f7adb"
+    },
+    {
+      "path": "assets/audio/questions/5f36b85c.wav",
+      "bytes": 239672,
+      "sha256": "adcf9628fb3bce5a38141c78f703c61adf24925bb6e813e06a6b17b56f32a51b"
+    },
+    {
+      "path": "assets/audio/questions/5fcdc2c3.wav",
+      "bytes": 86670,
+      "sha256": "da6b8d9e08cc7f47e8047adf1b2986fe891dc92e497024f8feb303640006917d"
+    },
+    {
+      "path": "assets/audio/questions/5ffb1002.wav",
+      "bytes": 150604,
+      "sha256": "cd5bf89b3b009bcd58030280d5b91515c045f516b6a515c20c41be805eee7396"
+    },
+    {
+      "path": "assets/audio/questions/61de04f7.wav",
+      "bytes": 169570,
+      "sha256": "abf4bec9772cb20de620a3ff4d0da72022a79abfa7636191ce1a8529bfdf68a6"
+    },
+    {
+      "path": "assets/audio/questions/62205a3d.wav",
+      "bytes": 147296,
+      "sha256": "126afa44e382e7a2743100937639c6359aec15c639e003d96627acdeb9cb4e87"
+    },
+    {
+      "path": "assets/audio/questions/622298d4.wav",
+      "bytes": 149502,
+      "sha256": "a7711e4a88c83e35681b4323147a79adfe0e114eb42d36e3f2583bafe699fe56"
+    },
+    {
+      "path": "assets/audio/questions/6224d76b.wav",
+      "bytes": 154572,
+      "sha256": "73f69a394ac72c3b240695a5f010ac7d2285b9752dfe48a110dde895f10a877f"
+    },
+    {
+      "path": "assets/audio/questions/62276b7d.wav",
+      "bytes": 209248,
+      "sha256": "739c0bf214a5bba3f02f03c358809f5cef0b7ac97912e1c40c9c6177906a4fd2"
+    },
+    {
+      "path": "assets/audio/questions/622f64c7.wav",
+      "bytes": 143328,
+      "sha256": "8c59b394074fce1fb03a8e2b6ca24e706005b6075ef912220821876a82494780"
+    },
+    {
+      "path": "assets/audio/questions/6231a35e.wav",
+      "bytes": 147516,
+      "sha256": "1365b8fa21989e9cc095e3f5658b3882ca2ef73d5288548c207d5a31f6d0eeb1"
+    },
+    {
+      "path": "assets/audio/questions/62595359.wav",
+      "bytes": 102764,
+      "sha256": "c7a4d4d6595367b1a5e5040c1da776a455f4c51c52de2f9a361046be48809a92"
+    },
+    {
+      "path": "assets/audio/questions/6278b7ef.wav",
+      "bytes": 106510,
+      "sha256": "0c1e56ac57591d11d9b9a3fa1162f2d3e5a1696e60d1b076d742018c48a95576"
+    },
+    {
+      "path": "assets/audio/questions/6358043e.wav",
+      "bytes": 152592,
+      "sha256": "85dd5c0ecddce5a3d3cd93c9dbdffb7f8ff2357fef40ccc4c124f1918f79b257"
+    },
+    {
+      "path": "assets/audio/questions/63b84477.wav",
+      "bytes": 265906,
+      "sha256": "fa35d10fc48b836c06b3043316d5c342384dee7272aa1646ecb73e1c659a8548"
+    },
+    {
+      "path": "assets/audio/questions/63f23364.wav",
+      "bytes": 104750,
+      "sha256": "08040a0b53c1a81e4fc612308ea88db0f6b69fee2e407ef24df22c5209223960"
+    },
+    {
+      "path": "assets/audio/questions/644b5205.wav",
+      "bytes": 295674,
+      "sha256": "8da1b2f373ce9e772b1c1c90a0b8d914c1351714db3a71f98c26732143e58245"
+    },
+    {
+      "path": "assets/audio/questions/647f3f1e.wav",
+      "bytes": 104528,
+      "sha256": "bdc96a527018a91969790bfb25a76d2c0316c0ab63d6d1b5ddf9ce739383920b"
+    },
+    {
+      "path": "assets/audio/questions/64ad6542.wav",
+      "bytes": 166258,
+      "sha256": "2728cbc3fd821bc8521da3cf4668ee7bfc5aa2c2c4e21535e41d2384b863ada9"
+    },
+    {
+      "path": "assets/audio/questions/64af5597.wav",
+      "bytes": 139800,
+      "sha256": "4009ae7b922004f4e617e588c6661fbd5f81fa7a235b13633e73902cace8c53d"
+    },
+    {
+      "path": "assets/audio/questions/65bcd195.wav",
+      "bytes": 90640,
+      "sha256": "1646120d1f9ef12c82dfe1b52caec05b5356e565c526c41337d1483c9881456f"
+    },
+    {
+      "path": "assets/audio/questions/65da4bca.wav",
+      "bytes": 163834,
+      "sha256": "d2a5db3fe741caabd63b384b0e6575ff6a300f34b2bdee39e8a0ab5dc334d82d"
+    },
+    {
+      "path": "assets/audio/questions/66124002.wav",
+      "bytes": 159206,
+      "sha256": "812a12a9a357e115ebeef40c597c5e60a0876f0cf86fb693218890e14b9759bd"
+    },
+    {
+      "path": "assets/audio/questions/66953783.wav",
+      "bytes": 451538,
+      "sha256": "d43a9f4b1131a1f768ffdd4c396d535276b5771a8ca1c18a50afa26559158997"
+    },
+    {
+      "path": "assets/audio/questions/66bebe97.wav",
+      "bytes": 160082,
+      "sha256": "387f18273979227f32d1ba2092dd3bc8b709c1c37229670f8b6be43646ea7b66"
+    },
+    {
+      "path": "assets/audio/questions/6747cf47.wav",
+      "bytes": 119740,
+      "sha256": "ae465f81447cd8b1a5e88e58d578bb8831210e3849178c9cd3ee8fa11920af58"
+    },
+    {
+      "path": "assets/audio/questions/67985aae.wav",
+      "bytes": 163170,
+      "sha256": "9c99c0bd5598fb6040b3f87cfa92e9fc2bdfd1b5426a6e5994a1267c8f13c3ab"
+    },
+    {
+      "path": "assets/audio/questions/67af0a44.wav",
+      "bytes": 141124,
+      "sha256": "d17fe36be89ef0d23de7c20e69aed5679b012d05047b5726f36ecd3c1705ad2c"
+    },
+    {
+      "path": "assets/audio/questions/682af31d.wav",
+      "bytes": 282008,
+      "sha256": "937eac10d73053cdfd2e4dfe1e2529e64e6e3e01796411d1937d4a05fa5ba071"
+    },
+    {
+      "path": "assets/audio/questions/685959db.wav",
+      "bytes": 137156,
+      "sha256": "a3764f523fbef677a872f7dc71945fc9394c1c05205c51a44676be673d3a7e52"
+    },
+    {
+      "path": "assets/audio/questions/688864db.wav",
+      "bytes": 94608,
+      "sha256": "f6c059784644254129473c2bba97fb9543b22f3a01769b127715c9de37515d3f"
+    },
+    {
+      "path": "assets/audio/questions/68b7e84c.wav",
+      "bytes": 315510,
+      "sha256": "90379b1c1838ac087a8714bf949a4aff284f2a179332f40f8c6af3f21979460d"
+    },
+    {
+      "path": "assets/audio/questions/68fdfa63.wav",
+      "bytes": 286850,
+      "sha256": "c39cb522643b861d3414fb061e97eda0ebf9a35170e2f3275a155f1c9d9b28cc"
+    },
+    {
+      "path": "assets/audio/questions/696bf6df.wav",
+      "bytes": 132748,
+      "sha256": "9bd1f96cce59e487ddfd684ed7d8f702a779b7939a82f9671d19dd59838afce4"
+    },
+    {
+      "path": "assets/audio/questions/69861f7d.wav",
+      "bytes": 340204,
+      "sha256": "6acfc2253de7e5a39bcaa504a5930f189868cfa07558f3fd7c29639bfe6b2d17"
+    },
+    {
+      "path": "assets/audio/questions/69fa74a5.wav",
+      "bytes": 110924,
+      "sha256": "111eefedb837f9524054ba3c586c4f6c1ec8998fb697877fd7d5f2f6e035c711"
+    },
+    {
+      "path": "assets/audio/questions/6b3b4d5f.wav",
+      "bytes": 111144,
+      "sha256": "46f6b80bb334872de14373c67fa9a0992929653548d07d1638435820e08f04af"
+    },
+    {
+      "path": "assets/audio/questions/6befeb5a.wav",
+      "bytes": 116654,
+      "sha256": "fab68a936f7b38817174f3401ea720b9a311353f2f69115357bb1444f2f7c2d4"
+    },
+    {
+      "path": "assets/audio/questions/6c7a78e7.wav",
+      "bytes": 202420,
+      "sha256": "3055fc1f277c6658e88a8d6840a951e6402417b1b82c52e5ba9ea6433abc8875"
+    },
+    {
+      "path": "assets/audio/questions/6d37dc44.wav",
+      "bytes": 387832,
+      "sha256": "83ee3df21e007fc83a9277b7c397f66ae60c29b1dc5623fa3d0994a8afb22a99"
+    },
+    {
+      "path": "assets/audio/questions/6d519fd4.wav",
+      "bytes": 158988,
+      "sha256": "f978a362606463a60c8ac00102be1b81e532547730389d5081ebdd989a0f63d9"
+    },
+    {
+      "path": "assets/audio/questions/6d855252.wav",
+      "bytes": 132308,
+      "sha256": "c88874bf5f762ef5fa5747c8bafca9b66ac4e37eca875be96036131572c133ea"
+    },
+    {
+      "path": "assets/audio/questions/6dbdd5f5.wav",
+      "bytes": 174194,
+      "sha256": "28b01e812d9aac29c3d1c559cb603b43e1b18665ff1d4d0ac68b6d3d88cef9bd"
+    },
+    {
+      "path": "assets/audio/questions/6e39abb6.wav",
+      "bytes": 87774,
+      "sha256": "2bf2f13f7b92b8eb44cb4584acd43a41c9533e1e5a7aa7a04f3429ce83a44954"
+    },
+    {
+      "path": "assets/audio/questions/6e7244cd.wav",
+      "bytes": 101660,
+      "sha256": "0c8292af387e325a1cf4db32fe7cabe8a040990eba2364029c86a40c16544467"
+    },
+    {
+      "path": "assets/audio/questions/6e7cd9ee.wav",
+      "bytes": 105190,
+      "sha256": "b9de18f5e2e0153a0662fcd7cf6f20dfdd9cd53196492f34d0f4667213cae2e8"
+    },
+    {
+      "path": "assets/audio/questions/6ed0e085.wav",
+      "bytes": 105412,
+      "sha256": "bfacb4a161b4dc91808ce9f9bc914fa0fd099d4cc273b72b007dd1d54e74d36d"
+    },
+    {
+      "path": "assets/audio/questions/70873aeb.wav",
+      "bytes": 326536,
+      "sha256": "ccb283530e062570421a514f6abc51091fe759d18777e814a3fee40564637d1d"
+    },
+    {
+      "path": "assets/audio/questions/70b867da.wav",
+      "bytes": 304930,
+      "sha256": "516f2f61c759ed41c1132da0dc4b476015b11b888fafec2c75f35376f76710f3"
+    },
+    {
+      "path": "assets/audio/questions/70ba1b9d.wav",
+      "bytes": 123048,
+      "sha256": "a71f64b0c5dfe21fd1197a871be6094934056dc7805e8c998182904f88386b55"
+    },
+    {
+      "path": "assets/audio/questions/7230ea41.wav",
+      "bytes": 431038,
+      "sha256": "98bb57fbdf68e2c5b7fda64964b1e73d9234eb74d3c19dd29246042c242aa0fd"
+    },
+    {
+      "path": "assets/audio/questions/7265422.wav",
+      "bytes": 108494,
+      "sha256": "ca12e9ffd0193663a48b586c69fbcd9fdc8691a6d6ecc1fd42a43f99a2d2db7f"
+    },
+    {
+      "path": "assets/audio/questions/72e12fb9.wav",
+      "bytes": 134512,
+      "sha256": "10bd31efc1fd2ae4fc8c4554094fa13a2b759e88bbbe9e1753a1f4ef0cee2cc0"
+    },
+    {
+      "path": "assets/audio/questions/73175543.wav",
+      "bytes": 151266,
+      "sha256": "cf6fda8dc0a727d192de3935b89e5ad914db76fde8fa97eefa7faaed32b78974"
+    },
+    {
+      "path": "assets/audio/questions/737730ed.wav",
+      "bytes": 121724,
+      "sha256": "88112deb674d71b66d236e9fae750abaac0a3a233bc9dd9b8348b5050cb82c2d"
+    },
+    {
+      "path": "assets/audio/questions/73f6168e.wav",
+      "bytes": 106950,
+      "sha256": "c460e8d3823cb26a07182ea0f9ab14d88089767bb98853adca03324659a9a666"
+    },
+    {
+      "path": "assets/audio/questions/74d98fb3.wav",
+      "bytes": 111364,
+      "sha256": "83bccc00525a530748d7616a179f405c34000e71f0d2d0aa8d85efc03d2f1277"
+    },
+    {
+      "path": "assets/audio/questions/76a4b7f1.wav",
+      "bytes": 108056,
+      "sha256": "22f7bae1e7ee920ec7f6a8c5b7843d103370f27611f71e5d8c4341c4074b60a6"
+    },
+    {
+      "path": "assets/audio/questions/7744d0f1.wav",
+      "bytes": 112464,
+      "sha256": "971b3ef142d8d77f8b177e5217d12c09a9d44d8f574b9d02eb7c49e8d05342b1"
+    },
+    {
+      "path": "assets/audio/questions/77a7884d.wav",
+      "bytes": 161846,
+      "sha256": "1a08297b069e113e72fb6ac85b9884f8652793ad2b138467733d9e5384db0cfa"
+    },
+    {
+      "path": "assets/audio/questions/77d6f16d.wav",
+      "bytes": 316834,
+      "sha256": "4e2661ee6cbbd1905973110744d1439984f5bacb3554718e2c841dc3b40ca7ac"
+    },
+    {
+      "path": "assets/audio/questions/7818d2b5.wav",
+      "bytes": 119518,
+      "sha256": "01266007084ab27ae4d23e2408f852875bb192f3519ccc41e635d856d62749a9"
+    },
+    {
+      "path": "assets/audio/questions/782addec.wav",
+      "bytes": 115334,
+      "sha256": "dbb752780eddeba58b2f316753352811e9288a60294b1d03b2e617343d419998"
+    },
+    {
+      "path": "assets/audio/questions/78fe5834.wav",
+      "bytes": 410532,
+      "sha256": "56f5f9a787a4a9908e6ccca425f46337355283e04c0b51895d1c299be20f84f8"
+    },
+    {
+      "path": "assets/audio/questions/79545a7a.wav",
+      "bytes": 120184,
+      "sha256": "c04323c6b97e36183edf75a60be1b0900dea83b42b6316b51d6a98a34fd8d238"
+    },
+    {
+      "path": "assets/audio/questions/797399b5.wav",
+      "bytes": 171330,
+      "sha256": "c309d8f1925094bdb76e5180601a58134f93b7228857d05d7a4e8555712d06e4"
+    },
+    {
+      "path": "assets/audio/questions/7987625b.wav",
+      "bytes": 201974,
+      "sha256": "9f2cb5bb9c776ff37e272b5a9ab3685e69141abcb05542fed23b2ff5afe83ee9"
+    },
+    {
+      "path": "assets/audio/questions/79c6f59.wav",
+      "bytes": 309568,
+      "sha256": "972180367ec582b38dd808a7de67642d3ce6257991b75afe2b10e81a76cf3411"
+    },
+    {
+      "path": "assets/audio/questions/79cf93b2.wav",
+      "bytes": 179484,
+      "sha256": "41843116bf85e82e9109fa25357ec770b69c0580d53ae509a4f5bd652d8d7bbd"
+    },
+    {
+      "path": "assets/audio/questions/79f7b430.wav",
+      "bytes": 166038,
+      "sha256": "b295467395f0fbb0952a2435c3ea4005cbce602f011a104eadf2e58b15efdcd6"
+    },
+    {
+      "path": "assets/audio/questions/7a2248e5.wav",
+      "bytes": 92402,
+      "sha256": "ea3499b3e8f7f6d2937122d419eab2c717d19d99972f843161f60846766186c1"
+    },
+    {
+      "path": "assets/audio/questions/7a7e0e9.wav",
+      "bytes": 109600,
+      "sha256": "4fa559edabbc644e2c64bc9ab40bc2588fba0a3cd2e624f341a95c357966dca0"
+    },
+    {
+      "path": "assets/audio/questions/7a815d63.wav",
+      "bytes": 105192,
+      "sha256": "7f00d0629f125308a877f7fb1b0dca44bb7f610ac7b8ef9682d44846f0127625"
+    },
+    {
+      "path": "assets/audio/questions/7af6b1f6.wav",
+      "bytes": 132530,
+      "sha256": "0b78c3161aa501b7afa0d965356390aac18e26c079cf11b09c17652476d87fee"
+    },
+    {
+      "path": "assets/audio/questions/7bb90e25.wav",
+      "bytes": 112684,
+      "sha256": "ef7e0c3afab37bd0af86e6a0c3d3e55ae496d7610cb80135312c1210f10c2678"
+    },
+    {
+      "path": "assets/audio/questions/7be6cfaa.wav",
+      "bytes": 142450,
+      "sha256": "6c5eeb13acedffefaffe24d05a052086a79e02063adec178bab9789eb9322464"
+    },
+    {
+      "path": "assets/audio/questions/7d3d9ae2.wav",
+      "bytes": 123270,
+      "sha256": "1ce3081a700d835590eb1f533b73092650cd3bdc2113a8ae990bd4e21b86c613"
+    },
+    {
+      "path": "assets/audio/questions/7d4bbaf9.wav",
+      "bytes": 122166,
+      "sha256": "33c1d58a6927c153c23ffce92823a2d1fabba618775641162d207fefe4b906b6"
+    },
+    {
+      "path": "assets/audio/questions/7d9429f0.wav",
+      "bytes": 603226,
+      "sha256": "c9ad148dd7cf9e32efa9d51f966477ac30e1187f6979c7a875e71cfda15ca720"
+    },
+    {
+      "path": "assets/audio/questions/7dbf57a0.wav",
+      "bytes": 150166,
+      "sha256": "44f9fed962cf71865bf26ef1270d7e05834e3d2771a16bd30e9a01a91e436b6f"
+    },
+    {
+      "path": "assets/audio/questions/7e0e12fb.wav",
+      "bytes": 105632,
+      "sha256": "3d5e6d057e4b7f59c17072cfca98c53f13163d46531b14dae2621abec9cf2da3"
+    },
+    {
+      "path": "assets/audio/questions/7e47acb8.wav",
+      "bytes": 106074,
+      "sha256": "ee933f754f8a8091d4d667f8a0f1a15cb7cbe5b143779b34240a1d00db1f1ea8"
+    },
+    {
+      "path": "assets/audio/questions/7e904eaa.wav",
+      "bytes": 363136,
+      "sha256": "599a78374a7b865a9236a90eea45ef95a2086592e6f0c9184303ff68872ffce7"
+    },
+    {
+      "path": "assets/audio/questions/7e919053.wav",
+      "bytes": 105410,
+      "sha256": "885a944b146d7292ee5de6c78dfd00d355e0d096119273942f95e8e8ae6eae69"
+    },
+    {
+      "path": "assets/audio/questions/7f2c108.wav",
+      "bytes": 183238,
+      "sha256": "852cefba5efe7d144ee2975d2480edd692226793f81e66bb4a73eff2cc59f830"
+    },
+    {
+      "path": "assets/audio/questions/7f3b3988.wav",
+      "bytes": 115986,
+      "sha256": "c3676e46b2031f6afd968bc6cbe186400050f2fafd1d122bceb3d87d44799902"
+    },
+    {
+      "path": "assets/audio/questions/7fa647ac.wav",
+      "bytes": 177502,
+      "sha256": "799d17f94ba39ef11ce7bf36c944c626e76ff70376ae47dd10667d065ce8c1df"
+    },
+    {
+      "path": "assets/audio/questions/7fe4645d.wav",
+      "bytes": 147518,
+      "sha256": "f6eac280edf9a03a3bbfc584b9cb62b9a2791acde20c5682ae6509de1a24b89b"
+    },
+    {
+      "path": "assets/audio/questions/8054a54b.wav",
+      "bytes": 304490,
+      "sha256": "f27bbaac8390cf5edac23c9c8a5ce469acc1e06f30400032530e27eb8ee3e6ab"
+    },
+    {
+      "path": "assets/audio/questions/8087708.wav",
+      "bytes": 102542,
+      "sha256": "e3c606af876237c9c291e964f86fe2373d694a28947ce502ada29af74e22a7fb"
+    },
+    {
+      "path": "assets/audio/questions/81d3d011.wav",
+      "bytes": 155900,
+      "sha256": "2282fc8bf6936c39fc4bbdf248053032d041f547b2e1953fdd97c50618d2c117"
+    },
+    {
+      "path": "assets/audio/questions/81e31fcb.wav",
+      "bytes": 139806,
+      "sha256": "d76073fe56f481ab1d2f4b3c176c491b3d90452cdb68da3ba3da750b9cb1102b"
+    },
+    {
+      "path": "assets/audio/questions/82e595c3.wav",
+      "bytes": 119298,
+      "sha256": "4d41c6a934d65b5d5c3f7f8673a3c802c8e982d382dde7ac707afb1e76fcdc84"
+    },
+    {
+      "path": "assets/audio/questions/84039bf.wav",
+      "bytes": 127018,
+      "sha256": "01d82b039cf264e606e8386b36aca281436d5e5f59a10fda72f539216d362116"
+    },
+    {
+      "path": "assets/audio/questions/84118de.wav",
+      "bytes": 119738,
+      "sha256": "d766b34caccfc06769d538ee60a1bca7c03ceb524ef99fb020e7612a966d7b08"
+    },
+    {
+      "path": "assets/audio/questions/842c4120.wav",
+      "bytes": 161634,
+      "sha256": "40999246bc1ac6cbec02f00b503cce119e6b36b949f4d853554871c0acf91494"
+    },
+    {
+      "path": "assets/audio/questions/84a5862.wav",
+      "bytes": 118862,
+      "sha256": "b157822ae09b20b4a18e9a86f226d5bcce381782d5197025d2088f4367e5c12e"
+    },
+    {
+      "path": "assets/audio/questions/84d89aa.wav",
+      "bytes": 147740,
+      "sha256": "0a12ec25f5285f473ed3947077938f94d716a069da0b3da0e2f1e25eb54eae51"
+    },
+    {
+      "path": "assets/audio/questions/84df086.wav",
+      "bytes": 176838,
+      "sha256": "2665cd5cb91a93b15e16d970c550d225aa10eb11f12bcf77650d9c5cad905c56"
+    },
+    {
+      "path": "assets/audio/questions/85f4c63c.wav",
+      "bytes": 115112,
+      "sha256": "2e2a3b1b937b64566f15b5cffbf8ae598acb572ef5cb96bb22d95752c215ceab"
+    },
+    {
+      "path": "assets/audio/questions/865c3e18.wav",
+      "bytes": 220718,
+      "sha256": "afa07abd5af2199aadf57c866eb7056b0a14b42fc67e6aaeb051c9150a0a5046"
+    },
+    {
+      "path": "assets/audio/questions/86e3fc04.wav",
+      "bytes": 133408,
+      "sha256": "ad58b46784f78dfa9b3ca05fc1d90c58bef8c39e7d79e6d2c0b44b661edcc9a0"
+    },
+    {
+      "path": "assets/audio/questions/885912d1.wav",
+      "bytes": 107394,
+      "sha256": "26f1478ee84057993b89afe2602b3814ae53b50541565172e50ae4ed2a631505"
+    },
+    {
+      "path": "assets/audio/questions/88678b8.wav",
+      "bytes": 123486,
+      "sha256": "5b03ee7ad1ee8bef19a5ce7038b922f128b17b8e960437c2ffc2630539e940df"
+    },
+    {
+      "path": "assets/audio/questions/88ab16be.wav",
+      "bytes": 116214,
+      "sha256": "5cc258078d3fce5d0dd5a3d6cb3cf42e52c0380dd3e6c5f53f47fe063f26fb3d"
+    },
+    {
+      "path": "assets/audio/questions/88dbca10.wav",
+      "bytes": 167358,
+      "sha256": "7642dbef33f5d7ef69972af47725ba051de99104180c0752bf4e16f56899854c"
+    },
+    {
+      "path": "assets/audio/questions/88fab77d.wav",
+      "bytes": 191396,
+      "sha256": "58e7b7b474b3f2e875dca83272e9c10d5a93b3b6ee458bff3b1a513f31d48fb3"
+    },
+    {
+      "path": "assets/audio/questions/891b4d83.wav",
+      "bytes": 98354,
+      "sha256": "96d4abba2492ba068199cca0fe9005dd11b2bc7e05ee7fa7a8d60c741676702e"
+    },
+    {
+      "path": "assets/audio/questions/892412d.wav",
+      "bytes": 145756,
+      "sha256": "2027290696e0e329aa8912b78f03b2be442d26431ce57f28861d8a7312aafcce"
+    },
+    {
+      "path": "assets/audio/questions/89c30f07.wav",
+      "bytes": 374154,
+      "sha256": "aa68cf476a43060e0b60cfbd2996dcad846dc5c76b180d2eea64ab3e8765e70c"
+    },
+    {
+      "path": "assets/audio/questions/8a0f4f0a.wav",
+      "bytes": 119524,
+      "sha256": "0013d9f4f04c5ba0e4d15769046e0edddfc66681a17b7dfc3211414a68c806ca"
+    },
+    {
+      "path": "assets/audio/questions/8a1f6a15.wav",
+      "bytes": 162290,
+      "sha256": "606629d2d69e0c15e1e54c821bfe5c00f6eb8df6950a40fd676910aa8faaa09c"
+    },
+    {
+      "path": "assets/audio/questions/8a23bcdb.wav",
+      "bytes": 124590,
+      "sha256": "1152b15d9cb5f02b4c8c4d723d2550d193b169b9eaa220d7a17eba7718232d22"
+    },
+    {
+      "path": "assets/audio/questions/8a57071f.wav",
+      "bytes": 116654,
+      "sha256": "3bf512f6ea3ccb247906c3b36a00838c17d4e15424878925d8664ef978937af4"
+    },
+    {
+      "path": "assets/audio/questions/8a585e62.wav",
+      "bytes": 325876,
+      "sha256": "57a7d9f8897474d42972498a1e36f24f264db08870b83363a016b145bf0e05cb"
+    },
+    {
+      "path": "assets/audio/questions/8b059d6e.wav",
+      "bytes": 127894,
+      "sha256": "ba8a953732f3ad0b8778f3fc9279e1dd814c547efd11121e98ae059ac08c2239"
+    },
+    {
+      "path": "assets/audio/questions/8b56ac3a.wav",
+      "bytes": 362702,
+      "sha256": "afd772a301b71d61f2235f5629b22e3fc068212a1c4a69042ee3c7e98cae5aa6"
+    },
+    {
+      "path": "assets/audio/questions/8c119b63.wav",
+      "bytes": 106736,
+      "sha256": "39d0ce0a0653a816989db6211e5be3fdaccd07506e5cb1993aba5e7ef929d5a4"
+    },
+    {
+      "path": "assets/audio/questions/8d3994.wav",
+      "bytes": 122830,
+      "sha256": "415c507ce302d4c4d7d2a07e599923c14674809b0e25bd3cdcb66eafd5c7e2c2"
+    },
+    {
+      "path": "assets/audio/questions/8db570a7.wav",
+      "bytes": 110918,
+      "sha256": "ef97357cf90b8ce13e375321eee54322f168bec9afed20c62f1796ddea06f732"
+    },
+    {
+      "path": "assets/audio/questions/8dc57a41.wav",
+      "bytes": 126354,
+      "sha256": "ebc43de9839c424d4bef44022bb8c0d88a5484c535f4123df14c5f6fdc42d8a7"
+    },
+    {
+      "path": "assets/audio/questions/8df4311a.wav",
+      "bytes": 84910,
+      "sha256": "0034320adba5000252a50e2b910e193b78441204c3c41c728001eaf93678b616"
+    },
+    {
+      "path": "assets/audio/questions/8e30cb4f.wav",
+      "bytes": 239674,
+      "sha256": "3ec049f7a65cf658ea84023b4bd73d5350a9ea361f7b7fc6d4d863f47e828a45"
+    },
+    {
+      "path": "assets/audio/questions/8e796286.wav",
+      "bytes": 104968,
+      "sha256": "87f66cddc8906f50ecdd98daf5ba25ad03d9f251c0a89baa7af6daa4320e5dc2"
+    },
+    {
+      "path": "assets/audio/questions/8ebb7c08.wav",
+      "bytes": 150388,
+      "sha256": "4f7498e0c22fb93d47cafffc71a457f4f8df0e234b25afe098011c7fc55ec221"
+    },
+    {
+      "path": "assets/audio/questions/8f1ffb7a.wav",
+      "bytes": 120184,
+      "sha256": "334413c5ce2aa9840c437c92d7806c75bea147128c465e371e9f9abda5d26f1b"
+    },
+    {
+      "path": "assets/audio/questions/8f418864.wav",
+      "bytes": 110704,
+      "sha256": "aaa24dc8cd7fc5912191be5f2263203cce3a84faf89914b01d029c7e625d397d"
+    },
+    {
+      "path": "assets/audio/questions/8f758418.wav",
+      "bytes": 261282,
+      "sha256": "4409f05a6fc517ff51042420ad45ad5e68682212a2c326bdd9fd5bfd8cb706f9"
+    },
+    {
+      "path": "assets/audio/questions/8f9c3b76.wav",
+      "bytes": 146414,
+      "sha256": "27f67a42908fdad5d70204d9d509865797bee1c64ce5e1a6527b7de8c7091f20"
+    },
+    {
+      "path": "assets/audio/questions/90632dfb.wav",
+      "bytes": 158986,
+      "sha256": "41d8ac49a4c04d62eef86ff2a4a887be37fbd4cdb9973d5791f4432c17d9e6fb"
+    },
+    {
+      "path": "assets/audio/questions/90af5dbc.wav",
+      "bytes": 232400,
+      "sha256": "abc957e3b724f4cf520646d107560844c8ccc7f0d3fa8b3821a86a9fd2fabe67"
+    },
+    {
+      "path": "assets/audio/questions/90ec60da.wav",
+      "bytes": 299638,
+      "sha256": "60a12ddf63c764516942cc961029d16ed710c0b2c516579fda2d9aeadb6fa28f"
+    },
+    {
+      "path": "assets/audio/questions/92bfdd5c.wav",
+      "bytes": 130104,
+      "sha256": "46baa8d0670db569a5b9d77caa7f66874cce357ba16f419da8bba7e647007e62"
+    },
+    {
+      "path": "assets/audio/questions/949e705d.wav",
+      "bytes": 491882,
+      "sha256": "d6f057793555e53ab30fd05d4fea8d71566c37fa528ec883b3f3d4292a03c627"
+    },
+    {
+      "path": "assets/audio/questions/9558f79a.wav",
+      "bytes": 134730,
+      "sha256": "30f80a08b708900b0e2b2efd9524960fb1d55ba534ed61c0da355c9c2c7a91c6"
+    },
+    {
+      "path": "assets/audio/questions/95c90db8.wav",
+      "bytes": 179932,
+      "sha256": "629fa6b50a3e6644543654718550068cebecff2e0ce34e3369668f1201063e39"
+    },
+    {
+      "path": "assets/audio/questions/96e05685.wav",
+      "bytes": 136716,
+      "sha256": "23a0bee7dbca5fffe1c1e9e092ed11e297fb84e6da4ef334b8d450e90f50bffa"
+    },
+    {
+      "path": "assets/audio/questions/9706287b.wav",
+      "bytes": 135836,
+      "sha256": "30a043a3abc70f900b3327b3a26d4c75aa4293aac0fb85225a5c918e5a044191"
+    },
+    {
+      "path": "assets/audio/questions/97887fe6.wav",
+      "bytes": 104750,
+      "sha256": "04fa6c2e6061a74c5e8bd5b51c5aa48e1ce37b1cf4c11b9c440da6f0b1ecfd11"
+    },
+    {
+      "path": "assets/audio/questions/9817cae9.wav",
+      "bytes": 248494,
+      "sha256": "bb0201ccf587a8ef7134d18f72f23752d2c4dbff8eb20e3d26348be94c5ea52e"
+    },
+    {
+      "path": "assets/audio/questions/987edf2a.wav",
+      "bytes": 164276,
+      "sha256": "2f2130c32611f4fb42702e70e951530e3cf5090b61375f7f085480bf614617e9"
+    },
+    {
+      "path": "assets/audio/questions/98a5dabc.wav",
+      "bytes": 216082,
+      "sha256": "ed54e71af02367b3a09970011075a4be3a55fdfec6b56b4dac9f57394610cf90"
+    },
+    {
+      "path": "assets/audio/questions/98b4b36a.wav",
+      "bytes": 219396,
+      "sha256": "b89c6b13e82b01544b965887a3c7d4462baa1b4cb5c6fd36fd2f026fa19114f6"
+    },
+    {
+      "path": "assets/audio/questions/98dcd867.wav",
+      "bytes": 112464,
+      "sha256": "916a244802a4f143be9ab98426d4dfd8076c748a28fc168120fa7e37b9665379"
+    },
+    {
+      "path": "assets/audio/questions/990b9347.wav",
+      "bytes": 166700,
+      "sha256": "12d2bff450e214fcfa05be9879bb5677b83fd6d0f4b4ddbedb1cfe59c965fe97"
+    },
+    {
+      "path": "assets/audio/questions/99e954b3.wav",
+      "bytes": 163172,
+      "sha256": "34af75a61fcea4ecd66bac2f93ac5646e93cf34dedf115e939ad33b24bf8f157"
+    },
+    {
+      "path": "assets/audio/questions/9a1a56f2.wav",
+      "bytes": 169786,
+      "sha256": "ee28dea3870539b90edfcdc1aa5f0d44645b60b19820918172581b51b9cc31e5"
+    },
+    {
+      "path": "assets/audio/questions/9a5be6f6.wav",
+      "bytes": 397082,
+      "sha256": "5b1f0add839fe0058a99587b0ed3c90ab8ac053fb8cd9c963bae49fbff94829f"
+    },
+    {
+      "path": "assets/audio/questions/9b19d16f.wav",
+      "bytes": 125700,
+      "sha256": "9472b71bee19908ef4663f47430ec76f7a7625adbe1cd385cb63b56e2a4cfd69"
+    },
+    {
+      "path": "assets/audio/questions/9b73192a.wav",
+      "bytes": 108502,
+      "sha256": "6d2cf92ba5fc3e13f8c3e59cd2fe0419efba67a63fb95509a2c28e70085d8055"
+    },
+    {
+      "path": "assets/audio/questions/9b8e0fe.wav",
+      "bytes": 99236,
+      "sha256": "b86f258ca7876e48f09ece26b2a9cb3c7b9ebeca5a1010551e6002b850046772"
+    },
+    {
+      "path": "assets/audio/questions/9ba1ea6b.wav",
+      "bytes": 130984,
+      "sha256": "9570bb23fa781a08a7b54a008af3268e19b74b2b98a7d36374b7702e3cd58e8a"
+    },
+    {
+      "path": "assets/audio/questions/9c14521e.wav",
+      "bytes": 128118,
+      "sha256": "45d262ccda776ad0aa344bacf6121fdd5483da7ade99719742e1449daec2fe94"
+    },
+    {
+      "path": "assets/audio/questions/9c1b6afa.wav",
+      "bytes": 152150,
+      "sha256": "1abfb9dc70348968393b74c4b1efe5c31b228b9658aa7621bfad587bc018be45"
+    },
+    {
+      "path": "assets/audio/questions/9c51f452.wav",
+      "bytes": 222480,
+      "sha256": "6e0871fe92b1b18a7cdc3288ad2f8b5dce60ca483307b636e87fbe0c42fff809"
+    },
+    {
+      "path": "assets/audio/questions/9c898bed.wav",
+      "bytes": 139146,
+      "sha256": "7be8d45f1b960f6b88ace4ee1e7fe27e6ca5c24bcda9ea847901666d1fcaa9b1"
+    },
+    {
+      "path": "assets/audio/questions/9ca9f182.wav",
+      "bytes": 334700,
+      "sha256": "61a96e5daead28e51dcd9d4ecb7c451ad2b7cc55310ecdc3f023231898e8b375"
+    },
+    {
+      "path": "assets/audio/questions/9d1a1682.wav",
+      "bytes": 150164,
+      "sha256": "e2cecdd5de3ee8fa179baf438d66bc4e50be4d839cd9dfa8d3d6ad0eaeac92d2"
+    },
+    {
+      "path": "assets/audio/questions/9d43de09.wav",
+      "bytes": 152808,
+      "sha256": "4b5f54e4fcdc1b115b9e29d47088a5fbb89d7190cd86dc0c7e34198a3da132b6"
+    },
+    {
+      "path": "assets/audio/questions/9d485b37.wav",
+      "bytes": 154130,
+      "sha256": "70e113d06d203f4f757b0bbb70cde4b7f7ee668cf0aa39be01390d925072bf0f"
+    },
+    {
+      "path": "assets/audio/questions/9dc8a18e.wav",
+      "bytes": 121284,
+      "sha256": "0c248383c738f9d79cb51e0cb50633bb7ba9a4d040757ce801c9b8dc82b56741"
+    },
+    {
+      "path": "assets/audio/questions/9e1f3f98.wav",
+      "bytes": 108494,
+      "sha256": "d06683c19dded1cf25fb9ec8eefbfeff839402ae1b88efcfacecabdcd6307019"
+    },
+    {
+      "path": "assets/audio/questions/9f9ed3bd.wav",
+      "bytes": 278478,
+      "sha256": "3d9edc9eee113a62f1d9714177116528da2d2595f2247714e480912b8e591b8a"
+    },
+    {
+      "path": "assets/audio/questions/a04f2d85.wav",
+      "bytes": 337342,
+      "sha256": "5fc3aacf97d87a0638a95608fa4eb83aa7f34a35cc51b32393b308c7680583a1"
+    },
+    {
+      "path": "assets/audio/questions/a119f307.wav",
+      "bytes": 122604,
+      "sha256": "cd3de881f8a6b93b29d55141ee90c3b338a6530b9d4c08e59d5dd26e63e8a874"
+    },
+    {
+      "path": "assets/audio/questions/a16b2595.wav",
+      "bytes": 114448,
+      "sha256": "a0c0458fd12887f608567958bbfb7f34c5b9676e4b8dfa311e114f86d68e6613"
+    },
+    {
+      "path": "assets/audio/questions/a21f45a7.wav",
+      "bytes": 228214,
+      "sha256": "69299746c9a1b413945f7e7647e0dd897503ffd6ed65af617fa50d320617a603"
+    },
+    {
+      "path": "assets/audio/questions/a23ad47.wav",
+      "bytes": 170894,
+      "sha256": "00d7e3f3aeb4dbf5ab3999c8516ab93b6eb97d7a044e9ccc5a8b5094946e973a"
+    },
+    {
+      "path": "assets/audio/questions/a25e6767.wav",
+      "bytes": 112906,
+      "sha256": "a32ddb52791e8b99434f2c51ad1f1176a500235216108d6494f39bbacfff3fdc"
+    },
+    {
+      "path": "assets/audio/questions/a2d80a96.wav",
+      "bytes": 99678,
+      "sha256": "69bcc0c5647cb97000a946b6ecad6fcc3e0a69edba172d2a689b4a74c990000a"
+    },
+    {
+      "path": "assets/audio/questions/a2fd2d00.wav",
+      "bytes": 244082,
+      "sha256": "db39f4c010cdcd8bec01ab0751d617d350ff0b96b91e5f59e9768237120e91ea"
+    },
+    {
+      "path": "assets/audio/questions/a3b172ec.wav",
+      "bytes": 127902,
+      "sha256": "22349d930bba147c09a0d3012eaa65d265de27a7d8fd12efe901e062ae4f9015"
+    },
+    {
+      "path": "assets/audio/questions/a41220a7.wav",
+      "bytes": 110044,
+      "sha256": "ac6c88883baa3cb765fdceea03bc0022907c7f71896274b3770fc0c5bf6d7125"
+    },
+    {
+      "path": "assets/audio/questions/a43cc332.wav",
+      "bytes": 109156,
+      "sha256": "3215687ebafe041f944ea0e3229ebaba98fd6c465acd297609d0bc3f1c413017"
+    },
+    {
+      "path": "assets/audio/questions/a4f2ad98.wav",
+      "bytes": 217632,
+      "sha256": "464c1dc06f791fc862d933b111adcf9dd8b54c3b364afac510a52ac2d5a2fcba"
+    },
+    {
+      "path": "assets/audio/questions/a574d1ba.wav",
+      "bytes": 99676,
+      "sha256": "6c0d519f9826eed41b9f31573ee94e43b87d9bf2807db68a9b6566cc1de5ea4b"
+    },
+    {
+      "path": "assets/audio/questions/a582d3b6.wav",
+      "bytes": 251142,
+      "sha256": "f8ec2ad3afcfc87dddbbf9dde7cc38e3f242ab464b46cd71a464643dae5a3f98"
+    },
+    {
+      "path": "assets/audio/questions/a5a9450d.wav",
+      "bytes": 380334,
+      "sha256": "26f89bc9135ef8d00d89b66160823adc988b18137e949601f87b8bb7f8395dc6"
+    },
+    {
+      "path": "assets/audio/questions/a5b8cde3.wav",
+      "bytes": 100782,
+      "sha256": "691d59e4734ac0f8b28bbdbb4c92675bc077c7c1dd87900d03d21349d91d91b9"
+    },
+    {
+      "path": "assets/audio/questions/a5f5e6a1.wav",
+      "bytes": 149724,
+      "sha256": "cbee8432aac7d3bdf37262362d95321034c228903e750e52ac2ba3f73ca96e26"
+    },
+    {
+      "path": "assets/audio/questions/a603f699.wav",
+      "bytes": 243864,
+      "sha256": "fc63cdaa9ec1774759d9e1d5392730b0e4f232a82bf4140337d7b3dbd3c05593"
+    },
+    {
+      "path": "assets/audio/questions/a65bab0e.wav",
+      "bytes": 126790,
+      "sha256": "f9d5d8f98260cdf2aacf8b0746ad17c5afa51b1b18e17763cdd88b10ac386ffc"
+    },
+    {
+      "path": "assets/audio/questions/a6ab031b.wav",
+      "bytes": 258638,
+      "sha256": "03bef35e2be43199d01a27c24d97398e1c861137532db47532618e38c1a0eec3"
+    },
+    {
+      "path": "assets/audio/questions/a777d48a.wav",
+      "bytes": 230856,
+      "sha256": "3cb6bd33f01a84c1c5be30a67a68033087794db11ddb9c5df79dd8e73bf2c3d3"
+    },
+    {
+      "path": "assets/audio/questions/a77be97.wav",
+      "bytes": 332496,
+      "sha256": "fa830a31c66261ffda6b17701d9da5f9ca4c6191e46b3e58827677604e69050b"
+    },
+    {
+      "path": "assets/audio/questions/a7968d16.wav",
+      "bytes": 103868,
+      "sha256": "a5996d7ad3cd0fc0daf8dd9f6c80c5a5dd96bea0ec917048423355bb9425d782"
+    },
+    {
+      "path": "assets/audio/questions/a7d1f52a.wav",
+      "bytes": 341748,
+      "sha256": "d4e074a3aefa3fa73eab96be77c87add260ef429f4f593644410e6a3601d2b8c"
+    },
+    {
+      "path": "assets/audio/questions/a82bb3d9.wav",
+      "bytes": 127900,
+      "sha256": "faabfbb98c470b9d1ae2e94bc4e516bb5369b4458b9e401e3ca6f913ac5591dc"
+    },
+    {
+      "path": "assets/audio/questions/a8ecedc9.wav",
+      "bytes": 118860,
+      "sha256": "df42b74d19ea15c36ed4a25700502eb6f0e167348bd192b5ab3f7627c786ff6b"
+    },
+    {
+      "path": "assets/audio/questions/a8f4eb0.wav",
+      "bytes": 278692,
+      "sha256": "90e0ab7abc60c3299807371e9bf8b30d2d51c65252b1613f588ecbe636120f16"
+    },
+    {
+      "path": "assets/audio/questions/a90bc090.wav",
+      "bytes": 106730,
+      "sha256": "b021f7d52ca1974ebc67e6bcf6875830d87dc9a838ee5c022e6d71c06af88588"
+    },
+    {
+      "path": "assets/audio/questions/a90fc1f8.wav",
+      "bytes": 131648,
+      "sha256": "32c518fe29f0e92ed0e9d2e157c734a3bf2f2da60b25f5a61f02ecc9e41cef48"
+    },
+    {
+      "path": "assets/audio/questions/a91a719c.wav",
+      "bytes": 92622,
+      "sha256": "3473762960b3a66bbc864b7d4e015b32b9f6cf0a71bff5c2f3bb3e3056386c14"
+    },
+    {
+      "path": "assets/audio/questions/a9654eba.wav",
+      "bytes": 134290,
+      "sha256": "f942bf785cb4d0102c18415fb57256657def167cd1ef1fe8259a746776ed4338"
+    },
+    {
+      "path": "assets/audio/questions/a9c2a7af.wav",
+      "bytes": 353432,
+      "sha256": "ca6ee910a867e76d96e45aeceef76ffafc4ecc762a2113501a7221937948a48c"
+    },
+    {
+      "path": "assets/audio/questions/aa3980bc.wav",
+      "bytes": 108716,
+      "sha256": "a17f2661decdcc3b407b9932d879824043954292bace00a9e6901501dd9dda51"
+    },
+    {
+      "path": "assets/audio/questions/aa740e7f.wav",
+      "bytes": 160968,
+      "sha256": "ca8c54d5e8b72bbd15301353b7a4f7076e942f0e1058b4e71f99c2d9af90b4be"
+    },
+    {
+      "path": "assets/audio/questions/aaccf62a.wav",
+      "bytes": 126576,
+      "sha256": "ddc01b87c12c9bf8b4647d3f6438b489fad2d93264ccb9d2fab306c9e7c94f3a"
+    },
+    {
+      "path": "assets/audio/questions/aad5abb3.wav",
+      "bytes": 100560,
+      "sha256": "b6f43951cb70571ea4e04350613548fff79582fecc0f09be433dde21b4423b9d"
+    },
+    {
+      "path": "assets/audio/questions/ab6b78ab.wav",
+      "bytes": 303614,
+      "sha256": "39a226f0bf2ad9a035d52aa11a5583cd9fa0e6463f408dc3543e0db8d8fca9a3"
+    },
+    {
+      "path": "assets/audio/questions/ab6d6bb9.wav",
+      "bytes": 120184,
+      "sha256": "2e340d0001da2aca43d0eb3b94415ae6f1d5327130b88c43f98a68f7da38d029"
+    },
+    {
+      "path": "assets/audio/questions/ab752561.wav",
+      "bytes": 163392,
+      "sha256": "dbdffeb1dd49095965de1367bc372dcf390c02041f8b1ef4aeabe3d15baf8e0b"
+    },
+    {
+      "path": "assets/audio/questions/ab919cb0.wav",
+      "bytes": 113786,
+      "sha256": "f6603709265bdeca8eb0f8e3fc84daa9c63955ca47e592bfde73d149800d3980"
+    },
+    {
+      "path": "assets/audio/questions/acc54d34.wav",
+      "bytes": 389146,
+      "sha256": "96a8cad0e5d9cecc2a2f51cb8225807d2710d95987010ba76308d0d3706ee385"
+    },
+    {
+      "path": "assets/audio/questions/acddd8a6.wav",
+      "bytes": 126578,
+      "sha256": "bd441e124ebb73a883f3acce3f056c89547bb6199d0ff7803d59bd73f5601884"
+    },
+    {
+      "path": "assets/audio/questions/af495f9c.wav",
+      "bytes": 104306,
+      "sha256": "bfe2a638ee75ace16e1f8faff47fb9c8f31873e6126095a6fc567487e923350d"
+    },
+    {
+      "path": "assets/audio/questions/af5132e1.wav",
+      "bytes": 319034,
+      "sha256": "cd57c0a0110550340429f9ea85bed7422e1d8c32cdd8b27c7199385f055e0635"
+    },
+    {
+      "path": "assets/audio/questions/afa0a364.wav",
+      "bytes": 318824,
+      "sha256": "37ad828fcda46bf358f3daad16557ca146aee98c9a36a6dd7e1989061fb99867"
+    },
+    {
+      "path": "assets/audio/questions/aff53fb9.wav",
+      "bytes": 131422,
+      "sha256": "630c05c4dec1a279162fbabfd94ce2e682c3811bd6b102d091e58f33f04f05b9"
+    },
+    {
+      "path": "assets/audio/questions/b00f349c.wav",
+      "bytes": 338436,
+      "sha256": "1ba01ccc3d6fe46b4b47e48391d152e583086a9dc56bbbc306c5af2b4ab7db38"
+    },
+    {
+      "path": "assets/audio/questions/b022d135.wav",
+      "bytes": 120846,
+      "sha256": "fd325751655bb82ce1c98339cfd6a1dc8a2c27ad69cc26b853ac2c69b2c75eb8"
+    },
+    {
+      "path": "assets/audio/questions/b044d1be.wav",
+      "bytes": 132088,
+      "sha256": "d876c59849ef0e4fccaaa45a8d686acd2ad2facd1b0d1e17bbdc2fa2a1d523ad"
+    },
+    {
+      "path": "assets/audio/questions/b05631a.wav",
+      "bytes": 97914,
+      "sha256": "f1dafb02d923704aad7ffbd00bb217dd5ed560762e01fee6bff1164f70ad0a09"
+    },
+    {
+      "path": "assets/audio/questions/b06f63cf.wav",
+      "bytes": 101882,
+      "sha256": "f50518071252626bd04900c683fc676ac58f0a631d971165d00f659b2854b1c7"
+    },
+    {
+      "path": "assets/audio/questions/b1025697.wav",
+      "bytes": 118420,
+      "sha256": "60cfb2336b4d6d5ab26ba2eceb36399c4335eaad0a9c477876382f85518f23ae"
+    },
+    {
+      "path": "assets/audio/questions/b11d95a3.wav",
+      "bytes": 124372,
+      "sha256": "5f31b8d89322a0796817387955233d3c1640e8b8256c438a7c630303572d06bc"
+    },
+    {
+      "path": "assets/audio/questions/b1a9a13d.wav",
+      "bytes": 108494,
+      "sha256": "9487b30f77bbc663a8caaa413728342c3dacef53732bf84f2c0b359c023ba7ef"
+    },
+    {
+      "path": "assets/audio/questions/b1aed693.wav",
+      "bytes": 253564,
+      "sha256": "d52a34d010ac38c8562f7cf87ba37c2d57ce798ba5cc58090093c65ca0b66257"
+    },
+    {
+      "path": "assets/audio/questions/b242a413.wav",
+      "bytes": 118198,
+      "sha256": "28d60512b3fde459e7e9f7e8df752d38ce4ad8fa3e6ddd9af18818404ce2ab25"
+    },
+    {
+      "path": "assets/audio/questions/b371d1a5.wav",
+      "bytes": 163614,
+      "sha256": "30d5870879eb8d0a9b8111adac29060ca825813192b4408782eaec213d058a75"
+    },
+    {
+      "path": "assets/audio/questions/b3815123.wav",
+      "bytes": 136054,
+      "sha256": "ccfbe2f86f8670909cb4ee9a4f54463177d425d55cca5c8c0f63b0687a3eff08"
+    },
+    {
+      "path": "assets/audio/questions/b3d885bc.wav",
+      "bytes": 102324,
+      "sha256": "542eba7038517d2e9cc81334c24b0055d0d32eca5063ab7fbd672d6a1aad1261"
+    },
+    {
+      "path": "assets/audio/questions/b43c6161.wav",
+      "bytes": 159860,
+      "sha256": "e8e9f4111a4f2cf1c98fc4e66f9133c8912102133d9b34dc2107f10ab2fb943d"
+    },
+    {
+      "path": "assets/audio/questions/b4848abb.wav",
+      "bytes": 306036,
+      "sha256": "3ed067d3d2a77ddf4c2cf40ccf391c7f10fdfd49553ead27f35db914bf3ff5cc"
+    },
+    {
+      "path": "assets/audio/questions/b52080e8.wav",
+      "bytes": 113786,
+      "sha256": "c101f6207f4af09bf9c83a45da8a03a32a5277e8b495c751478c6564e308898a"
+    },
+    {
+      "path": "assets/audio/questions/b53f144b.wav",
+      "bytes": 330282,
+      "sha256": "cc132f08f6912e4c8cfdf2cb09660960ed28f1883ffee1dc747c10915c71ca27"
+    },
+    {
+      "path": "assets/audio/questions/b55ef87d.wav",
+      "bytes": 108714,
+      "sha256": "e90a84b1d080d1765db5c6e2ac0109f9b67418be43b937ec44c06f3e0d10ade8"
+    },
+    {
+      "path": "assets/audio/questions/b626491a.wav",
+      "bytes": 164938,
+      "sha256": "82c2f7ba40fd2f8b721dbbdf7cd7e78b9b592b9ac94dc6ad4b7a8597f500f295"
+    },
+    {
+      "path": "assets/audio/questions/b6ed148f.wav",
+      "bytes": 153470,
+      "sha256": "593cfc3316e855116e9119dedee9709bf4a57d4153ff74d5c4b284b2097cfe26"
+    },
+    {
+      "path": "assets/audio/questions/b765dc6b.wav",
+      "bytes": 133410,
+      "sha256": "168e94472f690d8b5df312fcfa01d658f9dc53372f45aac6c29f525de1aff00f"
+    },
+    {
+      "path": "assets/audio/questions/b77fb4bd.wav",
+      "bytes": 80276,
+      "sha256": "808c33894f8ed4c7aabbc9099443c8cd792cee5d46fc02345ca7091e4c01adbc"
+    },
+    {
+      "path": "assets/audio/questions/b7fd7142.wav",
+      "bytes": 108716,
+      "sha256": "655fec17920f5290d7c92cdb50fe9209164177d7ff956e44510db2961d476f23"
+    },
+    {
+      "path": "assets/audio/questions/b81b3add.wav",
+      "bytes": 127896,
+      "sha256": "9966a8c7e5c3b96ee0d2741e82ad40e6aeb07dbc5b15d108c66859b439e23f40"
+    },
+    {
+      "path": "assets/audio/questions/b88ac0d3.wav",
+      "bytes": 305160,
+      "sha256": "10c8b2bc2f278b349a0a2c7de5a9168d211941e973ddd952231d791c1630069d"
+    },
+    {
+      "path": "assets/audio/questions/b8b8a438.wav",
+      "bytes": 110480,
+      "sha256": "8a2e73eb2f8cd3555be30c5811eb472842d27ac5494d4f568f02ecb0a6b250f6"
+    },
+    {
+      "path": "assets/audio/questions/b8e50da5.wav",
+      "bytes": 191616,
+      "sha256": "c4c4fdc0042a1b8184eeaf77d7fc5ae36ba4b6805e5d75b9234a7f10ec71dc20"
+    },
+    {
+      "path": "assets/audio/questions/b9097fab.wav",
+      "bytes": 150162,
+      "sha256": "566caac22ba513221cb795ab1c205872fbf5a61f067bf3f59fb7152cc8819d37"
+    },
+    {
+      "path": "assets/audio/questions/b93f9a35.wav",
+      "bytes": 105410,
+      "sha256": "c9b3749cd8b76bcb4c33c0e590bfbcec42d88047ad082c1b9efb8b166e998c2c"
+    },
+    {
+      "path": "assets/audio/questions/b944c9ef.wav",
+      "bytes": 178386,
+      "sha256": "b482a69d24f319471c9a346dafefa3dabea0978d0cca83befec0009026a9ebe1"
+    },
+    {
+      "path": "assets/audio/questions/ba38bde.wav",
+      "bytes": 140686,
+      "sha256": "a23e04bd1dfbab85c80699b7898f59441faacc1a66066eab662015fb6fa85b21"
+    },
+    {
+      "path": "assets/audio/questions/ba391d60.wav",
+      "bytes": 147304,
+      "sha256": "2a6bdc3b11cae26bfb6578dbecca5967ff0359609d2b2768ccd88e0285abf2d3"
+    },
+    {
+      "path": "assets/audio/questions/ba87bd3f.wav",
+      "bytes": 121942,
+      "sha256": "f33a631fcb0038516a42a80d46299473332a4a09d75e4202f7e8f5e5b3dea5ed"
+    },
+    {
+      "path": "assets/audio/questions/bab281a.wav",
+      "bytes": 109816,
+      "sha256": "4181ce92d5054e052d5622262ee44ae25065ccd814dc3dd1d8957cb68de7b94a"
+    },
+    {
+      "path": "assets/audio/questions/bad10142.wav",
+      "bytes": 263704,
+      "sha256": "9432fc9475f77c7b078597bc3749994da12d4f97d3f0484a25a7e0ca84fd57b9"
+    },
+    {
+      "path": "assets/audio/questions/badba9b1.wav",
+      "bytes": 125472,
+      "sha256": "de23419cc6c7ed5948a91915f985a97aa07f5f67cd51f09501bdcdb438a93d57"
+    },
+    {
+      "path": "assets/audio/questions/bae2854f.wav",
+      "bytes": 109602,
+      "sha256": "682ac3eba384101c89bb92134d843dd04958211bbf104b6810bbfb37156b9742"
+    },
+    {
+      "path": "assets/audio/questions/bbd63994.wav",
+      "bytes": 319702,
+      "sha256": "78e02e5a4905ac03482afdb195b6919cfb64a2dd55ccc7a6ac7f06b8cb3502f5"
+    },
+    {
+      "path": "assets/audio/questions/bc458136.wav",
+      "bytes": 118420,
+      "sha256": "9c368a647bbb82244ed9abc08169fd7e42a247cf148fd4b6012bb3ab4d14b1fe"
+    },
+    {
+      "path": "assets/audio/questions/bcb8baf0.wav",
+      "bytes": 146412,
+      "sha256": "8bf23602b606c0f578d22d58b7af305f5b8963caa19319cec4b78e788a66a2ea"
+    },
+    {
+      "path": "assets/audio/questions/bdc116ee.wav",
+      "bytes": 178378,
+      "sha256": "9482200dc07eb142121d02bc78470f13ae9e3776d7d326919f83d86b4205d8c8"
+    },
+    {
+      "path": "assets/audio/questions/be17be6a.wav",
+      "bytes": 139140,
+      "sha256": "dc689a208005a07a58e6f7edda9d201e60714d0c1b61421788f4b42da2deeb08"
+    },
+    {
+      "path": "assets/audio/questions/be92624b.wav",
+      "bytes": 202202,
+      "sha256": "ebeb8ae0d280fb8eb2428ec8582df036862f7bb095cd4765b2e584fe8f612fef"
+    },
+    {
+      "path": "assets/audio/questions/beb69822.wav",
+      "bytes": 445806,
+      "sha256": "3673b74efd8b430c474b78c24d03c263da63cec36870908836b59f0bff0657fe"
+    },
+    {
+      "path": "assets/audio/questions/bebcf1b0.wav",
+      "bytes": 120840,
+      "sha256": "a77782135f4dab929e07f64e69386cca70f749b3eaab7056176d9653218eeea6"
+    },
+    {
+      "path": "assets/audio/questions/bec3b1f1.wav",
+      "bytes": 154134,
+      "sha256": "ba2b55453cc82ab4a380c68746dccaa80818845dd15f70494a0dbf8241de1078"
+    },
+    {
+      "path": "assets/audio/questions/bec4d46.wav",
+      "bytes": 248054,
+      "sha256": "e5148ece2e11e52e62020256b0912a0513382eb7e5499b73406215d89cc9f4c9"
+    },
+    {
+      "path": "assets/audio/questions/bee96de3.wav",
+      "bytes": 331608,
+      "sha256": "5ab865fd60388416bfe0a5d06a8c5a88907a5af39f1d22494e6f873d2b83f727"
+    },
+    {
+      "path": "assets/audio/questions/c008ce24.wav",
+      "bytes": 129438,
+      "sha256": "7726a7f2eb8804870e14c7bfa578ab272a8b79d341ba1ae0ad3e7d45b7c3555d"
+    },
+    {
+      "path": "assets/audio/questions/c0559779.wav",
+      "bytes": 276930,
+      "sha256": "b8e62d27569d603d62739f3996365c721592667ca4d6d3369a089f9e994aea90"
+    },
+    {
+      "path": "assets/audio/questions/c13bda0a.wav",
+      "bytes": 205284,
+      "sha256": "b37cf70e71e7b8b903b18bf127acbaa73bdae59086e0c213ee6b9ca017a70388"
+    },
+    {
+      "path": "assets/audio/questions/c18db905.wav",
+      "bytes": 98794,
+      "sha256": "bd4299e55c5364b64c267d250afcb8814d8bda26043d825c37812f89cfe791fd"
+    },
+    {
+      "path": "assets/audio/questions/c2505510.wav",
+      "bytes": 111804,
+      "sha256": "2654bd7ec1981e6ce43d1b019c3fd65382137b3716fe63df208b37566e16e471"
+    },
+    {
+      "path": "assets/audio/questions/c289d659.wav",
+      "bytes": 132308,
+      "sha256": "1fdd56464e300af4ffb940579cd45e65f633ce560b748237943e63ddfea3b541"
+    },
+    {
+      "path": "assets/audio/questions/c34c6560.wav",
+      "bytes": 135838,
+      "sha256": "d459aa87ed233209268c6802d13183f1ac5a98cca3ca59147c0d9b893b28c9d2"
+    },
+    {
+      "path": "assets/audio/questions/c362c410.wav",
+      "bytes": 104088,
+      "sha256": "75dbad3ffb492b26a1d916d87642b22728d29410d1893ce8b34a720596bd92f7"
+    },
+    {
+      "path": "assets/audio/questions/c38f01da.wav",
+      "bytes": 109382,
+      "sha256": "0b5808884a4b6bc36c0a941b67b7f569a51ac0d960ae3ada8df3aebb6c8cb806"
+    },
+    {
+      "path": "assets/audio/questions/c3b582d3.wav",
+      "bytes": 171550,
+      "sha256": "258d675e43cafa0788659ff4006a6d77a25a6def9864beb444b7f2384ce2891a"
+    },
+    {
+      "path": "assets/audio/questions/c486c32b.wav",
+      "bytes": 124368,
+      "sha256": "765323713046b18d9abacc802eac0438c4e37a50c888b931f7b9e1496b0d4acd"
+    },
+    {
+      "path": "assets/audio/questions/c4f254d.wav",
+      "bytes": 132086,
+      "sha256": "10633a50d3699ae60bd2c0adb4b7c66e49264ed0203de88c570b2e8ff03b4176"
+    },
+    {
+      "path": "assets/audio/questions/c50de7ea.wav",
+      "bytes": 212336,
+      "sha256": "20d852d8561747be7f464047eb4f89105b0dd733d1016f5a8094fc5414896fd0"
+    },
+    {
+      "path": "assets/audio/questions/c547db06.wav",
+      "bytes": 137822,
+      "sha256": "6ebc3ef617a5c1d92eae1e2dd2b1041b44b1844c62f0317e7188f3abe8994afe"
+    },
+    {
+      "path": "assets/audio/questions/c6341863.wav",
+      "bytes": 249150,
+      "sha256": "2920daccfbf10d936453570b5038edd27844e3d46c0d374b07091a11d8d0fe81"
+    },
+    {
+      "path": "assets/audio/questions/c69fb1bf.wav",
+      "bytes": 96150,
+      "sha256": "9f4471cc031578176f72c761b3ab94b33afcc27db354d50fb4b68b3699cffb0b"
+    },
+    {
+      "path": "assets/audio/questions/c6b2528c.wav",
+      "bytes": 125912,
+      "sha256": "be732dd4c2765eae40534e935193b566042e07a3dee138be816551b26628105c"
+    },
+    {
+      "path": "assets/audio/questions/c8316e7.wav",
+      "bytes": 137604,
+      "sha256": "4f2fa2fe56b8c654a7ad54c179ba5654ed1477e6faf5794953c1b4974f142aee"
+    },
+    {
+      "path": "assets/audio/questions/c8ec3ff0.wav",
+      "bytes": 99238,
+      "sha256": "db9df1d0cfe07e1c5b931d695e0be00810c00058faff96bcd9fcb1f1eda89ba1"
+    },
+    {
+      "path": "assets/audio/questions/c9998418.wav",
+      "bytes": 129220,
+      "sha256": "ccbd13a0bc1ea590c6fcb82a67eabd030450e18aad8a43d65457afd50d64875c"
+    },
+    {
+      "path": "assets/audio/questions/ca834037.wav",
+      "bytes": 252022,
+      "sha256": "db75500688ea10452037d9d498fb124f790317eec02ee651f29a8513dd2901fa"
+    },
+    {
+      "path": "assets/audio/questions/cacb564e.wav",
+      "bytes": 114890,
+      "sha256": "f7d91ef6eec6938e5f875cc6e6f743aed709ccbced58b510aeee38f2e7cc4645"
+    },
+    {
+      "path": "assets/audio/questions/cc4758ce.wav",
+      "bytes": 155902,
+      "sha256": "c5a11306520181298d4a64b7c076a565f99d984bf7fb8138f63a8047aca13e14"
+    },
+    {
+      "path": "assets/audio/questions/cc73faa5.wav",
+      "bytes": 267452,
+      "sha256": "f26a9045a32c80ffc6de7e90816a1539885c6c720914a1ab4651fac80adbd12e"
+    },
+    {
+      "path": "assets/audio/questions/cc7404da.wav",
+      "bytes": 104970,
+      "sha256": "3c3a38e0d84e758c22a854a6b5dfdb2a6a57596c5522e1c06cc13cd7527ff8ab"
+    },
+    {
+      "path": "assets/audio/questions/cc7b6442.wav",
+      "bytes": 114894,
+      "sha256": "990a14c826a9477612364a9b4739d255d004daba873429f57680827b1b6a3e16"
+    },
+    {
+      "path": "assets/audio/questions/cc7e19e0.wav",
+      "bytes": 129660,
+      "sha256": "fdd643535184dad36ab3e9dfb4606840470d6c5049ff2a1f8914f04e5a94a82d"
+    },
+    {
+      "path": "assets/audio/questions/ccd4311f.wav",
+      "bytes": 112024,
+      "sha256": "c37931179a022d0b81b72d7c0828ea53668da3bbba54ad8a881809039b323f95"
+    },
+    {
+      "path": "assets/audio/questions/cdf2615e.wav",
+      "bytes": 121942,
+      "sha256": "4835a8c77f8eece60689470e14d35e71c2335ae1a197f0d8fbf782c9b001cc49"
+    },
+    {
+      "path": "assets/audio/questions/ce23b13d.wav",
+      "bytes": 147520,
+      "sha256": "8c128dbce0afb687bae3bfe72857cacaf0a3d4f3d2546aed0423f8551ea70752"
+    },
+    {
+      "path": "assets/audio/questions/ceff15c6.wav",
+      "bytes": 120844,
+      "sha256": "696a0fda0b00b52421c62140c63eb1dbd2e174f35e36d2278bc2c004fd08dc14"
+    },
+    {
+      "path": "assets/audio/questions/cf40c6d9.wav",
+      "bytes": 189634,
+      "sha256": "3e662ec2a87e1c4cadbcf252c0f5bffea8c65c414df1fc91b257b6fae8308633"
+    },
+    {
+      "path": "assets/audio/questions/cf749fb8.wav",
+      "bytes": 124154,
+      "sha256": "610fdd96fd4b5784a101af5c8c49c4d6c26ca20ddf122ce269dbe79e5f943581"
+    },
+    {
+      "path": "assets/audio/questions/d05dd16c.wav",
+      "bytes": 134950,
+      "sha256": "0cfaa7305d9f1dc8269c711bda0f0c5e9a25f2b1d6bcbcc59bc1d166c710f454"
+    },
+    {
+      "path": "assets/audio/questions/d12c4772.wav",
+      "bytes": 238134,
+      "sha256": "9f81c59ad82279a3dc24309f59d235937f5f125c4854a1536bccf86ae1ed136c"
+    },
+    {
+      "path": "assets/audio/questions/d1f28e56.wav",
+      "bytes": 105852,
+      "sha256": "a468b9dc4d4218dee5dd7fe00eef5206532e8d545b58bafc86e775db48a4205c"
+    },
+    {
+      "path": "assets/audio/questions/d204f076.wav",
+      "bytes": 220936,
+      "sha256": "7a79129d5fd418e400cdace266e0373dcb27d75b8af7fcd5b2893de60465ff50"
+    },
+    {
+      "path": "assets/audio/questions/d298cf8e.wav",
+      "bytes": 111362,
+      "sha256": "cbe29457feb7afbe60e00521ab31fd32afc8ace170732a77ded84bdd304aa200"
+    },
+    {
+      "path": "assets/audio/questions/d33ea8dc.wav",
+      "bytes": 145094,
+      "sha256": "a4633d3404925eed0d195b640a481f9b275fa40f927061a0144407b6740f0356"
+    },
+    {
+      "path": "assets/audio/questions/d43cf158.wav",
+      "bytes": 112244,
+      "sha256": "f57470cba49eab695ef49b450fd515b5e27d6542847908332960d7df24126cf0"
+    },
+    {
+      "path": "assets/audio/questions/d493f8a6.wav",
+      "bytes": 140244,
+      "sha256": "9f419d5686fa9a5c557de5852fdc928365f9ab227da86eca55af97a3a65558dc"
+    },
+    {
+      "path": "assets/audio/questions/d53f25f8.wav",
+      "bytes": 470722,
+      "sha256": "72770bfc20a7445cb7927a851d5495f4eded3b313d26993cbe45eb6520a95923"
+    },
+    {
+      "path": "assets/audio/questions/d5c2ccea.wav",
+      "bytes": 139144,
+      "sha256": "1725a6ea144a3d2185400d30aaa42534085a76cca3bc09f03ae1d718a5b4d082"
+    },
+    {
+      "path": "assets/audio/questions/d5f7a418.wav",
+      "bytes": 109816,
+      "sha256": "bcfdadf1475e4167b9c486222b812a41cad3f73ea4d636ae315d143a7b8914ee"
+    },
+    {
+      "path": "assets/audio/questions/d63da424.wav",
+      "bytes": 270538,
+      "sha256": "0cc463b495a7c0736e2837b58ebfd6a78b16f41fba56e06c4091d8e6b8bf0b87"
+    },
+    {
+      "path": "assets/audio/questions/d668953a.wav",
+      "bytes": 113348,
+      "sha256": "b17083f0a024ef0f7e6b875e9cb1682a5880b33b7b20b3c6780cea980e5d318b"
+    },
+    {
+      "path": "assets/audio/questions/d69afd81.wav",
+      "bytes": 160304,
+      "sha256": "cdace4bd842d246e63e5bbfb1071440c7697ff60556f542ac3023c11359de328"
+    },
+    {
+      "path": "assets/audio/questions/d6c7e184.wav",
+      "bytes": 525408,
+      "sha256": "b72f9e5c58151487074b9ae9e6aee68eae09a9992dec591dedb52401fa9c5fea"
+    },
+    {
+      "path": "assets/audio/questions/d6cf1c28.wav",
+      "bytes": 215204,
+      "sha256": "8e0c4a8cec237fb085987cd6b5774c025e7a8b3da0d55d323f8fbc20957259ed"
+    },
+    {
+      "path": "assets/audio/questions/d7003e81.wav",
+      "bytes": 153916,
+      "sha256": "3b8fee704f0dff8346e57df92da9bebaedf7cb6b85984e0b599a73aff9974ec7"
+    },
+    {
+      "path": "assets/audio/questions/d7827ab0.wav",
+      "bytes": 119518,
+      "sha256": "ce03fe5aaf06d893a559d3c810a03f6160c7ce79112a8f22c14d08a08e774850"
+    },
+    {
+      "path": "assets/audio/questions/d853626b.wav",
+      "bytes": 94170,
+      "sha256": "b775b4c7952210e4b4455577dcdfe3d24da0d4438bb078e8028cad9a7aa74cc1"
+    },
+    {
+      "path": "assets/audio/questions/d8a39115.wav",
+      "bytes": 112464,
+      "sha256": "6144bd75a8178106155469e2c81570823a729d63a40b99572d9d7147eeddde25"
+    },
+    {
+      "path": "assets/audio/questions/d8c525bb.wav",
+      "bytes": 147740,
+      "sha256": "f9b225974f28ee7c98ac0d70ab7239144fc7f5d19bdedd05b7fa65f61a2b5361"
+    },
+    {
+      "path": "assets/audio/questions/d8ed6452.wav",
+      "bytes": 124150,
+      "sha256": "668f49c498380296efa65759b90cef8a244f78b6cc663b28a5b7d59db693f768"
+    },
+    {
+      "path": "assets/audio/questions/d912646.wav",
+      "bytes": 110924,
+      "sha256": "ecac8949ec852f1ec1ec243973e4c098fe70b0b920c21d6a81ef0abc9ba2e156"
+    },
+    {
+      "path": "assets/audio/questions/d912900c.wav",
+      "bytes": 159424,
+      "sha256": "fd63920d372f6cc6dbab44505b7b8b4997e45548a87de692ba60f741ceb5845f"
+    },
+    {
+      "path": "assets/audio/questions/d980f432.wav",
+      "bytes": 120176,
+      "sha256": "858641ae453bd4634181c819d9cb288c3269a93910695d29bb8315830cad59d2"
+    },
+    {
+      "path": "assets/audio/questions/d9ad1b7.wav",
+      "bytes": 125472,
+      "sha256": "c58d2a965972787f77f3258b124e5180fe1336780c548fc6f057bfd91a0803cd"
+    },
+    {
+      "path": "assets/audio/questions/d9b09b30.wav",
+      "bytes": 155902,
+      "sha256": "12329b560c84f1eaa5f24644e35dd22e71fbe84a5220fa4031d30109d324c652"
+    },
+    {
+      "path": "assets/audio/questions/da33930b.wav",
+      "bytes": 144874,
+      "sha256": "d65b89415bfed0e4f55851f8e59e11c98bdd2e05bebf87f054a60fe74b93f27a"
+    },
+    {
+      "path": "assets/audio/questions/dad9754d.wav",
+      "bytes": 152150,
+      "sha256": "680423828b342846811c243bea1456be2c92f552197fef9867e13a4365e2da1e"
+    },
+    {
+      "path": "assets/audio/questions/daeb8976.wav",
+      "bytes": 104308,
+      "sha256": "e8eaafd42bc839a656680b63b5e8db82d9b85e7bdf30f42b32f03559bdb9a1dd"
+    },
+    {
+      "path": "assets/audio/questions/db078d45.wav",
+      "bytes": 143548,
+      "sha256": "3947d8aeff8e834ffb9efa2e72195e8b1f2ba78d05d5a92bc765e7207dc966d0"
+    },
+    {
+      "path": "assets/audio/questions/db24d24b.wav",
+      "bytes": 121504,
+      "sha256": "6ba2decdffadf65b6fa6802b7d25fa3a3abccf4eb9ada18edf205722e91924cd"
+    },
+    {
+      "path": "assets/audio/questions/dce09ba6.wav",
+      "bytes": 107834,
+      "sha256": "32f7019f36894542ae1e6f9da4f3e75df2c426f033c0fe086b29540bc0e93a8b"
+    },
+    {
+      "path": "assets/audio/questions/dd3af45c.wav",
+      "bytes": 149944,
+      "sha256": "f60070b1ffb6e9220cf3d796aacd657172a9c442b0aa1af51f3b5ec41c271d58"
+    },
+    {
+      "path": "assets/audio/questions/dd61c2bc.wav",
+      "bytes": 235040,
+      "sha256": "a5e0ba893c21e1ff2d5add75933e57277c8beae04495afc4a07e7d0606842272"
+    },
+    {
+      "path": "assets/audio/questions/dd9a495e.wav",
+      "bytes": 408978,
+      "sha256": "72e1e68fcae53ba2b7cb96627aadda72346f616e7b71b4afbda58d3319726c09"
+    },
+    {
+      "path": "assets/audio/questions/ddd02ef9.wav",
+      "bytes": 399068,
+      "sha256": "b676573223a50008f269b35aff043e0f0a2249646807fd2f60d39d211875916e"
+    },
+    {
+      "path": "assets/audio/questions/de49f267.wav",
+      "bytes": 270762,
+      "sha256": "166cda4e71db62724d90edffb20119e70ace3a909652217c5eeab19fd48d8930"
+    },
+    {
+      "path": "assets/audio/questions/de5285e8.wav",
+      "bytes": 322568,
+      "sha256": "de5089374446c10cbc0b5d385b3a3d906b32bb69f835bc10eb0e5bc9418f784c"
+    },
+    {
+      "path": "assets/audio/questions/de58cbd.wav",
+      "bytes": 324770,
+      "sha256": "ecfdc87e3e09295d8b9df6c635bc5a587de8960410c71056aaa11f164ccf2f23"
+    },
+    {
+      "path": "assets/audio/questions/ded1acb2.wav",
+      "bytes": 117756,
+      "sha256": "b035d900630bf6d72dbd6fbfbc3536e7082562753bc43d165a7a8f6f4387eae3"
+    },
+    {
+      "path": "assets/audio/questions/df4ea776.wav",
+      "bytes": 393558,
+      "sha256": "be9304fd1d2f4fffe6f527a0d90ab518c4129d3c04f48f23a117ea914121169b"
+    },
+    {
+      "path": "assets/audio/questions/df79fe1.wav",
+      "bytes": 144868,
+      "sha256": "d000f24f0b95b5ce994388157e63c6483862f5a114c68ce3ad6df5d82130adc3"
+    },
+    {
+      "path": "assets/audio/questions/df8a674.wav",
+      "bytes": 272958,
+      "sha256": "887834c4fa72d96b9ceafad809b1305df7497f92fbb7c511de5849d17c0adc9f"
+    },
+    {
+      "path": "assets/audio/questions/df968120.wav",
+      "bytes": 150384,
+      "sha256": "4aa9d3f2090688a645e5714347c8365e67a187b1b35497add12c8caa77820670"
+    },
+    {
+      "path": "assets/audio/questions/e0660289.wav",
+      "bytes": 235702,
+      "sha256": "0fdf1db984bc16ec6264ca77b22e76019821101da49bb3d1069adde703f6404f"
+    },
+    {
+      "path": "assets/audio/questions/e0882e08.wav",
+      "bytes": 296112,
+      "sha256": "dc1821cbbaa3e3b97cd83ad9386b12f1ab3a7325631e8fbf1c3c49df8d7ba4fc"
+    },
+    {
+      "path": "assets/audio/questions/e0bf61b6.wav",
+      "bytes": 345280,
+      "sha256": "a9e3ea15ba2d48727afa112daf8487349a3ab8cf960e408fcbedd640562b9bf8"
+    },
+    {
+      "path": "assets/audio/questions/e0cbde7e.wav",
+      "bytes": 352326,
+      "sha256": "45b839f81261db622465a6dc65681a21716ad68fa3a2214eed4b30146890e0da"
+    },
+    {
+      "path": "assets/audio/questions/e133cbe9.wav",
+      "bytes": 138040,
+      "sha256": "1eb78c12a582eb3a01e43e90475d03e1064122323bc896d446ef3ddee479f5c5"
+    },
+    {
+      "path": "assets/audio/questions/e1bd5c70.wav",
+      "bytes": 103866,
+      "sha256": "cb7c160c59d7be77c9d2c98450e3d0c7b8c87a24933a3130992f7ee310d64e70"
+    },
+    {
+      "path": "assets/audio/questions/e1c0bc18.wav",
+      "bytes": 312876,
+      "sha256": "2c0c29321d766835125cc68064a7cbe42e1f61ecec833030237a9f7e11f30667"
+    },
+    {
+      "path": "assets/audio/questions/e227df82.wav",
+      "bytes": 150160,
+      "sha256": "ba29398ce21080f013401517ab50baaccaa65aae72bd32884ffd5a95bd317de5"
+    },
+    {
+      "path": "assets/audio/questions/e22c5cb0.wav",
+      "bytes": 145974,
+      "sha256": "7585c8329f5016f831565544df7f3fd7f98f86812a77b0e7baa039049c62f5f1"
+    },
+    {
+      "path": "assets/audio/questions/e2cd4463.wav",
+      "bytes": 149720,
+      "sha256": "0532d219c58a7926d75f0e767d55bfe3ffa62ca728323b6ca9ba86d6978d3265"
+    },
+    {
+      "path": "assets/audio/questions/e2eda2d6.wav",
+      "bytes": 219396,
+      "sha256": "0089b5929d2a33931ead1cdf69acc246d94a34533cc378ae5cb60a235dece944"
+    },
+    {
+      "path": "assets/audio/questions/e2fbdea6.wav",
+      "bytes": 167800,
+      "sha256": "98459e42d4d9b6adc56402b67f1c5b3c0ed7cf906e3015e55c25c76b83807978"
+    },
+    {
+      "path": "assets/audio/questions/e3660ae2.wav",
+      "bytes": 102548,
+      "sha256": "7ca6915b358ced05c2905d6a41ecb8d7a19e2fe0794abbba4af7b49d8f44c00c"
+    },
+    {
+      "path": "assets/audio/questions/e3b85faa.wav",
+      "bytes": 119958,
+      "sha256": "580f9a0d4f76aece522667f61e2c4e9db7bbc5df3fe87b56789a90004d151e8e"
+    },
+    {
+      "path": "assets/audio/questions/e3f01a08.wav",
+      "bytes": 114668,
+      "sha256": "babda59f1121b2be44911b36f078c78940a6fcffc31abb4bf1a14022718b0d5e"
+    },
+    {
+      "path": "assets/audio/questions/e498cf69.wav",
+      "bytes": 170890,
+      "sha256": "dce4a3608ba048c265316cdb3685d3f1eef7610e24959d9c1726cb42e781733d"
+    },
+    {
+      "path": "assets/audio/questions/e49fa7b0.wav",
+      "bytes": 113564,
+      "sha256": "0856843f545facccc66a3b72f37ef996e79543a4dddb27640f96cd9cb3f94dcb"
+    },
+    {
+      "path": "assets/audio/questions/e4d13839.wav",
+      "bytes": 211458,
+      "sha256": "4582e41925ee9179a96a66a1799d605cfd79730c8b1822b59f291614dd8ce054"
+    },
+    {
+      "path": "assets/audio/questions/e673fb3c.wav",
+      "bytes": 109602,
+      "sha256": "0338450fc9d4a379b738cca2044539c21040c8ededa33731bc6f480f6bc8ea40"
+    },
+    {
+      "path": "assets/audio/questions/e6765625.wav",
+      "bytes": 125252,
+      "sha256": "68a312e7121c1d3c518c4467379815f8ae424f0327a4111020d71238b92f52c6"
+    },
+    {
+      "path": "assets/audio/questions/e68117.wav",
+      "bytes": 119522,
+      "sha256": "449b773f8a159f5c16b76fe650810677cd9f2ad76dfd55b1d97e370b6c66684e"
+    },
+    {
+      "path": "assets/audio/questions/e69f371e.wav",
+      "bytes": 343284,
+      "sha256": "d06b30fa1a512297d6e6c2d6e5c316e3bf46d2c092fcd287dc931a69a2df95b3"
+    },
+    {
+      "path": "assets/audio/questions/e75fecb3.wav",
+      "bytes": 397088,
+      "sha256": "d5867c23a0e6f460ca3326aa0428f088693aa6605eab4378585177e8dfa874d0"
+    },
+    {
+      "path": "assets/audio/questions/e7bf29f5.wav",
+      "bytes": 112684,
+      "sha256": "34504fc3cb4161a75d4a337704b0e0a539b98b7ec10049f5f4487e5e9038160c"
+    },
+    {
+      "path": "assets/audio/questions/e7c405a5.wav",
+      "bytes": 112248,
+      "sha256": "78628dbd4f0433ae30750d5b3a383a6b41be910b5db12f09692a602f4f19e8bc"
+    },
+    {
+      "path": "assets/audio/questions/e82ec799.wav",
+      "bytes": 124592,
+      "sha256": "769c3879c43a8ab073fc3fb1bc512b1839cf94791e622d3bbb54f9b0ddf06817"
+    },
+    {
+      "path": "assets/audio/questions/e86bda3f.wav",
+      "bytes": 117978,
+      "sha256": "d0cdfdc5e1a26859e6e9a363e3dc9869e694498e2d2d824c3e1779ec79624e7a"
+    },
+    {
+      "path": "assets/audio/questions/e8d5337a.wav",
+      "bytes": 90198,
+      "sha256": "e27983aa48fb020dd4959de95302b20844ef202744cff1a0ca1bed0bf261cc52"
+    },
+    {
+      "path": "assets/audio/questions/e941c1bb.wav",
+      "bytes": 179496,
+      "sha256": "ac2fccbcbc9e31ed9f3e6b4855524ca6990f9ab53b0c41b3df4fd2d7cd6bddc4"
+    },
+    {
+      "path": "assets/audio/questions/e972f3d9.wav",
+      "bytes": 329398,
+      "sha256": "199a8550fea993152bbd69d9469a65a8ae167ff0b13841ac92f36a370e06707c"
+    },
+    {
+      "path": "assets/audio/questions/e9ca48c4.wav",
+      "bytes": 316840,
+      "sha256": "535e4170a6619e69e194ab8433f50e98eb59d58d14b8f596f819acc54519018c"
+    },
+    {
+      "path": "assets/audio/questions/ea418207.wav",
+      "bytes": 122388,
+      "sha256": "37e04221bf37fa5bff26eef9791217937981ba3cc225023b27feda4769f7b5a3"
+    },
+    {
+      "path": "assets/audio/questions/ea8538d5.wav",
+      "bytes": 144876,
+      "sha256": "3c2bbd914898852e1a91b2bbb7f1481fa2d7c9cdcca49ced9d3d613b30cc4651"
+    },
+    {
+      "path": "assets/audio/questions/ea8f9b24.wav",
+      "bytes": 216084,
+      "sha256": "953aaebde1d127c29f7354a192388eccc662196e313008b7957900cb07fe97f7"
+    },
+    {
+      "path": "assets/audio/questions/eac66fd1.wav",
+      "bytes": 148400,
+      "sha256": "328885854c4ff1183927df5ce97bc8f10188274f1699189a85a8617ed85a8fa5"
+    },
+    {
+      "path": "assets/audio/questions/eaf59251.wav",
+      "bytes": 144876,
+      "sha256": "f471279a28e0dd068c55d0161bd0ba1ce77a4f97ddc0a66308f138fecfa11469"
+    },
+    {
+      "path": "assets/audio/questions/eb4e3833.wav",
+      "bytes": 157660,
+      "sha256": "752038ad1d9d508cbd81ed86feca451e0b5a8fc01ebfef81bec06dc034e21117"
+    },
+    {
+      "path": "assets/audio/questions/eb68844d.wav",
+      "bytes": 133632,
+      "sha256": "7f89e3e49ce71d14b58c0279d82b198a4d17b59598d34e9b6c4f04d1bd638a58"
+    },
+    {
+      "path": "assets/audio/questions/eb78021f.wav",
+      "bytes": 302954,
+      "sha256": "e744735fc2d1e21170c894448ca2b34d08a6761104303aded61b0a8aebe05c09"
+    },
+    {
+      "path": "assets/audio/questions/ec997718.wav",
+      "bytes": 139140,
+      "sha256": "b8edc36097233b66ccd8ffd9a4093e647a7be687f90c67c9091fa2277eb01fdb"
+    },
+    {
+      "path": "assets/audio/questions/ecac87b.wav",
+      "bytes": 379892,
+      "sha256": "eb2e81e6af4f40d16e3f1d880ab64bc1fc7d6097f7498bfce4f9eff62e05b452"
+    },
+    {
+      "path": "assets/audio/questions/ecd3c19c.wav",
+      "bytes": 136938,
+      "sha256": "6fbab9233dd7d6fd39111b951760090d8eb44835640ae18ee7adf3344c28aeda"
+    },
+    {
+      "path": "assets/audio/questions/ecd7ab7e.wav",
+      "bytes": 141122,
+      "sha256": "aa2b68a8eb04c7ffaddd19fe55e4bfee41108cb3f13d067372e361d98cdb26e7"
+    },
+    {
+      "path": "assets/audio/questions/ed5e9bb9.wav",
+      "bytes": 291046,
+      "sha256": "342a363bc02bdbb7fd4b281621b008b9c4e1f277ca940672d77445a38fe37048"
+    },
+    {
+      "path": "assets/audio/questions/eeb32a42.wav",
+      "bytes": 283766,
+      "sha256": "b1f48ae14fb1f46585497988d2fbdf3b5291fad0b872203fc0c7f7dc718d6c28"
+    },
+    {
+      "path": "assets/audio/questions/ef76d07a.wav",
+      "bytes": 488372,
+      "sha256": "4c84172d3865ffcb68f73cc54303befba05dfe8dbca1ab4d16f7ae064b84d5ce"
+    },
+    {
+      "path": "assets/audio/questions/ef7f5736.wav",
+      "bytes": 273192,
+      "sha256": "954a3645cc2e6d2aade8f5ceb5ec96264cda6fadafcb75d4d4e4a3858ec849d9"
+    },
+    {
+      "path": "assets/audio/questions/efa8900e.wav",
+      "bytes": 126576,
+      "sha256": "cec040fcbd29846f0144673d5c3f86ff22bd3d4a6cc7efb013843de1b74a379e"
+    },
+    {
+      "path": "assets/audio/questions/f0661a0b.wav",
+      "bytes": 272086,
+      "sha256": "26ac91746c6664bb3ceebfaea093f17672a6bf726f532d5452f92d592e31f15f"
+    },
+    {
+      "path": "assets/audio/questions/f0d00db0.wav",
+      "bytes": 98354,
+      "sha256": "57be9c4aae4314142e57baf023701c21f9de3c3b9768d93fdf19b7f21baa8c0a"
+    },
+    {
+      "path": "assets/audio/questions/f0f58604.wav",
+      "bytes": 215200,
+      "sha256": "5cd67334ebd3e6e384ff391a51e32f7173e23687f091c5b9197e53297b4b7f64"
+    },
+    {
+      "path": "assets/audio/questions/f1407b30.wav",
+      "bytes": 106072,
+      "sha256": "ff899383c50ac3451ee8acc0f6eef8e3a4263fd0ca262cc1bc99ebfc6340d057"
+    },
+    {
+      "path": "assets/audio/questions/f172b772.wav",
+      "bytes": 127896,
+      "sha256": "d36cbd68411b8806ba4cebb143ea843f2640b01797a544f2f9df05e66cf3bb16"
+    },
+    {
+      "path": "assets/audio/questions/f1c755e7.wav",
+      "bytes": 136936,
+      "sha256": "d0540cc5d5d795111b26ef6d4bdc6c78d6b2b8c5f04801cc123d18e26adb3616"
+    },
+    {
+      "path": "assets/audio/questions/f23137ca.wav",
+      "bytes": 132970,
+      "sha256": "9ee29c1b8529bf83cfb1c68c1f6ddf78b2e2160739a08dd1117dc99fd15ed89d"
+    },
+    {
+      "path": "assets/audio/questions/f2aa4109.wav",
+      "bytes": 229752,
+      "sha256": "baf76b3899558a25ca2f9edd58e188546004497604d4e24287b508e1eebdd963"
+    },
+    {
+      "path": "assets/audio/questions/f2aa9bc2.wav",
+      "bytes": 308458,
+      "sha256": "ce0f9b15247af07865bd7f22c506b9eb14b7f5fe2b716681131727cbe6e23745"
+    },
+    {
+      "path": "assets/audio/questions/f2efad5f.wav",
+      "bytes": 149066,
+      "sha256": "fbd4e50c70c723943680fc6a6385d7cbfde438352a4dbaca6a08d42f24242e86"
+    },
+    {
+      "path": "assets/audio/questions/f431979e.wav",
+      "bytes": 197346,
+      "sha256": "4f495ae56b5dd2a2f7b25261729a0a82e96df776735c7329f2221ad4d516f106"
+    },
+    {
+      "path": "assets/audio/questions/f44935aa.wav",
+      "bytes": 115774,
+      "sha256": "c44f1955ff17a7b2833cdca14b47c2992ead013070f8b80c28dbebec00f15a1e"
+    },
+    {
+      "path": "assets/audio/questions/f45242f3.wav",
+      "bytes": 230416,
+      "sha256": "106f23339b8c18d639f74656af53373d08490825eaf86a6f8a303396ca17ffeb"
+    },
+    {
+      "path": "assets/audio/questions/f5399bc5.wav",
+      "bytes": 92182,
+      "sha256": "c786471418911653ac25a840f20827c9e1b516135c5f4caa376515930bdc5f83"
+    },
+    {
+      "path": "assets/audio/questions/f5b69c87.wav",
+      "bytes": 362254,
+      "sha256": "54a7061bad4a19c3b137e094232839e97d1c2f57c6715774fac0850da41518a5"
+    },
+    {
+      "path": "assets/audio/questions/f614dcf6.wav",
+      "bytes": 114892,
+      "sha256": "7d4a5f38c152362f8558fb938b086a6febaf2175a2088e6d8d5d9de375674834"
+    },
+    {
+      "path": "assets/audio/questions/f6f4d.wav",
+      "bytes": 343074,
+      "sha256": "08e9cdc5b85251413e7a9bfa7236f4e1e3b7a512b64a4e211796718fa424401a"
+    },
+    {
+      "path": "assets/audio/questions/f715aa91.wav",
+      "bytes": 137604,
+      "sha256": "5b9dad49a90c9390e09b772863740d3ab290fe6afdcf88054cb85bd85c31ec77"
+    },
+    {
+      "path": "assets/audio/questions/f7cb384e.wav",
+      "bytes": 132972,
+      "sha256": "aef8a6826ff7685b279512d41d87a10bab6544f82ecac377bc0257856f740365"
+    },
+    {
+      "path": "assets/audio/questions/f841e2ef.wav",
+      "bytes": 110040,
+      "sha256": "078cf9b3ae450341c7f07b497f0b8df97d7b34613a8d8cde322fa25ead3520ae"
+    },
+    {
+      "path": "assets/audio/questions/f861698a.wav",
+      "bytes": 110704,
+      "sha256": "921e4519f2ab788b6171e16b910041076062eab4f6ddd4d319b446f18d1c119a"
+    },
+    {
+      "path": "assets/audio/questions/f87f5086.wav",
+      "bytes": 231958,
+      "sha256": "1c299f63f2ead467bce835e0e47dab7cf4430a82ddd21a795ff5c4623418cf22"
+    },
+    {
+      "path": "assets/audio/questions/f8f452ba.wav",
+      "bytes": 311322,
+      "sha256": "d5b8bb5ebe2a6d11db45e35e910742a327ca1a00a0a1017ef3547c204ba45b01"
+    },
+    {
+      "path": "assets/audio/questions/f90e3ba5.wav",
+      "bytes": 458370,
+      "sha256": "9123da02b88c1ef5727a8ea7c469ce9d13ab892acb46279a7e576dd3172c004c"
+    },
+    {
+      "path": "assets/audio/questions/f9141e2.wav",
+      "bytes": 127900,
+      "sha256": "df0f95fe6608f5928fae4ec413abf6af4f8fe06d5b6b3708b24bc09202d04e67"
+    },
+    {
+      "path": "assets/audio/questions/f9f2dc47.wav",
+      "bytes": 117536,
+      "sha256": "f821d5bf3438bb1f88874e0de4e4f1308f6aeac4a0bd3ab0c780dc4a65aa0744"
+    },
+    {
+      "path": "assets/audio/questions/fa2b65c4.wav",
+      "bytes": 161412,
+      "sha256": "6becd8c3b99a62a83b313602fc22f305358792a3187eaad18eacfad8d704381f"
+    },
+    {
+      "path": "assets/audio/questions/fb5c5c2e.wav",
+      "bytes": 102322,
+      "sha256": "d070509af5f45e00965ec2f17403c39c8e5f540a9a7d12bdca647ee959c8a50f"
+    },
+    {
+      "path": "assets/audio/questions/fbe7de0a.wav",
+      "bytes": 123930,
+      "sha256": "78835c1912d22ee5e464f102ff641fb4994d7abaa9984ed939ec3ac93765e352"
+    },
+    {
+      "path": "assets/audio/questions/fc3d96f5.wav",
+      "bytes": 341746,
+      "sha256": "951e7c38c192bb3aeba9e8751ef206b015ce54a3045800b85fac6cbc24708dbb"
+    },
+    {
+      "path": "assets/audio/questions/fc6c10c7.wav",
+      "bytes": 167362,
+      "sha256": "ae76730cbcfbc51c7b5bf1468531b3b79f44459054600d17b62e2f902c78e929"
+    },
+    {
+      "path": "assets/audio/questions/fd698123.wav",
+      "bytes": 148400,
+      "sha256": "a0ccd425293f1109d22599881ba49c95c7c52af00c9610ee76d5821ff712130b"
+    },
+    {
+      "path": "assets/audio/questions/fd7c945c.wav",
+      "bytes": 104312,
+      "sha256": "fe2298a94b23414d1dd66603e148303c3812677a79742bfcdde49c5649c40b8b"
+    },
+    {
+      "path": "assets/audio/questions/fe08875f.wav",
+      "bytes": 102984,
+      "sha256": "60fc3f28aa4d26a2028c14e279d093d121e5d8381abfbedb4bfea484d3a44a7f"
+    },
+    {
+      "path": "assets/audio/questions/fe601737.wav",
+      "bytes": 147300,
+      "sha256": "8cc7b51f325ac371df185733a170cdbbad96e22abe4b4cb4fcb024639f5148c6"
+    },
+    {
+      "path": "assets/audio/questions/feeb3d8d.wav",
+      "bytes": 328956,
+      "sha256": "053527f2a3bf3426981532a05cb51550452fc4fca0821c68d8c13e9c59052ea9"
+    },
+    {
+      "path": "assets/audio/questions/ff593c3b.wav",
+      "bytes": 290598,
+      "sha256": "31ec61b5e26013d4a70f4c2b2f072f1f64e7bda189d1b1c98454767089d8eb61"
+    },
+    {
+      "path": "assets/audio/questions/transcripts.json",
+      "bytes": 34812,
+      "sha256": "4820b383a6af4561c40660014905be8b5392c91eb8343f3911e7f032407bd5bd"
+    },
+    {
+      "path": "assets/fonts/Andika-Bold.ttf",
+      "bytes": 681008,
+      "sha256": "4361126189a2d0e0da66999352db58aaf1b4ca940faf8a8239d725f8303d890d"
+    },
+    {
+      "path": "assets/fonts/Andika-Regular.ttf",
+      "bytes": 669828,
+      "sha256": "202b96b1f174a4a43baefe885b40dacacb81786755efd08ed4b7704e79c45515"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "bytes": 4506,
+      "sha256": "43ee152fcd7be0c6eb3468f3012e776cb75bf88f5dec548be0aa4619bf438f9e"
+    },
+    {
+      "path": "assets/matching.png",
+      "bytes": 1681279,
+      "sha256": "ef7888093403e2d2ba439642a2aebc39712b9ab7019722f21b958d6ded2eacb0"
+    },
+    {
+      "path": "assets/pdf/andika-pdf-fonts.js",
+      "bytes": 1889977,
+      "sha256": "8ff9a48792c809df23febd3bae15f217e4ddc4d3efa753856bcaa8eeed638f61"
+    },
+    {
+      "path": "assets/pdf/PDF-Lib-LICENSE.txt",
+      "bytes": 1070,
+      "sha256": "f2c9fc00fdb66eb99ac156ba52d734af66d8d309f65753ae809ad34ee2883bcb"
+    },
+    {
+      "path": "assets/pdf/pdf-lib.min.js",
+      "bytes": 525099,
+      "sha256": "0f9a5cad07941f0826586c94e089d89b918c46e5c17cf2d5a3c6f666e3bc694f"
+    },
+    {
+      "path": "assets/progress-car.png",
+      "bytes": 1455336,
+      "sha256": "2ab27cf828545b793a405a2a46ccd30da9e91044f42aac1ac7567edefd4d2c83"
+    },
+    {
+      "path": "assets/progress-jeep.png",
+      "bytes": 1830470,
+      "sha256": "0e231bc538ce77a180033e3e9128515d0827f98f02c692918e8eb9c3b85be375"
+    },
+    {
+      "path": "assets/question.png",
+      "bytes": 1302242,
+      "sha256": "f733dd3032951ae840ee758fa63a0afbda0fd7e510f8a3b02ccc9b8d8812f19d"
+    },
+    {
+      "path": "assets/tab-notebook.png",
+      "bytes": 1457863,
+      "sha256": "23af884208f8a8688fe3cd03277334dd28729a8c56a9f834bf3cb8f29ee07deb"
+    },
+    {
+      "path": "assets/tab-picture.png",
+      "bytes": 1222375,
+      "sha256": "ac7bcb4c5c10bd8f9825c9d7e73365fcbd504fc7d0bf2db99d22a5c4626f2637"
+    },
+    {
+      "path": "assets/tab-story.png",
+      "bytes": 1135153,
+      "sha256": "08f92afd7365ca04c3f4789e07040f55eaf5faf283ba7cc21dba78bae14585e1"
+    },
+    {
+      "path": "Cave-Revision-Notes.txt",
+      "bytes": 2502,
+      "sha256": "933b7f142e5113aeee49eb6a0346409caf4b8f408920cb7ed78a73cbeff9e374"
+    },
+    {
+      "path": "Cave-Story-Revision-Dec8-Validation.json",
+      "bytes": 7909,
+      "sha256": "c2823f505189f751c5357456eed1daf0468068c8eecec7ef85faccc1153bf703"
+    },
+    {
+      "path": "collection-menu.css",
+      "bytes": 4095,
+      "sha256": "44d5a6a793012bd16232db9a74d638281082f33817d15fa4a13d117bbc8dec9c"
+    },
+    {
+      "path": "collection-menu.js",
+      "bytes": 2155,
+      "sha256": "8017507dbf1a15e833ab5d4a37bfa0a34d830d7109f10a79bc07a0957b436f5f"
+    },
+    {
+      "path": "exploring-caves/activity-audit-data.js",
+      "bytes": 652229,
+      "sha256": "0b6caf6cdf700ee395fc84a7c3eeccb89751fd063ece9feb384e342bd1d63590"
+    },
+    {
+      "path": "exploring-caves/activity-audit.css",
+      "bytes": 2466,
+      "sha256": "a5ac560d984f10331b164d500f32edc2d7c8f3699bfd139a662a6ffec0391d33"
+    },
+    {
+      "path": "exploring-caves/activity-audit.js",
+      "bytes": 4020,
+      "sha256": "9cec61133846ffa771e3f4655ad7112a9ca0d84261707fd5a4849490d657eefe"
+    },
+    {
+      "path": "exploring-caves/activity-enhancements.js",
+      "bytes": 9861,
+      "sha256": "b8c960e3fe909b7e2774d04a8abc8457ecfc4e1486be5b060e037a890c676867"
+    },
+    {
+      "path": "exploring-caves/activity-navigation.css",
+      "bytes": 639,
+      "sha256": "59758f7a84fbf50a792dcd85181b69b981b198049173bfd3fc5140cac18597de"
+    },
+    {
+      "path": "exploring-caves/activity-navigation.js",
+      "bytes": 21564,
+      "sha256": "1efb45614a218b86eca2b34f8456324ce2ba4e9a0db19b4b69a04b9416f2f120"
+    },
+    {
+      "path": "exploring-caves/answer-colours.css",
+      "bytes": 3624,
+      "sha256": "0b2e877585cbb56ef38b12b3eb56f2b3d46d3cd46aa5096770d0eb4e776d72fc"
+    },
+    {
+      "path": "exploring-caves/app.js",
+      "bytes": 16994,
+      "sha256": "1ad9565d076f1540baeea1d67d06341a502bff79a09d4403d4d952ca8d5c76a7"
+    },
+    {
+      "path": "exploring-caves/assets/audio/characters/ben.wav",
+      "bytes": 70800,
+      "sha256": "5a2724af26cfe6cd676407302872de77aa3210a48e6cb3cbfa1a337b9f325ca3"
+    },
+    {
+      "path": "exploring-caves/assets/audio/characters/joe.wav",
+      "bytes": 67934,
+      "sha256": "7627c6df9ba2ccfd36dbd020afed5678ed1210d21ece2ec4b869d67ddbcc8abe"
+    },
+    {
+      "path": "exploring-caves/assets/audio/characters/mia.wav",
+      "bytes": 66170,
+      "sha256": "2ec74ed81a2cfcd7b7621a545ba1223affb0cb808c9da7637b974d6ca61e48ec"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/101878dd.wav",
+      "bytes": 504668,
+      "sha256": "b9582532f96b988c29e7e7e14a1d5ceb5450322a46fbfe67d0884de222ee7c10"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/109c776a.wav",
+      "bytes": 106956,
+      "sha256": "d41442d0c28c242609d6f4c44509b1ee5a4536949d5544ccee1398a5c1df57b0"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/181d51b1.wav",
+      "bytes": 125916,
+      "sha256": "889e18c0b7bc625fa6fce189095c4cd8822b22ad52a330de82e90c24856494ad"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/1cb34e3e.wav",
+      "bytes": 305378,
+      "sha256": "288e4013f53d2235840c796b76cdabc6d912e4f2e8b7383e3813115d7185b2af"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/1d3c58c4.wav",
+      "bytes": 153910,
+      "sha256": "4a4faf16d426589a9d56c052df404d8cbc6e33dcff70b09fd0ee740310d3f6ba"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/1d4b634e.wav",
+      "bytes": 149942,
+      "sha256": "a601b7110325faf82f74e77dd73cd4dc36a522899771e234045b6c8875372f43"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/1d524d6f.wav",
+      "bytes": 117312,
+      "sha256": "ae91d614edf6b583e7b58e3674f871b432b5bcd8e572f88fd1509cb19517d8cf"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/24c63b1b.wav",
+      "bytes": 94608,
+      "sha256": "7027b4857073910a4f9c766e45b0c979d57bf29076467171ee22a011a9768577"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/25a658d5.wav",
+      "bytes": 490564,
+      "sha256": "c74097b03092eccbc26db58f950e09e7942c1ac036cb6da379706ed8095eabcc"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/2aaebeaf.wav",
+      "bytes": 101884,
+      "sha256": "e91f8fb33f271e4bc084b5f5ec358f473d873d924eaa572c333034be29888b87"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/2cf29ca8.wav",
+      "bytes": 124812,
+      "sha256": "906ba59bf619a40aa27a07af4434a33939a03ccb382cc1398576d14c7a3e1bbc"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/30365fd8.wav",
+      "bytes": 110260,
+      "sha256": "0a4b5db79a5e650c95c5d41dc89d71069d1603d7f9bf8c4017615f9a4053649b"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/330b1240.wav",
+      "bytes": 143992,
+      "sha256": "3ed1dc17074afc719d0cb65a1c7c21c3f36d016e30fd07edf51117edace03eb7"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/3581b4bf.wav",
+      "bytes": 116652,
+      "sha256": "b9f4077c894a17cb73939488104d9218fc97d9da57c9089d35ca1c140d7e235f"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/369b87be.wav",
+      "bytes": 509088,
+      "sha256": "e9c94281eb77a8f48536beac735ef234969ae6b8741b15ea8645809e24889e55"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/38987118.wav",
+      "bytes": 319926,
+      "sha256": "9cd0c79fa6eec17af7fc5b69ac7de7666b4973f91d6b85b668d7c8aec152a895"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/39f826ac.wav",
+      "bytes": 340212,
+      "sha256": "9b42e69988e9abdf302d644105885e46d3a80d68078b4512e82b8b7c10436725"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/4229aa8b.wav",
+      "bytes": 175736,
+      "sha256": "b079101ed2dee74b6202ac2ab238dc285f63357dd6a5263ba0f85f06ae6dd002"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/42a251ee.wav",
+      "bytes": 378134,
+      "sha256": "28498f08031cb0c4e9dd87067dfd54a0b2087d09eb35f80e8e42e3f158432bfa"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/43b901f9.wav",
+      "bytes": 132524,
+      "sha256": "a9c2d7e4183c51420923879c83c52f3bccdb148e2e5efd038d9469e0179da302"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/476b237d.wav",
+      "bytes": 304498,
+      "sha256": "3c33b405e189a911d51bceabb445cb28f27e4fad68ee12322d0e3eba7e02d63b"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/5084dde0.wav",
+      "bytes": 414728,
+      "sha256": "5ea4be2a493d62a09d8874e8c987cff4f220ee05e24e79132fe2e09a68bc96de"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/51c42251.wav",
+      "bytes": 155680,
+      "sha256": "ff0176da7e4f6fb019bcb365afd1bfa732005ea9cd7594b09476a7be43c36a42"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/52173d73.wav",
+      "bytes": 334914,
+      "sha256": "96218b25193c534215e95d3fe38aff567c59dbf71b486627cb2590f1dd95fb2b"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/545c112a.wav",
+      "bytes": 340868,
+      "sha256": "8fcb0f26f348bf2cb5d13c473df4476c2f925454fc42038fa1ee0a1c1ac7fff5"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/56f074af.wav",
+      "bytes": 345936,
+      "sha256": "cdee9d1e527b0cbc6add9fcb03ba2a2030ee68e5eecbaf62b513817dad2e8e57"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/585e9887.wav",
+      "bytes": 183454,
+      "sha256": "c9ec7e629956d960483808f04becc4d8f621c07e38c736b41e28dfd8d553373d"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/5b01aebd.wav",
+      "bytes": 214542,
+      "sha256": "252d78d0604143a5efa1cd1e8998676f751a53073fb8f009a92aa7405f88592f"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/5fc35809.wav",
+      "bytes": 271646,
+      "sha256": "7345a05b072363391cbc4e0ad27129302150db8bba8194a6fc3f1967b08d4ee6"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/5fcdc2c3.wav",
+      "bytes": 86670,
+      "sha256": "da6b8d9e08cc7f47e8047adf1b2986fe891dc92e497024f8feb303640006917d"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/62205a3d.wav",
+      "bytes": 147296,
+      "sha256": "126afa44e382e7a2743100937639c6359aec15c639e003d96627acdeb9cb4e87"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/622298d4.wav",
+      "bytes": 149502,
+      "sha256": "a7711e4a88c83e35681b4323147a79adfe0e114eb42d36e3f2583bafe699fe56"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/6224d76b.wav",
+      "bytes": 154572,
+      "sha256": "73f69a394ac72c3b240695a5f010ac7d2285b9752dfe48a110dde895f10a877f"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/622f64c7.wav",
+      "bytes": 143328,
+      "sha256": "8c59b394074fce1fb03a8e2b6ca24e706005b6075ef912220821876a82494780"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/6231a35e.wav",
+      "bytes": 147516,
+      "sha256": "1365b8fa21989e9cc095e3f5658b3882ca2ef73d5288548c207d5a31f6d0eeb1"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/64bec911.wav",
+      "bytes": 272088,
+      "sha256": "0ccdbd647b014e53178f67dc27726d684aff8520a3376f4f01adaa23e9dd147a"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/7574bb49.wav",
+      "bytes": 368654,
+      "sha256": "a6e1b61b3a137f3255aee9250868be64d432f6981d6cb64342afee8cb752d655"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/77bfd59c.wav",
+      "bytes": 102104,
+      "sha256": "b39954d7f569465147625b81f753d657f8fbfed03e8b756a286a6969b7a1683d"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/81e31fcb.wav",
+      "bytes": 139806,
+      "sha256": "d76073fe56f481ab1d2f4b3c176c491b3d90452cdb68da3ba3da750b9cb1102b"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/82f1c1e8.wav",
+      "bytes": 105632,
+      "sha256": "f7bcc6c593c346822b2fa176e444ac5075e357a7616f97f3c8de1cd20011ae91"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/84907726.wav",
+      "bytes": 91080,
+      "sha256": "4c534196a974840349d35e323718f66c95ef82259bb7ba310b198e40cac44d3a"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/86bc9a8d.wav",
+      "bytes": 119524,
+      "sha256": "4c841df5748cac77becc880d3d858f89eb61f4d7cf5654e4a00d9344b69a1ad8"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/996bf948.wav",
+      "bytes": 393338,
+      "sha256": "5cb1dd45033d0b400fafd743f1e4c818ae7f3e09372188dc507d391e07d91df0"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/9d43de09.wav",
+      "bytes": 152808,
+      "sha256": "4b5f54e4fcdc1b115b9e29d47088a5fbb89d7190cd86dc0c7e34198a3da132b6"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/9d485b37.wav",
+      "bytes": 154130,
+      "sha256": "70e113d06d203f4f757b0bbb70cde4b7f7ee668cf0aa39be01390d925072bf0f"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/9d527934.wav",
+      "bytes": 113790,
+      "sha256": "59cfa04c5c6f83c538f8c6061ca0d779440afe9d5761e01964066ea92b6e5217"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/9d60a743.wav",
+      "bytes": 370852,
+      "sha256": "8eb8dcea3340a3c2fe7b9fbf558fb25ae586a1dbe3bf843b8cdb4fd0e8329cc8"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/9f480dc1.wav",
+      "bytes": 459916,
+      "sha256": "23a5bcaa86db8c47d09bf5ca9239a8882b00301d5a3825199b8a238db9c37ac2"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/a10dc48b.wav",
+      "bytes": 375048,
+      "sha256": "a0f15fc1298877bd6e7b256901b074b95597ea0a82e90c3613109401a642620f"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/a9654eba.wav",
+      "bytes": 134290,
+      "sha256": "f942bf785cb4d0102c18415fb57256657def167cd1ef1fe8259a746776ed4338"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/b8e46204.wav",
+      "bytes": 195362,
+      "sha256": "c3a6221a9cc094922861dfd3afb8b4c1052e3c3b943650f172bb40a640cefce6"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/b9097fab.wav",
+      "bytes": 150162,
+      "sha256": "566caac22ba513221cb795ab1c205872fbf5a61f067bf3f59fb7152cc8819d37"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/c9daef2b.wav",
+      "bytes": 110040,
+      "sha256": "70dae183b269633027a3c0c47c4224682315def4da567c0afaf40cb384e4eb89"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/ccd8f2a4.wav",
+      "bytes": 108056,
+      "sha256": "7b145d5ebfc04a9aef5e530d3ddae4398c98f90c9fffb5cf16071ebad4c96563"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/ce499b2d.wav",
+      "bytes": 433466,
+      "sha256": "5405b18cc04cae561e5c8521094596fe7140249fe05a4b915a1a8f18b2ca44bf"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/cec9bce.wav",
+      "bytes": 463670,
+      "sha256": "1231b8599f2e119ab0c9d7670ee403fc87d1c5bd5a6be8be7a9fceed2d7ac018"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/d162ac85.wav",
+      "bytes": 100558,
+      "sha256": "d6fbe1a4f15f869a7a311fd30864fe611fa0c29ef37813b5a08c7ac2ac76f8d5"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/d3eb6712.wav",
+      "bytes": 269226,
+      "sha256": "a79cae37677b2f263acf943354a18d9f961d5128b9d8c2049d35d9340b6aee23"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/d79a39e2.wav",
+      "bytes": 382096,
+      "sha256": "78568f4379d008e03eeff2cb314bc7f5aebe85b13426e1a2da1f0b488b38ba05"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/d90c889f.wav",
+      "bytes": 206606,
+      "sha256": "f6c89a5cada6f80963ed3eae3171e3c2ff22ebe8cb09513f693922ab8fa23500"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/e227df82.wav",
+      "bytes": 150160,
+      "sha256": "ba29398ce21080f013401517ab50baaccaa65aae72bd32884ffd5a95bd317de5"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/e22c5cb0.wav",
+      "bytes": 145974,
+      "sha256": "7585c8329f5016f831565544df7f3fd7f98f86812a77b0e7baa039049c62f5f1"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/e24df057.wav",
+      "bytes": 171334,
+      "sha256": "2aab327f1d85a15d8a02a0cd5690a6fb1ac8b61baa2dbc3770324b33aab662cf"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/e355700f.wav",
+      "bytes": 190950,
+      "sha256": "d6b3478121c3349353d38901a771254e229eb7f7cfe341dc6b76bbe0a731ce89"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/e403e9b8.wav",
+      "bytes": 390908,
+      "sha256": "3410206e189245db430d7ca15b8c374e86afea59d46c0563032491ddc1cebc91"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/e94a3ec0.wav",
+      "bytes": 390918,
+      "sha256": "fbca92315276ba9ffda702ff833f3d04630707081a66763a2a2d485523b93884"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/ea78bc6f.wav",
+      "bytes": 119300,
+      "sha256": "f02eb78586a2d61d762a825d6907cdbd8f0ce92ae7fa09b7ae1ee3613dbbe5dc"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/ec473c8f.wav",
+      "bytes": 299862,
+      "sha256": "8b92a4bd01baa8f15087813ff23efe5de7b281e64a134f0e9f96b3f937549825"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/f0401470.wav",
+      "bytes": 344400,
+      "sha256": "3686cc96f531f98917dea88321ce8c7707dabc9485cc39753892ad2552377e07"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/f8f8125d.wav",
+      "bytes": 168682,
+      "sha256": "0d31a4a1f3457987eb8e521b1c88654c3f8e842879d4af24b3c2b3b7dc3a4c5c"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/fb27acc9.wav",
+      "bytes": 230858,
+      "sha256": "4ec2eb8863f041b3a526121e516eed8d806c3106dfaec18757d0234a9b4eef71"
+    },
+    {
+      "path": "exploring-caves/assets/audio/questions-v2/fd9b8cff.wav",
+      "bytes": 318162,
+      "sha256": "096521dd34d9e3a2c09757d6b233ca83793386a6805d31a24427906128ca6711"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/1.wav",
+      "bytes": 102986,
+      "sha256": "30ed24bb26e59c8f26867105adfa9e42de8e71870a6ab8de7ceceb5ea543ebdd"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/10.wav",
+      "bytes": 105188,
+      "sha256": "029c1b7037dfd079ef0751f9cc13087598381027b5126fe66e4223f37eccff29"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/11.wav",
+      "bytes": 95712,
+      "sha256": "ea4ba117872cbcbd006e25e9be17e2b85f14e411c0064f3d02bb0826867219bd"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/12.wav",
+      "bytes": 100782,
+      "sha256": "e850d402cd471acf3fd6bfcd6f4f9a6ace33302f48c474e4e2b74d2d4475c186"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/2.wav",
+      "bytes": 97034,
+      "sha256": "25d31c948aea8331f684162bef86bd59c69bbc9eb7bfd1605620cd8cf9ace773"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/3.wav",
+      "bytes": 123928,
+      "sha256": "e5a2425081f82a54bf3acfa4f6715d2427bef0d5ff3b492d0bd8682b0021552e"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/4.wav",
+      "bytes": 121506,
+      "sha256": "e0ce1e9fee38d0a2f9f7662fa63234e5ceb58277fd1fb0d18597be02fc7d6287"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/5.wav",
+      "bytes": 94390,
+      "sha256": "36e0125969f9cd44e378760ab076c23eb10d248904860ebecd15a5c48ebd99f7"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/6.wav",
+      "bytes": 95052,
+      "sha256": "880fc2e4db4b1b91ce328b9472b4d00babf7c6132e4cbbafa5e742adb73b56c4"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/7.wav",
+      "bytes": 108718,
+      "sha256": "0d264782da110f61f92e551ff6301afe83789be32e38d0364ace4ee2c75e85ce"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/8.wav",
+      "bytes": 97914,
+      "sha256": "b7fa47ecf75f4aa80f437be726a1592e120c99e5928b41bfde94ade42e9b45a8"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/9.wav",
+      "bytes": 137376,
+      "sha256": "6705e7e86f99782c4b4164d9e3095ebd397bd6d9267530ec90e492f8e1d1c6b4"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/cave-spare-3f3d759362dd.wav",
+      "bytes": 150610,
+      "sha256": "a1f8c70234b86b19acdbdb04e68c83e2cd312ed7561b0353cd101e733ded1cea"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-1-ae1b90d1a3.wav",
+      "bytes": 114674,
+      "sha256": "520bfc1c3eafbc23787791fb887d8a148dce2bf6a2bbe0aca6b70dced62ee027"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-1.wav",
+      "bytes": 114674,
+      "sha256": "520bfc1c3eafbc23787791fb887d8a148dce2bf6a2bbe0aca6b70dced62ee027"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-10-c9a2f1eddc.wav",
+      "bytes": 133626,
+      "sha256": "08cccd06e4e176bfa9f452ee47a3e68fc43ae6b3f5f9da2377d62ed1374113ec"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-10.wav",
+      "bytes": 133626,
+      "sha256": "08cccd06e4e176bfa9f452ee47a3e68fc43ae6b3f5f9da2377d62ed1374113ec"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-11-0853fa4943.wav",
+      "bytes": 125914,
+      "sha256": "01d36aa6c5c8eb1654862f3c83bcbaa8650941e329af14de6d72758b7aaf68ff"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-11.wav",
+      "bytes": 125914,
+      "sha256": "01d36aa6c5c8eb1654862f3c83bcbaa8650941e329af14de6d72758b7aaf68ff"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-12-11589b5a1a.wav",
+      "bytes": 124154,
+      "sha256": "3bb55d909959f41a1bffba356f25b47c52de4abdd4bd08590165b5831389f08a"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-12.wav",
+      "bytes": 124154,
+      "sha256": "3bb55d909959f41a1bffba356f25b47c52de4abdd4bd08590165b5831389f08a"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-2-de4ef1cd05.wav",
+      "bytes": 140024,
+      "sha256": "159d645bf721be680a15ef1189eff07d731fc2e8d0d556f57a4bd58d2c8bce2a"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-2.wav",
+      "bytes": 140024,
+      "sha256": "159d645bf721be680a15ef1189eff07d731fc2e8d0d556f57a4bd58d2c8bce2a"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-3-79a831b83a.wav",
+      "bytes": 149502,
+      "sha256": "2ea34848b3edda4917d9580f8fb1f3052ffaa809ac1746cad6775e30f9513913"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-3.wav",
+      "bytes": 149502,
+      "sha256": "2ea34848b3edda4917d9580f8fb1f3052ffaa809ac1746cad6775e30f9513913"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-4-ca6bc29a2a.wav",
+      "bytes": 117316,
+      "sha256": "509923ba3a95ef5c0c610ec9c589acbde0837b785f61d7750d36fc9dff398840"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-4.wav",
+      "bytes": 117316,
+      "sha256": "509923ba3a95ef5c0c610ec9c589acbde0837b785f61d7750d36fc9dff398840"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-5-08fc231c98.wav",
+      "bytes": 147964,
+      "sha256": "ccfddf302e4c45720803f0257965bb095bbf33cbe9a8db8594a5d536a5f87166"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-5.wav",
+      "bytes": 147964,
+      "sha256": "ccfddf302e4c45720803f0257965bb095bbf33cbe9a8db8594a5d536a5f87166"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-6-1773a209cc.wav",
+      "bytes": 150832,
+      "sha256": "8f2d98d28ed39303100e4a6a3137db6e19e98d7bc5689cc714eeb10a85f5e2ba"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-6.wav",
+      "bytes": 150832,
+      "sha256": "8f2d98d28ed39303100e4a6a3137db6e19e98d7bc5689cc714eeb10a85f5e2ba"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-7-ccec59d059.wav",
+      "bytes": 140466,
+      "sha256": "005927d4103ddb52f6eed9a6a858eb94faa239a6fd009dba482adf4183c4df75"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-7.wav",
+      "bytes": 140466,
+      "sha256": "005927d4103ddb52f6eed9a6a858eb94faa239a6fd009dba482adf4183c4df75"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-8-9686781ae8.wav",
+      "bytes": 136052,
+      "sha256": "54fabc48c7efd78204757fd5eb697a418c0882c42b88c5a280b392c8b3841020"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-8.wav",
+      "bytes": 136052,
+      "sha256": "54fabc48c7efd78204757fd5eb697a418c0882c42b88c5a280b392c8b3841020"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-9-45f18cffdd.wav",
+      "bytes": 137376,
+      "sha256": "6705e7e86f99782c4b4164d9e3095ebd397bd6d9267530ec90e492f8e1d1c6b4"
+    },
+    {
+      "path": "exploring-caves/assets/audio/sentences/clear-9.wav",
+      "bytes": 137376,
+      "sha256": "6705e7e86f99782c4b4164d9e3095ebd397bd6d9267530ec90e492f8e1d1c6b4"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/e-1-5f2944bdfc11-v2.wav",
+      "bytes": 924694,
+      "sha256": "6631cfc38b10b85dae9f55d8d41ef7f641f53fd857ded6ef96233354d4619f6b"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/e-1-ae6918a6b0.wav",
+      "bytes": 794608,
+      "sha256": "e24ea0940967cfe9a0628c4e9069fdc0643ab751e53475168ec5aef646a64cb7"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/e-2-9d81e1d45c.wav",
+      "bytes": 881260,
+      "sha256": "1871a0e9458d07e265b79ac9b8644ff25da72c61dd4a146b2c10ed74ed17ebf2"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/e-2-f45d7834690f-v2.wav",
+      "bytes": 1142544,
+      "sha256": "3a438b341fc555bfa619f5cbb09128a4a212fb96817153d11bf00c7ebd77ee94"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/e-3-449ee416c7.wav",
+      "bytes": 881052,
+      "sha256": "c29410c59ea8c9add892f9a8a83d69cf12858206503328bdfd5e93c2cbeff1f5"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/e-3-8d678fc74fb4-v2.wav",
+      "bytes": 939238,
+      "sha256": "ad06705ee8a0958ffdc42c59a4fc1bcc45c0f595ed8adfdee35b069c81494702"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/e-4-630fd512b5a1-v2.wav",
+      "bytes": 818640,
+      "sha256": "8026bd3facb1fc4c93d31d567659824cf42756b37b4bafce3785368ba8ec8e96"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/e-4-b9ac98bb4f.wav",
+      "bytes": 805422,
+      "sha256": "e502d960edd9be514d45b1f5f910b769fa5c5923a4ecb1e3586874fc9bc991b3"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/f-1-aae6ad9c75.wav",
+      "bytes": 1168304,
+      "sha256": "a90b768b6a1a2345fb2c4b508c80bd92824fd0407f0335f0899539f33d0913c2"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/f-1-bcfec7b7c1f5-v2.wav",
+      "bytes": 1320674,
+      "sha256": "d39239ffbc373eae62255846c7478d5b86ac34e0c83de0cd967b386c3dd976a5"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/f-2-3dc55e8d42e1-v2.wav",
+      "bytes": 1536314,
+      "sha256": "14b39e5d2b0d65b44c21be092333f4d6b1771ad90427ee63e3c500fb12b6b641"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/f-2-c6bdf65e79.wav",
+      "bytes": 1213504,
+      "sha256": "8cdcb96427e7b753c100d13216324aa45133cd7fd8b12f439621c4b9b6356db7"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/f-3-049a72638c.wav",
+      "bytes": 1304358,
+      "sha256": "8ae0feced2fa1bf8082175e283c16ccc2506e18b5fc52198411a82af2db0de19"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/f-3-2e06039ba1e5-v2.wav",
+      "bytes": 1322874,
+      "sha256": "9262717f30a27b2d3a360d0c1c57caa3322dad0fe19e2e396ea7ce41ea8b162e"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/f-4-9bb005cd90.wav",
+      "bytes": 1243272,
+      "sha256": "71d51bc44b9ed14004f8feb4b2dc688193d5ad877a7f759c8753be28558d6969"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/f-4-f74f00f9e682-v2.wav",
+      "bytes": 1129286,
+      "sha256": "f7e482ab092edef73a1d51bf3204c63d33b6bd537b2d1f364ab9aa5bb0646d80"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/g-1-63b592ecff.wav",
+      "bytes": 1541118,
+      "sha256": "28312154d21b6d43934df30a6f22d97f23c8c8eeb919a23c5c9d7d343e52ac0a"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/g-1-b111b0986663-v2.wav",
+      "bytes": 1532320,
+      "sha256": "b773f4e5ba11c68f3750e942b30a406a334d90d19d85387098022800aa2679a6"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/g-2-377ba70188.wav",
+      "bytes": 1557004,
+      "sha256": "a6f46dcd59bc8f89b4d5b770d10eb8bb693969a8e5117b3f768cdafa6d803f87"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/g-2-7e831cf6344a-v2.wav",
+      "bytes": 1810790,
+      "sha256": "3df0b74805838d5b7d65b7c93064997bea63560c8cf467a8e338ecea307649e8"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/g-3-507acb5bb6c5-v2.wav",
+      "bytes": 1607934,
+      "sha256": "fd096a776e814ad9196698fdfc6a5d6434b79e73f1925a35d70ef7aeec91a898"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/g-3-9b55260b84.wav",
+      "bytes": 1651374,
+      "sha256": "09c45a621e297fec2f98571ac8ac16b10c5029176da2b600b41b8be293e314e0"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/g-4-33bd8bf052d9-v2.wav",
+      "bytes": 1389006,
+      "sha256": "47ec41bb3cb1eb3d2dff1c90ed98e98eaccd2f4f7cc36fca220f01c6a4bd218a"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/g-4-95f9373329.wav",
+      "bytes": 1531418,
+      "sha256": "4bd3dd64baae2351ec44471596a264ca454b186852911b91fd01f93d9785aeda"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/h-1-58f42ef8dbcc-v2.wav",
+      "bytes": 1746618,
+      "sha256": "8975b5c0e90f5d9bcd35b709da47ba4b55c72a6ecdc1e4066e2a6a838244c6c0"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/h-1-e4c4237b52.wav",
+      "bytes": 1900932,
+      "sha256": "75a36b1d4a542268db88196840ca5011815f1484c1570643b98da42d6257da4f"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/h-2-b07633936de4-v2.wav",
+      "bytes": 2036110,
+      "sha256": "19fb97617316cd0cd270aaad534914694e4e633d5083f2e8358c2d717f2a5353"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/h-2-e5404dfc06.wav",
+      "bytes": 2052188,
+      "sha256": "2efb29ce31beebc757b0874dd47793aafc3c6d0b8041990ad6225b2754678982"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/h-3-554fa41afd.wav",
+      "bytes": 2055052,
+      "sha256": "cb77b941d87a2f4e41a777dac4fea4fd6c9144ae7b02c194cec1b996bfc1ff44"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/h-3-fc60265334a2-v2.wav",
+      "bytes": 1803270,
+      "sha256": "51c4eb99be161d3cc837c079aeaf806bf25921b5c96c3bd0d9e4178de872de9e"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/h-4-8a14df92ed.wav",
+      "bytes": 2066728,
+      "sha256": "de6ad0c84be7b51e40d6e72b505869dd776a42805a9a75fc0851b674fe614430"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/h-4-e36c41217c8f-v2.wav",
+      "bytes": 1622488,
+      "sha256": "ecf918333d98ccf95a3b994b5528a1c784a034e4daa4dd869fd7894833cda3dd"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-e-1-ae6918a6b0ab-pronunciation.wav",
+      "bytes": 794608,
+      "sha256": "e24ea0940967cfe9a0628c4e9069fdc0643ab751e53475168ec5aef646a64cb7"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-e-2-9d81e1d45ca0-pronunciation.wav",
+      "bytes": 821292,
+      "sha256": "fbfbed3759e75597ea2ef6d6ba3c9965f7bfada2310ccf4b1aad632c01149850"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-e-3-449ee416c7a1-pronunciation.wav",
+      "bytes": 881052,
+      "sha256": "c29410c59ea8c9add892f9a8a83d69cf12858206503328bdfd5e93c2cbeff1f5"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-e-4-b9ac98bb4f4b-pronunciation.wav",
+      "bytes": 805422,
+      "sha256": "e502d960edd9be514d45b1f5f910b769fa5c5923a4ecb1e3586874fc9bc991b3"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-f-1-aae6ad9c752c-pronunciation.wav",
+      "bytes": 1168304,
+      "sha256": "a90b768b6a1a2345fb2c4b508c80bd92824fd0407f0335f0899539f33d0913c2"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-f-2-c6bdf65e7979-pronunciation.wav",
+      "bytes": 1153536,
+      "sha256": "0c8f39c4a143878b40dc8d0499ef9bd89cf93a311a079771689d7f6c89eed467"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-f-3-049a72638cfa-pronunciation.wav",
+      "bytes": 1304358,
+      "sha256": "8ae0feced2fa1bf8082175e283c16ccc2506e18b5fc52198411a82af2db0de19"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-f-4-9bb005cd909c-pronunciation.wav",
+      "bytes": 1243272,
+      "sha256": "71d51bc44b9ed14004f8feb4b2dc688193d5ad877a7f759c8753be28558d6969"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-g-1-63b592ecffe5-pronunciation.wav",
+      "bytes": 1541118,
+      "sha256": "28312154d21b6d43934df30a6f22d97f23c8c8eeb919a23c5c9d7d343e52ac0a"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-g-2-377ba701885d-pronunciation.wav",
+      "bytes": 1497036,
+      "sha256": "eea09a09d2b148e9208643478d909fed553aed9bc885d23f715267d76cddbccb"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-g-3-9b55260b84df-pronunciation.wav",
+      "bytes": 1651374,
+      "sha256": "09c45a621e297fec2f98571ac8ac16b10c5029176da2b600b41b8be293e314e0"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-g-4-95f9373329d5-pronunciation.wav",
+      "bytes": 1531418,
+      "sha256": "4bd3dd64baae2351ec44471596a264ca454b186852911b91fd01f93d9785aeda"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-h-1-e4c4237b52af-pronunciation.wav",
+      "bytes": 1900932,
+      "sha256": "75a36b1d4a542268db88196840ca5011815f1484c1570643b98da42d6257da4f"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-h-2-e5404dfc06c2-pronunciation.wav",
+      "bytes": 1932250,
+      "sha256": "4f6bc83abe0d86911958c0e8219f99e6d573846993bce77d80e3900dcf86980c"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-h-3-554fa41afdd9-pronunciation.wav",
+      "bytes": 2055052,
+      "sha256": "cb77b941d87a2f4e41a777dac4fea4fd6c9144ae7b02c194cec1b996bfc1ff44"
+    },
+    {
+      "path": "exploring-caves/assets/audio/whole-story/legacy-h-4-8a14df92ed00-pronunciation.wav",
+      "bytes": 2066728,
+      "sha256": "de6ad0c84be7b51e40d6e72b505869dd776a42805a9a75fc0851b674fe614430"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/backpack.wav",
+      "bytes": 80060,
+      "sha256": "e4e63560cc78a6dc91ad1ac23389fd60cacb0b585e7fc0774129ce0964bc9f37"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/bag.wav",
+      "bytes": 69036,
+      "sha256": "848d3ecf2e0075c39a491cc5d89572add179f8898adb61f376206b9198897571"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/bat.wav",
+      "bytes": 68154,
+      "sha256": "4a027de829ebff4d71640ba467524963a759d24f90626c6766fe1aed1e0d48a7"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/beside.wav",
+      "bytes": 73002,
+      "sha256": "f93ab6fcde3ee017d7548d3aec7372e5119d0efe55e55b794224458306335983"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/boot.wav",
+      "bytes": 68154,
+      "sha256": "08dbbb9f3654451b4aa7f5773fa7aa9284c6e6df174222a5e45146ce2a24b1ef"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/bright.wav",
+      "bytes": 72564,
+      "sha256": "362ae62cdfe138cb31502d041aaec74cfbe637cd5953c320b445de93858c14ed"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/cave.wav",
+      "bytes": 72784,
+      "sha256": "4eb6e66ca6203bb491597fc1c613792c45e64c76e16428bfa097af4bd1845414"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/dark.wav",
+      "bytes": 69916,
+      "sha256": "a1f434feba9ab64cebb6221d1f21140e4f71467ec3759b5aaa2b771d328b33a0"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/daylight.wav",
+      "bytes": 77194,
+      "sha256": "aacb7e08029262e9e4ab7ba4529cc664c83ab4a7da31bdc6fdd313f308a408f8"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/dim.wav",
+      "bytes": 70800,
+      "sha256": "4f3506b8915c9c5b8aa6284958d4a4d1d7ec58ba3618603eeb00008a38bf4b0b"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/drip.wav",
+      "bytes": 71902,
+      "sha256": "fb5d31ce06fc5b2d23eac88c3ef61dbfc1382799cd065e8d1850d459076a8c50"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/flashlight.wav",
+      "bytes": 91304,
+      "sha256": "39925224e53583f1918848f2917daf33b999063842160f274a948d8c9d8b96e5"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/footprint.wav",
+      "bytes": 86452,
+      "sha256": "14948df4f300360a197e336326a2144188a85fedac47715bca21ac489b8f6b7d"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/gap.wav",
+      "bytes": 69036,
+      "sha256": "b79973f59478d8a7eff4671d762ec4323673eae0febd4decc86c1e98dcbdd1d1"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/gate.wav",
+      "bytes": 68154,
+      "sha256": "dc16ff3755fff6235fe5747293a1f9fd3d9babd8230247031226577ce5e27e57"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/guide.wav",
+      "bytes": 65948,
+      "sha256": "84f1abe9edfac748052a2fc380b800451d941a6e5fcf7ef4bf400226e04ffcef"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/headlamp.wav",
+      "bytes": 84248,
+      "sha256": "131bfd92b38838c05a588332e6b894e086f23a010c806eda19338dd1f002fb7a"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/helmet.wav",
+      "bytes": 76530,
+      "sha256": "672c996b3c49c9406456423013613a1818abda74c0cf2a32e856f4a7e813fca5"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/lamp.wav",
+      "bytes": 72342,
+      "sha256": "9c91087b6284a8cadc1ff053da57b00efc561472b816da8bbb9c3bb935ff2a21"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/limestone.wav",
+      "bytes": 99242,
+      "sha256": "876b33e050633e1fee928379045b61b846d997d2eb0b3d6130e057f8c0f1427e"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/map.wav",
+      "bytes": 69036,
+      "sha256": "3ad384eadd1adb95a20578f83fe869f44d4646a3d1ab59e08e0b5e4cfb39dc42"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/notebook.wav",
+      "bytes": 81382,
+      "sha256": "568ac598f0aee1d6305b8e8334f3a7a0293fad3353daaa83764fb062061f209a"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/path.wav",
+      "bytes": 72564,
+      "sha256": "068debf7117a16181c89bf234276a2e5625124eeb633c153344da968b0816937"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/rail.wav",
+      "bytes": 69476,
+      "sha256": "96ca58a84f740195bf5abd85ed695be9e1e3667daf7c7d527c3521f6543e62c5"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/raincoat.wav",
+      "bytes": 80278,
+      "sha256": "69e650d64bdbfe8d0d3aa87b906d95ad3623a3d90184b3f30667aedc3b362fb1"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/rock.wav",
+      "bytes": 69256,
+      "sha256": "a47aa73736fe15fe5b5ca33c6fa153e73e3c4a2e912354140c7c75a09af8356c"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/rope.wav",
+      "bytes": 69256,
+      "sha256": "a96aaf3845ff31bff72899013f05e31aa5f8d8b85a06893283de1154031791fc"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/spare.wav",
+      "bytes": 77414,
+      "sha256": "645881848975c9fc3e3fc8123cd65278c28b9eea8892e032dda68c8c73e46e13"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/step.wav",
+      "bytes": 79620,
+      "sha256": "4ed385f48dbf16d267d408136105352610b90cda4dc56a94edb8012f96660ee7"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/together.wav",
+      "bytes": 75428,
+      "sha256": "e4840a8a263af41ea1e4d3ecbd123185717abe896cc52316598f5970429125ec"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/torch.wav",
+      "bytes": 73664,
+      "sha256": "d1723b9ed0e447164efadfa92e8a371b1bde3b33947458eca5486aa65c0ea5f4"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/water.wav",
+      "bytes": 70136,
+      "sha256": "0a89dc4227a6acbca12ac4a8a86374030df84644c19e7a6539d5416418bcc18f"
+    },
+    {
+      "path": "exploring-caves/assets/audio/words/waterfall.wav",
+      "bytes": 84908,
+      "sha256": "f4de5bbf5710e2897776caa9b45ee8bd37cfcdaf8d016049870d40dae82feafe"
+    },
+    {
+      "path": "exploring-caves/assets/illustrations/cast.png",
+      "bytes": 2465385,
+      "sha256": "0b4c24d926c3587ef12f39cada0e6e82d4309964bcd74d21f7e0272eebc86cf0"
+    },
+    {
+      "path": "exploring-caves/assets/illustrations/compounds.png",
+      "bytes": 2726332,
+      "sha256": "e0d3ca4848f9c73f30cb02cf5e0ecd02a6f13dd062c723262519279af3aee9ee"
+    },
+    {
+      "path": "exploring-caves/assets/illustrations/content-words-v1.png",
+      "bytes": 2743499,
+      "sha256": "a7602937db0c7e5f0ab1b9065f649de3932e3e23047de5da7ac2755080a40fd8"
+    },
+    {
+      "path": "exploring-caves/assets/illustrations/diagram.png",
+      "bytes": 2967427,
+      "sha256": "02a5836d11b4dc97df782e5cc9497da5f5911ee192bbf4f21a033cd1e6eef490"
+    },
+    {
+      "path": "exploring-caves/assets/illustrations/ending-daylight-v3.png",
+      "bytes": 2511052,
+      "sha256": "1f3fd7955bed2e0842103c2a3d12c31fd7633b06164d90af2d8df878b664e431"
+    },
+    {
+      "path": "exploring-caves/assets/illustrations/objects.png",
+      "bytes": 2260642,
+      "sha256": "9efd13710b49dfa2c475e978f2d9892aa239b3849eda6faedbde7993eaf731f7"
+    },
+    {
+      "path": "exploring-caves/assets/illustrations/scenes-v2.png",
+      "bytes": 3852861,
+      "sha256": "605cf81c2cdd7ef1a1457227fb3e01b19bbe694528eaac172f472d7b34d43d32"
+    },
+    {
+      "path": "exploring-caves/assets/illustrations/scenes.png",
+      "bytes": 2844439,
+      "sha256": "9b5155cdfd7ca42c2e63db6977b7073283da290e5103d982013d61ff5bc69a1a"
+    },
+    {
+      "path": "exploring-caves/assets/illustrations/title-cover-v1.png",
+      "bytes": 3131818,
+      "sha256": "0a661d8bc35c301e384d247c72f05bc4d07684ca561377e5b5f64bf724914b79"
+    },
+    {
+      "path": "exploring-caves/bike.js",
+      "bytes": 10241,
+      "sha256": "52c793af712dda7edce64a708455f4b5aa4156b591c0547a46bf2fb6e69d1485"
+    },
+    {
+      "path": "exploring-caves/capture-pdf.js",
+      "bytes": 5986,
+      "sha256": "48b0961133da2288631f8f15b24efd7c2a8d53428f03330a1a891d5680293540"
+    },
+    {
+      "path": "exploring-caves/cave-revision-bootstrap.js",
+      "bytes": 1877,
+      "sha256": "f6201379b13976d762034b8fb260c6d76f6c75f648b8cd23f8114d17be268d65"
+    },
+    {
+      "path": "exploring-caves/cave-revision-data.js",
+      "bytes": 4786566,
+      "sha256": "8623947f72867eb12e1505863e88d42d774a321a7597338f5a636c2be8b66d4d"
+    },
+    {
+      "path": "exploring-caves/cave-revision-ui.js",
+      "bytes": 2206,
+      "sha256": "926ebca2fd46b9eda845e5c95deee497300fe9dde99166b69c95548a0104427a"
+    },
+    {
+      "path": "exploring-caves/cloze.js",
+      "bytes": 13594,
+      "sha256": "fa00bbbbf9617858bc35614f29c1a9c5e84d5d236bb846b8de7770b7dbeca202"
+    },
+    {
+      "path": "exploring-caves/coherence-legacy.js",
+      "bytes": 785160,
+      "sha256": "f27997a3edd9950138499394295404eacd52b127cb1258f6b8743ca5b2a5d5ad"
+    },
+    {
+      "path": "exploring-caves/coherence-preservation.js",
+      "bytes": 5963,
+      "sha256": "97e73b7487f03219f2d31cfb216ce9245fae96ac0c620d955210db42b989f2f1"
+    },
+    {
+      "path": "exploring-caves/coherence-ui.css",
+      "bytes": 4020,
+      "sha256": "d11cfdc4cb5aeb8f6eb3dd4f66da2b9a77d8a5511300df87f6a915bcb9734bf8"
+    },
+    {
+      "path": "exploring-caves/coherence-ui.js",
+      "bytes": 4269,
+      "sha256": "5bd90509a0791d244518419336e15e1065fb932b817507a5e44ec9991425cfff"
+    },
+    {
+      "path": "exploring-caves/collection.css",
+      "bytes": 192,
+      "sha256": "ebad9fd424e16ea5e1149dc2095e11324de6bdd2475dd86fa1ae7cf8070d2bf3"
+    },
+    {
+      "path": "exploring-caves/concrete-review-data.js",
+      "bytes": 53163,
+      "sha256": "29869fc0f8a264b558ec1c7bdf27ab928072d28a2a9dac0835205bfd1c852cb4"
+    },
+    {
+      "path": "exploring-caves/concrete-review.js",
+      "bytes": 6534,
+      "sha256": "30807b455fbdd08d8e5389beaf5baafde3389a06acb04d47ca9495fded0b2550"
+    },
+    {
+      "path": "exploring-caves/content-word-listening.css",
+      "bytes": 4204,
+      "sha256": "6a35f995832fbc0052cd341e17cb8ab171cd012b93e6c5aa10ac70c583515c14"
+    },
+    {
+      "path": "exploring-caves/content-word-listening.js",
+      "bytes": 5838,
+      "sha256": "137e3839b08509cfdf9536a7a7d6808744fadce8d1c708a6d244efe4dafc1fbf"
+    },
+    {
+      "path": "exploring-caves/content.js",
+      "bytes": 5634019,
+      "sha256": "7187439d598f05efe76a68924e3f6d921a51179488c566072a3f24b7de451100"
+    },
+    {
+      "path": "exploring-caves/diagram-layout.css",
+      "bytes": 4312,
+      "sha256": "8a025c5fb154789dae1b6544c82a059b0c31237ea0b6a31a236f983044d4d181"
+    },
+    {
+      "path": "exploring-caves/diagram-layout.js",
+      "bytes": 4171,
+      "sha256": "1126e5e4cbd87d3d233cf796565454da2d5bb31c6ce98d05b9a7a554718530fa"
+    },
+    {
+      "path": "exploring-caves/drag-clarity.css",
+      "bytes": 11126,
+      "sha256": "f8b8911355a382ca7fc8a863be70c7877dde1cdcb4504070ea29fb035e9590f7"
+    },
+    {
+      "path": "exploring-caves/drag-clarity.js",
+      "bytes": 12581,
+      "sha256": "98a7af6b9e3662cc9eb5d439d25129812e720959a2817362f6b2e0343952285e"
+    },
+    {
+      "path": "exploring-caves/drag-contact.js",
+      "bytes": 2170,
+      "sha256": "b148962cc50bf0edff03bc33028bfb28fec8c6ebf0d0005f6b26bd1f7ca6078b"
+    },
+    {
+      "path": "exploring-caves/eco-layout.css",
+      "bytes": 820,
+      "sha256": "a4d0229f98f442a5b5a31b13b27fea3321c56c2d90ba4ece0298d10330a066f1"
+    },
+    {
+      "path": "exploring-caves/extra-assessment.css",
+      "bytes": 4763,
+      "sha256": "523bd5fae6b7017a6823d69c6286c62ecf1e2ff0f57134b02c1037eb444a35b4"
+    },
+    {
+      "path": "exploring-caves/extra-assessment.js",
+      "bytes": 19015,
+      "sha256": "4dc89351cdc2e09d91c5d43f20c969202e33da8a687eccca47c94f91f4bbc841"
+    },
+    {
+      "path": "exploring-caves/glossary.css",
+      "bytes": 3667,
+      "sha256": "315ebcd9042276b6791aa748b75f44062e06f6a2505c2ff62a1bfb52ffbf102d"
+    },
+    {
+      "path": "exploring-caves/glossary.js",
+      "bytes": 8300,
+      "sha256": "b87ae209bf358f05551e9a32931ef613eeed0d85b6fe735cbd99a3c3a68cc1b7"
+    },
+    {
+      "path": "exploring-caves/higher-reading-bootstrap.js",
+      "bytes": 1909,
+      "sha256": "13e40b79c0bc06e2c1e13f8023f2945ccef901e076d486bdb8f28dd06e1f984f"
+    },
+    {
+      "path": "exploring-caves/higher-reading-data.js",
+      "bytes": 573559,
+      "sha256": "c632bf39a76e4ecab1b11dbb966b7a611473e2e80f97e8c5daf86ccf4a0ea206"
+    },
+    {
+      "path": "exploring-caves/higher-reading.css",
+      "bytes": 8641,
+      "sha256": "a0b22d9b6312c51cc670a20d25d6dee7c893826793e5b5a80d5ab81306bda6da"
+    },
+    {
+      "path": "exploring-caves/higher-reading.js",
+      "bytes": 8129,
+      "sha256": "439bf630ece126a346cfdd339228e013c60f47d72d2e9c4cd0f75e63474c9bcb"
+    },
+    {
+      "path": "exploring-caves/index.html",
+      "bytes": 7314,
+      "sha256": "903a6530dbde90daa137f754fe7b54b42699d03b9ae0e0bc0944cc60bbd1f48c"
+    },
+    {
+      "path": "exploring-caves/intro-audio-engine.js",
+      "bytes": 4671,
+      "sha256": "dcf08f28d96c5573151fdbd9bf418e51dbce8699b3c846de0e96ad95666e5681"
+    },
+    {
+      "path": "exploring-caves/intro.css",
+      "bytes": 10608,
+      "sha256": "8e0c96a9c2e9be25d2bd5afe6efe79471dfe7376b2cecb3abb32775c77ad9355"
+    },
+    {
+      "path": "exploring-caves/intro.js",
+      "bytes": 14308,
+      "sha256": "1f38b534364fff23c434dca66ef6952d92728d15f77b0d5685cfe5fa1dbdac3b"
+    },
+    {
+      "path": "exploring-caves/large-art.css",
+      "bytes": 10404,
+      "sha256": "f5635f12a2430c54c1ea690c62492e83b53450ade02e2aaccdbfa3c20d81afd9"
+    },
+    {
+      "path": "exploring-caves/matching-nine.css",
+      "bytes": 4583,
+      "sha256": "c1bea90d7f6712ddac84beb04f919a486edfa698f99c60357f90aa5000550756"
+    },
+    {
+      "path": "exploring-caves/matching-nine.js",
+      "bytes": 5214,
+      "sha256": "1bbc4a9421204f0f08031e0bd18ffb7d05095e0e131dfba9c05a235bd9a7f3be"
+    },
+    {
+      "path": "exploring-caves/new-activities.css",
+      "bytes": 6532,
+      "sha256": "d5fdc99953307551acde4871c89d01580d4d86675177b11282b8c231aa7fd204"
+    },
+    {
+      "path": "exploring-caves/november.css",
+      "bytes": 24257,
+      "sha256": "9687b714dad5bc0848d03c39d892ad5f658c767eade401965b09afb67f15802a"
+    },
+    {
+      "path": "exploring-caves/page-help.css",
+      "bytes": 3371,
+      "sha256": "81daa9afcb215d7cbbcecc78945bbfdd9d5617d8b8a4096b4d2ed671eeebef26"
+    },
+    {
+      "path": "exploring-caves/page-help.js",
+      "bytes": 12407,
+      "sha256": "a714d67132eb7bc343113259cc8c36b4d19bdf2522688882c1d068a2e22649a3"
+    },
+    {
+      "path": "exploring-caves/pdf-download.js",
+      "bytes": 13870,
+      "sha256": "cc729a78097e807c3cd29234c2df636372d527596757822c94b14705fb085e50"
+    },
+    {
+      "path": "exploring-caves/phonics-matching.js",
+      "bytes": 10827,
+      "sha256": "10b04d880b18b4e9ccd4ddbb4c613dce7a987dac1a3a0ac236e6275b6bd3adb9"
+    },
+    {
+      "path": "exploring-caves/piece-drag.js",
+      "bytes": 2230,
+      "sha256": "4abed21940dc9cd6c885a6b1668ab0ce702f04d798474e56b33038e781299ffe"
+    },
+    {
+      "path": "exploring-caves/project.css",
+      "bytes": 8294,
+      "sha256": "0a0cd213472f3f9896dfc06e48d4bc0f862f070189b8e21006184e95ee9a3b41"
+    },
+    {
+      "path": "exploring-caves/question-audio.js",
+      "bytes": 5033,
+      "sha256": "8c60f8f93d0c699aab5af43f5856980a9f58b4c3ce9f5528be352e88594ae79d"
+    },
+    {
+      "path": "exploring-caves/question-layout.css",
+      "bytes": 35737,
+      "sha256": "ebd46c1494ab70b5d3c9b21e3365c43248378e3113e62080a1ff1bcce70901f9"
+    },
+    {
+      "path": "exploring-caves/question-layout.js",
+      "bytes": 30527,
+      "sha256": "1a51546b27605dfc7de2395d9006ce3681d99e30d1c213736c253a27d483a895"
+    },
+    {
+      "path": "exploring-caves/question-space.css",
+      "bytes": 641,
+      "sha256": "25628399df004a70fbd9027c253fed3171ef06525d52a5f1d847db0229691da7"
+    },
+    {
+      "path": "exploring-caves/question-space.js",
+      "bytes": 10965,
+      "sha256": "4a29786ada0bf65736839262ee9230edcae8c13a37209c4185522d0d032a7c6d"
+    },
+    {
+      "path": "exploring-caves/question-visual-data.js",
+      "bytes": 3014281,
+      "sha256": "116ffb5aef7b8de09f16edf649cdb24e863dfdd5e55f3129ccc3e96eb3cb9418"
+    },
+    {
+      "path": "exploring-caves/question-visuals.css",
+      "bytes": 5245,
+      "sha256": "92129539e9d60f4c15c60dfbbb8674d6277268aacef8ec1f6b6c45a12b7d48e7"
+    },
+    {
+      "path": "exploring-caves/question-visuals.js",
+      "bytes": 4705,
+      "sha256": "601c23d9e3feb3feaf37c114ba1c16ec74eab71aa7000a7b7330f204c2167c9f"
+    },
+    {
+      "path": "exploring-caves/reader-pages.js",
+      "bytes": 4008,
+      "sha256": "a44c6b520b0cdceb451b1ba9728644e738977f876d27c93bf894bea0d5bf736a"
+    },
+    {
+      "path": "exploring-caves/reading-answers.js",
+      "bytes": 9857,
+      "sha256": "c716ad8b9850a17293dfcfdf46574aa7b38dd7bd186918c42a83f5cfd9ea036c"
+    },
+    {
+      "path": "exploring-caves/reading-gate.js",
+      "bytes": 3308,
+      "sha256": "baf1f32ca34264d67110e7126ba562a96bb48e5edb15a3c6a77a10ca892afa0f"
+    },
+    {
+      "path": "exploring-caves/reading-layout.js",
+      "bytes": 3921,
+      "sha256": "39db78e887bdae5ca91f562513be3ef55a549ba7b363cd81893c091bd47b3707"
+    },
+    {
+      "path": "exploring-caves/reading-page-data.js",
+      "bytes": 38185,
+      "sha256": "6d627728a12deaa50a2703ef865131e09c5adfc203fb173b1406393234e23256"
+    },
+    {
+      "path": "exploring-caves/reading-page-support.css",
+      "bytes": 1407,
+      "sha256": "484289301000b3cb7df566c233eb30679595077a4bb7a4914f8274afcbb09015"
+    },
+    {
+      "path": "exploring-caves/reading-page-support.js",
+      "bytes": 7057,
+      "sha256": "8a065cdbe2a5d9b4e5cbd3f19bc3341556bb5fc08e616f92b767c2091d3cf493"
+    },
+    {
+      "path": "exploring-caves/reading-presentation.js",
+      "bytes": 2248,
+      "sha256": "82fbd859c2ffc1e4af029ff7487e1b5fafa20c4fbddb80d32a76d36e7c30bea5"
+    },
+    {
+      "path": "exploring-caves/reading-tools.js",
+      "bytes": 8241,
+      "sha256": "bb4dd5f43ee9b7e6a8c795ff9931f94ba1cce4774b414c6741826ad58b1a922e"
+    },
+    {
+      "path": "exploring-caves/report-art-v1.js",
+      "bytes": 3792984,
+      "sha256": "51694abdd38102fe96b11f7a8f8892901f67413d910b16854ee9fc133ca00e16"
+    },
+    {
+      "path": "exploring-caves/report-art.js",
+      "bytes": 5137552,
+      "sha256": "5076506d208c0a8aade297d9d538dadc36059822a3fc32bd0a02dd75873447e3"
+    },
+    {
+      "path": "exploring-caves/report-picture-art.js",
+      "bytes": 26481296,
+      "sha256": "682124ad8cf8ba02f46437d8acfe51ab1dd40ce0160ba70a5ff6b06d788a4fb1"
+    },
+    {
+      "path": "exploring-caves/reporting.js",
+      "bytes": 15380,
+      "sha256": "7bc19b20e0c3d9ae1c40cc63f47179d53aeb06a7362fb21ea000d9f396c74199"
+    },
+    {
+      "path": "exploring-caves/responsive-diagram.js",
+      "bytes": 3672,
+      "sha256": "bbd50d9ba13dcadd7663e90759609e247549dcb18dd566799ee45dd76f3a80cd"
+    },
+    {
+      "path": "exploring-caves/responsive.css",
+      "bytes": 19747,
+      "sha256": "15cece6b39989015713cb6894a8f9fc43353a794f50ac83af23c226078777eff"
+    },
+    {
+      "path": "exploring-caves/result-template.js",
+      "bytes": 117272,
+      "sha256": "8054cc45353d28cdd93d6c69cd272701b6c4b8e4db4a7bda4bd293a37ce43c55"
+    },
+    {
+      "path": "exploring-caves/reviewed-content.js",
+      "bytes": 12711,
+      "sha256": "59fd363dbb32049d200937677f4a2cec69585abf0aba39205b3d1a8f04ced0bd"
+    },
+    {
+      "path": "exploring-caves/route-clarity.css",
+      "bytes": 26729,
+      "sha256": "148e4005f18a175e6a478d8d1264aa3cc526f989f2f6b0265ab51385a76d6d64"
+    },
+    {
+      "path": "exploring-caves/save-integrity.js",
+      "bytes": 6315,
+      "sha256": "847a982ae22527c5a25a0f5d0d54ca2de83f130333a754df9b340618e4509ef6"
+    },
+    {
+      "path": "exploring-caves/screen-tools.js",
+      "bytes": 2360,
+      "sha256": "e0335b35d02ef746f42330e0a1511e3bf3f497425a7524185228c8009f9afd3e"
+    },
+    {
+      "path": "exploring-caves/sentence-day-options.js",
+      "bytes": 1862,
+      "sha256": "1112ca7468fb9b44c9b85e724d792b3839b239b088de6690ad4126ea18207abf"
+    },
+    {
+      "path": "exploring-caves/sentence-layout.css",
+      "bytes": 9075,
+      "sha256": "2c98d8e84ac6d27b7a6c4097d2cf897e4f77deef7bb9981109886c4a896c87ea"
+    },
+    {
+      "path": "exploring-caves/sentence-layout.js",
+      "bytes": 8331,
+      "sha256": "ebe403f6d7db2aa6ec720b2c2873ddbc05a44e017b4ca6417828d2db8ffd2338"
+    },
+    {
+      "path": "exploring-caves/sentence-sequence.js",
+      "bytes": 11834,
+      "sha256": "62298ac8adb6bbd15dd5d1ecc7d6b80302883d437e5e75fa69b5278625067c0f"
+    },
+    {
+      "path": "exploring-caves/shared.js",
+      "bytes": 10399,
+      "sha256": "c147f560833e7e6813817aa743e0b86b3d417b63b08f27935488681f30e582af"
+    },
+    {
+      "path": "exploring-caves/spelling-six.js",
+      "bytes": 2402,
+      "sha256": "9e266b3facdf4bb67f6a25c3e182d9a5f74aeca022eb72ceeb066d25c17d4ab8"
+    },
+    {
+      "path": "exploring-caves/spelling.js",
+      "bytes": 9195,
+      "sha256": "86660c4e134c190a03edfdff084c6bae1dbfe4caa752ac26bfb94f61fe28bed0"
+    },
+    {
+      "path": "exploring-caves/story-navigation.css",
+      "bytes": 11467,
+      "sha256": "5cb1674562559411ae9743bccd9cc72699dd27aaa75af7d30715c7b46bb78b1f"
+    },
+    {
+      "path": "exploring-caves/story-progress.js",
+      "bytes": 3824,
+      "sha256": "85f1297299e0ecec3d5e35923f003541b1bd12cfc9e8c59be6f1ac2d81cf5b2c"
+    },
+    {
+      "path": "exploring-caves/story-theme-controls.css",
+      "bytes": 1815,
+      "sha256": "489e07dc73b97473ba97aa1c3fa95d00d4772b8079af0a45724cbc7f7dfbe5d5"
+    },
+    {
+      "path": "exploring-caves/story-theme.css",
+      "bytes": 131,
+      "sha256": "22c9404732f88555800082ca73081827642bfc92450ef2f716ac43c6fc4d68c3"
+    },
+    {
+      "path": "exploring-caves/story-title.css",
+      "bytes": 2534,
+      "sha256": "25b57e8ba8f651c448ff0d0a271f57e5cb8a6f9eca331e6ac34570e0eb0a047a"
+    },
+    {
+      "path": "exploring-caves/story-title.js",
+      "bytes": 1563,
+      "sha256": "8e6c283a0e7209a85280f37e55150a1603d6f492d20ffd2dc77ff9e9f81fa098"
+    },
+    {
+      "path": "exploring-caves/student-line-highlighter.css",
+      "bytes": 1137,
+      "sha256": "d6178f0350e6efa2ed24a5c6002885713f23b0f730d098d87389b0c08a21ed57"
+    },
+    {
+      "path": "exploring-caves/student-line-highlighter.js",
+      "bytes": 4545,
+      "sha256": "f93c5ea86fa9c1b0c8dbf49d8b5f32ca51c1ebddaa4302130179f90585b64704"
+    },
+    {
+      "path": "exploring-caves/style.css",
+      "bytes": 68156,
+      "sha256": "16d93790b73e41aa0999aec436dd94a8a5bcc93229211933f44a4bfaf328d6aa"
+    },
+    {
+      "path": "exploring-caves/task-counts-update.js",
+      "bytes": 6791,
+      "sha256": "b4cbb4444c5351188388ed519001baac1c39a59bf41eeff12b464b53bba5b31b"
+    },
+    {
+      "path": "exploring-caves/teacher-audit.js",
+      "bytes": 7681,
+      "sha256": "ec9fead3e4aa5d34e5709dcd5dbf2ca1727f4133e3331b1c153cd261eae3ebb7"
+    },
+    {
+      "path": "exploring-caves/Teacher-Guide.txt",
+      "bytes": 373,
+      "sha256": "a43f49cb9daa67c8766ef0853fa2d452c612d5b10f9a0860e322c5d5c47505d4"
+    },
+    {
+      "path": "exploring-caves/teacher-reading.css",
+      "bytes": 7323,
+      "sha256": "467f0163dace33f89765aeb6f01de303d233410bcbde4613694ee51d3db1dd98"
+    },
+    {
+      "path": "exploring-caves/teacher-reading.js",
+      "bytes": 23991,
+      "sha256": "4978e91da24d3da1b676aad3e41b197132915ccf97257eda7ef1caf77c88cc08"
+    },
+    {
+      "path": "exploring-caves/visual-layout.css",
+      "bytes": 7944,
+      "sha256": "2a1e9dc9c904cfe8816bda9a76ae73e87946a11b5882e09fc587272eeed5ec6b"
+    },
+    {
+      "path": "exploring-caves/visual-layout.js",
+      "bytes": 3146,
+      "sha256": "e4aeafa6ad002421a980fa48756157deb1283218eae31c76fe0f59e5e0f78676"
+    },
+    {
+      "path": "exploring-caves/whole-story-data.js",
+      "bytes": 7241,
+      "sha256": "c1d3615371863cbd6228e1f0dff909724b2122c41c85badc52f5a19d1711b868"
+    },
+    {
+      "path": "exploring-caves/whole-story-read.css",
+      "bytes": 4384,
+      "sha256": "973ff926ee60f51d390d7e637ce343255e7dac40c9516d6bba4f7e378bbbebfa"
+    },
+    {
+      "path": "exploring-caves/whole-story-read.js",
+      "bytes": 8001,
+      "sha256": "10ad30dfc3743f3cbec3d00e6c8381fc98ba6b444b0b47a31d8fe882433a001a"
+    },
+    {
+      "path": "exploring-caves/word-work.css",
+      "bytes": 11395,
+      "sha256": "949c8438d1ce2e38dbb1847e0a74d5f2df2edee6c7241bc623a74eb5a514d8af"
+    },
+    {
+      "path": "exploring-caves/word-work.js",
+      "bytes": 11066,
+      "sha256": "f938d2e0b69f05e1e98fe4f2a4c08aa22773c9bae0d5d7971a6b93176c08f164"
+    },
+    {
+      "path": "hub.css",
+      "bytes": 2708,
+      "sha256": "6463d4f7544b887250197e1027ae6e40c7c2ba1ebea28df22f9a469941e404c6"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3379,
+      "sha256": "e0e9557be95610a8a4a6372f6539d3bb2d62c3339ed671e0f8d0ccb5980c8e66"
+    },
+    {
+      "path": "navigation.css",
+      "bytes": 1293,
+      "sha256": "715a8d6decdfacfce4abea1c180f97a4e2d419842d2f5c1b102f64dc4ad775dd"
+    },
+    {
+      "path": "navigation.js",
+      "bytes": 5183,
+      "sha256": "5b1c31225a28760c9efd20075ba6051e36a6e0fa9fb2a94d49686eba2c7a9e19"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 1418,
+      "sha256": "aef0e0e7e7e52938886a833bac8aa1720b8f516143aa569cfe471eeeddfe98c6"
+    },
+    {
+      "path": "Package-Validation.json",
+      "bytes": 2844,
+      "sha256": "08caa8f6c0a3ee4a841c0f2f6e682fb7448c0e4dcdcae8c893816b7750215877"
+    }
+  ]
+}
